@@ -1,0 +1,15 @@
+## Welcome to the Disaster Response Group 2 wiki!
+We will create a platform that will help to communicate between different sources to respond disasters. While most applications aim to point the area needing to help, by using our app; users will also see actions that are being taken, so that resource allocation will be efficiently done.
+
+## Team Members
+- [Begüm Arslan]()
+- [Merve Gürbüz]() 
+- [Cahid Enes Keleş]()
+- [Aras Güngöre]()
+- [Ersel Çanakçili]()
+- [Egecan Serbester]()
+- [Mehmet Emin İpekdal]()
+- [Halil İbrahim Gürbüz]()
+- [Ömer Şahin Albayram]()
+- [Hasan Bingölbali]()
+- [Ramazan Burak Sarıtaş]()
