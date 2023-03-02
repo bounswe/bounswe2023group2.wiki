@@ -1,0 +1,1 @@
+Hi there, my name is Aras Güngöre. I am a senior Electrical and Electronics Engineering major and Computer Engineering minor student at Boğaziçi University.
