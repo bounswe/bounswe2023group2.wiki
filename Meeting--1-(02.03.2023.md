@@ -1,6 +1,6 @@
 # Weekly Meet 1: "Acquaintance Meeting"
 ## Meeting Details:
-* date : 02.03.2023 17:00
+Date : 02.03.2023 17:00
 
 ## Headlines
 * Everyone introduce themselves.
