@@ -3,7 +3,7 @@ We will create a platform that will help to communicate between different source
 
 ## Team Members
 - [Begüm Arslan]()
-- [Merve Gürbüz]() 
+- [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 - [Cahid Enes Keleş]()
 - [Aras Güngöre]()
 - [Ersel Çanakçili]()
