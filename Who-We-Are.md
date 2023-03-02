@@ -2,7 +2,7 @@
 We will create a platform that will help to communicate between different sources to respond disasters. While most applications aim to point the area needing to help, by using our app; users will also see actions that are being taken, so that resource allocation will be efficiently done.
 
 ## Team Members
-- [Begüm Arslan]()
+- [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
 - [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 - [Cahid Enes Keleş]()
 - [Aras Güngöre]()
