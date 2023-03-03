@@ -1,2 +1,0 @@
-## Meetings
-* [Meeting - 1 (02.03.2023)](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023))
