@@ -9,7 +9,7 @@ We will create a platform that will help to communicate between different source
 - [Ersel Çanakçili]()
 - [Egecan Serbester]()
 - [Mehmet Emin İpekdal]()
-- [Halil İbrahim Gürbüz]()
+- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
 - [Ömer Şahin Albayram]()
 - [Hasan Bingölbali]()
 - [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
