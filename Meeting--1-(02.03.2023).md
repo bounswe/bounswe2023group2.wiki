@@ -1,11 +1,11 @@
 # Weekly Meet 1: "Acquaintance Meeting"
 ***
 
-## Meeting Details:
-📅 **Date** : 02.03.2023 
-📍 **Location**: BM|A4
-🕐 **Time**: 17:00 - 18.00
-📝 **Note Taker**: Ömer Şahin Albayram
+## Meeting Details: 
+📅 **Date** : 02.03.2023\
+📍 **Location**: BM|A4\
+🕐 **Time**: 17:00 - 18.00\
+📝 **Note Taker**: Ömer Şahin Albayram\
 👥 **Attendees**: (7/11)
 - [x] Ömer Şahin Albayram
 - [x] Merve Gürbüz
