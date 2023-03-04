@@ -11,7 +11,7 @@
 * [Egecan Serbester]()
 * [Mehmet Emin İpekdal]()
 * [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
-* [Ömer Şahin Albayram]()
+* [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 * [Hasan Bingölbali]()
 * [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
 ## Research
