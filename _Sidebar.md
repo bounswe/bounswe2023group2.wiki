@@ -7,7 +7,7 @@
 * [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 * [Cahid Enes Keleş]()
 * [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
-* [Ersel Çanakçili]()
+* [Ersel Çanakçılı](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
 * [Egecan Serbester]()
 * [Mehmet Emin İpekdal]()
 * [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
