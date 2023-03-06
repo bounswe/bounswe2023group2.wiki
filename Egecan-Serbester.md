@@ -1,6 +1,6 @@
 # About Me
 
-<img align="left" src="https://user-images.githubusercontent.com/87999176/223206411-4f7287a9-4fbc-49fa-8604-f35a08da34dd.jpg"  width="300" height="375">
+<img align="left" src="https://user-images.githubusercontent.com/87999176/223206411-4f7287a9-4fbc-49fa-8604-f35a08da34dd.jpg"  width="320" height="400">
 
 
 
