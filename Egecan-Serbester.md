@@ -26,7 +26,6 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 <img align="left" src="https://user-images.githubusercontent.com/87999176/223212431-99ed0f6f-2c11-4004-bc43-f90a998bb8e5.png"  width="40" height="40">   
   
 <br />
-<br />
 
 ### Contact
 <a href="mailto:egecanserbester@gmail.com" target="_blank"><img src="https://user-images.githubusercontent.com/87999176/223213759-fc87b818-c202-4a27-a30a-c14daaff3c24.png" width="80" height="80" /></a> <br />
