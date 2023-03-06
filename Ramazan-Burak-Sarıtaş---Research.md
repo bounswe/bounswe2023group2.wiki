@@ -15,4 +15,4 @@ The repository currently has 262 open, 12000 closed pull requests, which I think
 
 <br>
 
-prepared by [Ramazan Burak Sarıtaş](https://github.com).
+prepared by [Ramazan Burak Sarıtaş](https://github.com/rburaksaritas)
