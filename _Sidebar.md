@@ -14,6 +14,8 @@
 * [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 * [Hasan Bingölbali]()
 * [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+## Project
+* [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
