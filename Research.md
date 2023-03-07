@@ -4,7 +4,7 @@ You can access individual research pages below.
 - [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Kele%C5%9F---Research)
 - [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester-Research)
 - [Ersel Çanakçılı](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-%C3%87anak%C3%A7%C4%B1l%C4%B1---Research)
-- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-%C4%B0brahim-G%C3%BCrb%C3%BCz---Research)
+- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-%C4%B0brahim-G%C3%BCrb%C3%BCz-Research)
 - [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bing%C3%B6lbali---Research)
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-%C4%B0pekdal---Research)
 - [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz-Research)
