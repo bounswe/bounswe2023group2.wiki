@@ -1,4 +1,4 @@
-# What is "YOLO" 
+# What is "YOLO" (Draft)
 YOLO (You Only Look Once) is a highly successful vision AI model. In my opinion, it is the best object detection model available. YOLO models can deliver excellent results at 230 fps with a good GPU. Another reason why I chose YOLO is that I spent many days trying to understand how it works and fell in love with it. The documentation on how to train and use YOLO is well-prepared, making it easy for everyone to install and use. However, if you are a newbie in neural networks and want to understand how YOLO works, it might not be the most beginner-friendly option.
 <br>
 <img src="https://user-images.githubusercontent.com/94677441/223354519-d6e0062b-df63-4150-9a48-cdbb66e98675.png" width="400" />
