@@ -1,4 +1,4 @@
-## [Tensorflow](https://github.com/tensorflow/tensorflow) (Mehmet Emin İpekdal)
+## [Tensorflow](https://github.com/tensorflow/tensorflow)
 
 Tensorflow is an open source software library which helps making graph-based computations faster.
 - It is used for both research and production at Google.
