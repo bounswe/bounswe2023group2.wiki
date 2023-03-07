@@ -1,4 +1,4 @@
-# Wiki of Group2
+# Welcome to Group 2
 ## Meetings
 * [Meeting - 1 (02.03.2023)](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023))
 
@@ -16,3 +16,5 @@
 * [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
+## Rules and Management
+* [Issue Rules]()
