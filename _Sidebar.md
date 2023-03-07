@@ -9,7 +9,7 @@
 * [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
 * [Ersel Çanakçılı](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
 * [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
-* [Mehmet Emin İpekdal]()
+* [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
 * [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
 * [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 * [Hasan Bingölbali]()
