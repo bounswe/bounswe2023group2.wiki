@@ -1,0 +1,34 @@
+## These are the questions to be asked
+<details>
+
+<summary> Needs for disaster victims.</summary>
+What kind of needs should be considered for the disaster victims?
+
+- Food
+- Clothes
+- Electricity
+- Heat
+- Hygiene
+
+</details>
+
+<details>
+<summary> Disaster details</summary>
+
+- Should the disaster data be taken from an [observatory](http://www.koeri.boun.edu.tr/scripts/lst4.asp)?
+- What kind of disasters should be considered? Fire, flood, earthquake etc...
+- Application seems to be about help to be delivered. Is rescue efforts included? Should application organize the rescue teams?
+
+</details>
+
+<details>
+<summary> Application details.</summary>
+
+- Will both mobile and web application exist? Do we need both?
+- There can be situations without an internet connection. What can be considered? Bluetooth? 
+
+</details>
+
+<details>
+<summary> Toggle header.</summary>
+</details>
