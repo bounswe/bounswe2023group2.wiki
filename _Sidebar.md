@@ -17,4 +17,4 @@
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
-* [Issue Rules]()
+* [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
