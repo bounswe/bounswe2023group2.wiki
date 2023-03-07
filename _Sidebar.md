@@ -2,7 +2,7 @@
 ## Meetings
 * [Meeting - 1 (02.03.2023)](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023))
 
-## [Team Members](https://github.com/bounswe/bounswe2023group2/wiki/Who-We-Are)
+## Team Members
 * [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
 * [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 * [Cahid Enes Keleş]()
