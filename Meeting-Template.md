@@ -11,7 +11,7 @@
 - [ ] Begüm Arslan
 - [ ] Cahid Enes Keleş
 - [ ] Ersel Çanakçılı
-- [ ] Egecan Serbester
+- [*] Egecan Serbester
 - [ ] Halil İbrahim Gürbüz
 - [ ] Hasan Bingölbali
 - [ ] Mehmet Emin İpekdal
