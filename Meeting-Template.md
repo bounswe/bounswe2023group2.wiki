@@ -1,7 +1,7 @@
 # Meeting #
 
 ## Details
-🗓️   **Date:**  DD/YY/YYYY <br />
+🗓️   **Date:**  DD/MM/YYYY <br />
 🕖   **Time:**  17.00 - 18.30 <br />
 📍   **Location:** Zoom || Discord || BM || KK <br />
 📝   **Note Taker:** The last attendee :D <br />
