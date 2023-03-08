@@ -20,3 +20,5 @@
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
 * [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
+* [Issue Template](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Template)
+* [Meeting Template](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Template)
