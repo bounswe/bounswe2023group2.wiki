@@ -31,5 +31,14 @@ What kind of needs should be considered for the disaster victims?
 </details>
 
 <details>
+<summary>User details</summary>
+
+- Who will be using the platform mainly, and what level of technical expertise do they have? Will it be official organizations only or voluntarily people as well on the management side?
+- Will everyone be able to report urgent requirements to a specific location after a disaster? Or will the data be entered only by limited number of authorized people? 
+- If yes to everyone, will the platform have user login system for everyone? Or will it be open-to-all website?
+
+</details>
+
+<details>
 <summary> Toggle header.</summary>
 </details>
