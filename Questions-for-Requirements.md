@@ -48,12 +48,14 @@ Should application also organize a delivery method for reaching small areas like
 
 What kind of UI is expected for mobile and web version if both needed?
 - A login page
-- A main page
+- A main page. It can include what is needed and the amount of need. What kind of numeric information can be display on the main page?
 - A button for creating a request for a need
 
 &emsp; - type(food, hygiene etc), after the type is picked: 
 
-&emsp; &emsp; * if food is picked a search button for food options(water, warm food) and amount of the food or amount of people that needs the food 
+&emsp; &emsp; * if food is picked a search button for food options(water, warm food) and amount of the 
+
+&emsp; &emsp; &ensp; food or amount of people that needs the food 
 
 &emsp; &emsp; * if hygiene, an options bar(peds etc.), again amount
 
@@ -61,7 +63,8 @@ What kind of UI is expected for mobile and web version if both needed?
 
 &emsp; - address, based on address maybe the user can be informed where the center areas that need is delivered
 - A map page for locations with number of issue reported? What kind of issues(need, rescue??)
-- A sign up page
+- A sign up page. Users can be categorized as rescuer(if app includes), a volunteer on the area for needs, needer, a helper that sends the help. A users type can be switched from helper to needer when a disaster in their area occurs and they request a need.
+- Send a need page?. Users can see the needs on the main page. And again with specifications(?) they can send the help. 
 
 </details>
 
@@ -82,4 +85,5 @@ What kind of UI is expected for mobile and web version if both needed?
 
 - Will the app serve if there is no active disaster?
 - If it continue to serve, what kind of features will it provide?
+- What kind of partnership should be established with cargo companies to transfer needs?
 </details>
