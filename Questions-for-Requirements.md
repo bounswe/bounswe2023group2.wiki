@@ -8,7 +8,14 @@ What kind of needs should be considered for the disaster victims?
 - Clothes
 - Electricity
 - Heat
-- Hygiene
+- Hygiene\
+
+What kind of information will we provide for the needs? 
+ - Quantity
+ - Deliver details ( which road, how to deliver...)
+ - Responsible person 
+ - Urgency level
+ - Verification (there can be fake reports)
 
 </details>
 
