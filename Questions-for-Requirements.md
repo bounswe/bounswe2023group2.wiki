@@ -18,6 +18,7 @@ What kind of information will we provide for the needs?
  - Urgency level
  - Verification (there can be fake reports)
 
+Should application also organize a delivery method for reaching small areas like Trendyol or Getir carriers? So it can have an order mechanism. 
 </details>
 
 <details>
