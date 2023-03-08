@@ -1,4 +1,4 @@
-# Meeting #
+# Meeting#
 
 ## Details
 🗓️   **Date:**  DD/MM/YYYY <br />
