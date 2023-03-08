@@ -34,7 +34,11 @@ What kind of information will we provide for the needs?
 
 - Will both mobile and web application exist? Do we need both?
 - There can be situations without an internet connection. What can be considered? Bluetooth? 
-
+- Will registration be required to see data or edit/write data? 
+- What is the user verification way?
+- Will there be guest option for the app, since there can be kidnapping or scavenging, how can we secure the address details from malicious users?
+- If someone is reporting under the mumble, What kind of information will be wanted from that person? 
+- If there are multiple locations which is in need will they be considered seperate? 
 </details>
 
 <details>
