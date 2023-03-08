@@ -40,6 +40,7 @@ What kind of information will we provide for the needs?
 - If someone is reporting under the mumble, What kind of information will be wanted from that person? 
 - If there are multiple locations which is in need will they be considered seperate? 
 - What kind of Authorization Strategy -which determines who has access to what- for each user should be applied? Which user can access where, for read or write?
+- Will the app have any revenue?
 </details>
 
 <details>
