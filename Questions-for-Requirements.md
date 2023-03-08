@@ -52,5 +52,9 @@ What kind of information will we provide for the needs?
 </details>
 
 <details>
-<summary> Toggle header.</summary>
+<summary> Uncategorized Questions</summary>
+
+
+- Will the app serve if there is no active disaster?
+- If it continue to serve, what kind of features will it provide?
 </details>
