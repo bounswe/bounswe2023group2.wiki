@@ -8,6 +8,7 @@ What kind of needs should be considered for the disaster victims?
 - Clothes
 - Electricity
 - Heat
+- Public security 
 - Hygiene\
 
 What kind of information will we provide for the needs? 
@@ -26,7 +27,6 @@ What kind of information will we provide for the needs?
 - Should the disaster data be taken from an [observatory](http://www.koeri.boun.edu.tr/scripts/lst4.asp)?
 - What kind of disasters should be considered? Fire, flood, earthquake etc...
 - Application seems to be about help to be delivered. Is rescue efforts included? Should application organize the rescue teams?
-
 </details>
 
 <details>
