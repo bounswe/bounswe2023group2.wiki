@@ -42,6 +42,26 @@ What kind of information will we provide for the needs?
 - What kind of Authorization Strategy -which determines who has access to what- for each user should be applied? Which user can access where, for read or write?
 - Will the app have any revenue?
 </details>
+<details>
+<summary> Application UI details.</summary>
+
+What kind of UI is expected for mobile and web version if both needed?
+- A login page
+- A main page
+- A button for creating a request for a need
+
+&emsp; - type(food, hygiene etc), after the type is picked: 
+
+&emsp; &emsp; * if food is picked a search button for food options(water, warm food) and amount of the food or amount of people that needs the food 
+
+&emsp; &emsp; * if hygiene, an options bar(peds etc.), again amount
+
+&emsp; - a verification method, how?
+
+&emsp; - address, based on address maybe the user can be informed where the center areas that need is delivered
+
+</details>
+
 
 <details>
 <summary>User details</summary>
