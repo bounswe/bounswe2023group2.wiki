@@ -60,6 +60,8 @@ What kind of UI is expected for mobile and web version if both needed?
 &emsp; - a verification method, how?
 
 &emsp; - address, based on address maybe the user can be informed where the center areas that need is delivered
+- A map page for locations with number of issue reported? What kind of issues(need, rescue??)
+- A sign up page
 
 </details>
 
