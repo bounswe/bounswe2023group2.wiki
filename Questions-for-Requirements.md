@@ -65,6 +65,7 @@ What kind of UI is expected for mobile and web version if both needed?
 - A map page for locations with number of issue reported? What kind of issues(need, rescue??)
 - A sign up page. Users can be categorized as rescuer(if app includes), a volunteer on the area for needs, needer, a helper that sends the help. A users type can be switched from helper to needer when a disaster in their area occurs and they request a need.
 - Send a need page?. Users can see the needs on the main page. And again with specifications(?) they can send the help. 
+- Will there be a map to track live locations of aid?
 
 </details>
 
