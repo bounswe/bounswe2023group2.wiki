@@ -38,6 +38,7 @@ Should application also organize a delivery method for reaching small areas like
 
 - Will both mobile and web application exist? Do we need both?
 - There can be situations without an internet connection. What can be considered? Bluetooth? 
+- What can be done if the app crashes due to user traffic? How can we prevent this from happening?
 - Will registration be required to see data or edit/write data? 
 - What is the user verification way?
 - Will there be guest option for the app, since there can be kidnapping or scavenging, how can we secure the address details from malicious users?
