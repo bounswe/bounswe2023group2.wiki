@@ -35,6 +35,7 @@ Should application also organize a delivery method for reaching small areas like
 
 - What is the intended scope of the location-based services in the disaster response platform? Should we be focused on a specific location, such as Istanbul or Turkey, or is there a wider region we should consider? Will the platform be developed to provide services at a national or international level? 
 - Should the disaster data be taken from an [observatory](http://www.koeri.boun.edu.tr/scripts/lst4.asp)?
+- Should we get information from multiple sources or stick to one of them? (KRDAE, AFAD, etc.)
 - What kind of disasters should be considered? Fire, flood, earthquake etc...
 - Application seems to be about help to be delivered. Is rescue efforts included? Should application organize the rescue teams?
 </details>
