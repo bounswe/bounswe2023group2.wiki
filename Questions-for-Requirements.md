@@ -9,7 +9,10 @@ What kind of needs should be considered for the disaster victims?
 - Electricity
 - Heat
 - Public security 
-- Hygiene\
+- Hygiene
+- Transportation
+- Shelter
+- Communication
 
 What kind of information will we provide for the needs? 
  - Quantity
