@@ -56,6 +56,8 @@ Will the types of events, resources and actions be fixed, or expandable by users
 - Will the app have any revenue?
 - Will the app check if the aid arrives in the region?
 - If rescuers want to communicate with the person asking for help, how should we provide communication between them?
+- How will the work be documented during the rescue/recovery process?
+- Which type(s) of media formats (text, audio, image, video, etc.) will be used for communication?
 - What is the criterion for considering two similar events/resources/actions duplicate? (Or how do we know that they are different events/resources/actions?)
 </details>
 <details>
