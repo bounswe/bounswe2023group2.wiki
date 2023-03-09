@@ -13,28 +13,13 @@ Document Management System - Filenet implementation for YKB. (Quit/kicked from j
 _**Etc.**_
 # Technology
 ## Programming languages, Application Frameworks
-C<br>
-C++<br>
-Java<br>
-JSF<br>
-SQL<br>
-PL/SQL (Oracle database)<br>
-PHP<br>
-Python<br>
-Javascript<br>
-Microstation-Proc (Custom application running on Autocad like CAD software)<br>
-Drupal (CMS)<br>
-Zope/Plone (CMS)<br>
+C | C++ | Java | JSF | SQL | PL/SQL (Oracle database) | PHP | Python | Javascript | Microstation-Proc | Drupal (CMS) | Zope/Plone (CMS)
 ## Operating Systems
 ### Administration
 Linux
 ### Programming environment
-Linux<br>
-Windows<br>
-MACOS<br>
-DOS (Old time data terminals!)
+Linux | Windows | MACOS | DOS (Old time data terminals!)
 ### Personal use
 Linux
 ## Database
-Oracle<br>
-PostgreSQL
+Oracle | PostgreSQL
