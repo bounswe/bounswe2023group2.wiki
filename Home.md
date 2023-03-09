@@ -13,3 +13,4 @@ We will create a platform that will help to communicate between different source
 - [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/Ömer-Şahin-Albayram)
 - [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
 - [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [Mehmet Kuzulugil] (https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
