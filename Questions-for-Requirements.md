@@ -104,7 +104,8 @@ What kind of UI is expected for mobile and web version if both needed?
 - If everyone is able to report requirements what kind of verification technique should we use?
 - Can someone report an event or requirement without being the primary source i.e. see this from Twitter, then report it to the platform?
 - If they can how should we verify this information? Or should we categorize them as primary sources and secondary sources?
-
+- How will the coordination among the rescuers/helpers be managed?
+- How will we ensure the safety of the rescuers/helpers?
 </details>
 
 <details>
