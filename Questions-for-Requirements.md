@@ -54,6 +54,7 @@ Should application also organize a delivery method for reaching small areas like
 - What kind of Authorization Strategy -which determines who has access to what- for each user should be applied? Which user can access where, for read or write?
 - Will the app have any revenue?
 - Will the app check if the aid arrives in the region?
+- If rescuers want to communicate with the person asking for help, how should we provide communication between them?
 </details>
 <details>
 <summary> Application UI details.</summary>
