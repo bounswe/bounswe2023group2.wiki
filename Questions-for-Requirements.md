@@ -27,7 +27,8 @@ What kind of information will action takers provide?
 - Responsible person 
 - Time to arrive
 
-Should application also organize a delivery method for reaching small areas like Trendyol or Getir carriers? So it can have an order mechanism. 
+Should application also organize a delivery method for reaching small areas like Trendyol or Getir carriers? So it can have an order mechanism.
+Will the types of events, resources and actions be fixed, or expandable by users?
 </details>
 
 <details>
@@ -55,6 +56,7 @@ Should application also organize a delivery method for reaching small areas like
 - Will the app have any revenue?
 - Will the app check if the aid arrives in the region?
 - If rescuers want to communicate with the person asking for help, how should we provide communication between them?
+- What is the criterion for considering two similar events/resources/actions duplicate? (Or how do we know that they are different events/resources/actions?)
 </details>
 <details>
 <summary> Application UI details.</summary>
@@ -79,6 +81,9 @@ What kind of UI is expected for mobile and web version if both needed?
 - A sign up page. Users can be categorized as rescuer(if app includes), a volunteer on the area for needs, needer, a helper that sends the help. A users type can be switched from helper to needer when a disaster in their area occurs and they request a need.
 - Send a need page?. Users can see the needs on the main page. And again with specifications(?) they can send the help. 
 - Will there be a map to track live locations of aid?
+- What type of visualizations will there be? Will there be filters such as only (some type of) actions, only (some type of) resources, etc?
+- How the events and resources will be visualized (heatmap?) How the actions will be visualized (flying arrows?)
+- Will there be page(s) for accessing all kinds of data apart from visualizations (like a table view)?
 
 </details>
 
