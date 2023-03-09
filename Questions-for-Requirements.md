@@ -59,6 +59,11 @@ Will the types of events, resources and actions be fixed, or expandable by users
 - How will the work be documented during the rescue/recovery process?
 - Which type(s) of media formats (text, audio, image, video, etc.) will be used for communication?
 - What is the criterion for considering two similar events/resources/actions duplicate? (Or how do we know that they are different events/resources/actions?)
+- Will there be chat or comment section?
+- Should we do location-based verification? 
+- Should the mobile app keep data on device or fetch already fetched data?
+- Can the authorized people ban user temporarily using device identifier.
+- What order should we list the needs  by time or urgency?
 </details>
 <details>
 <summary> Application UI details.</summary>
