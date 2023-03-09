@@ -23,4 +23,4 @@ Linux | Windows | MACOS | DOS (Old time data terminals!)
 Linux
 ## Database
 Oracle | PostgreSQL<br>
-<a name="myfootnote1">1</a>: (Custom application running on Autocad like CAD software)
+<a name="myfootnote1">1</a>: Custom application running on Autocad like CAD software
