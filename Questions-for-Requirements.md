@@ -80,6 +80,8 @@ What kind of UI is expected for mobile and web version if both needed?
 - Will everyone be able to report urgent requirements to a specific location after a disaster? Or will the data be entered only by limited number of authorized people? 
 - If yes to everyone, will the platform have user login system for everyone? Or will it be open-to-all website?
 - If everyone is able to report requirements what kind of verification technique should we use?
+- Can someone report an event or requirement without being the primary source i.e. see this from Twitter, then report it to the platform?
+- If they can how should we verify this information? Or should we categorize them as primary sources and secondary sources?
 
 </details>
 
