@@ -14,12 +14,18 @@ What kind of needs should be considered for the disaster victims?
 - Shelter
 - Communication
 
-What kind of information will we provide for the needs? 
+What kind of information will disaster victims provide?
  - Quantity
  - Deliver details ( which road, how to deliver...)
  - Responsible person 
  - Urgency level
  - Verification (there can be fake reports)
+
+What kind of information will action takers provide?
+- Quantity
+- Deliver details ( which road, how to deliver...)
+- Responsible person 
+- Time to arrive
 
 Should application also organize a delivery method for reaching small areas like Trendyol or Getir carriers? So it can have an order mechanism. 
 </details>
