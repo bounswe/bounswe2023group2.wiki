@@ -52,6 +52,7 @@ Should application also organize a delivery method for reaching small areas like
 - If there are multiple locations which is in need will they be considered seperate? 
 - What kind of Authorization Strategy -which determines who has access to what- for each user should be applied? Which user can access where, for read or write?
 - Will the app have any revenue?
+- Will the app check if the aid arrives in the region?
 </details>
 <details>
 <summary> Application UI details.</summary>
