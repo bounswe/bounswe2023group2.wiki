@@ -71,3 +71,4 @@ These are the requirements that are determined after the first meeting with the 
 
 &emsp; A user can follow a topic, so they can get notifications from certain topics. A driver can follow the driving actions(need for a driver) and road events(road is closed). Pushed notifications.
 
+* **The platform should have a web application and a native Android application.**
