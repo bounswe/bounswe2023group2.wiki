@@ -19,6 +19,7 @@
 * [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
 ## Project
 * [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)
+* [Informal Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Informal-Requirements)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
