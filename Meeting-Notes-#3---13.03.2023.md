@@ -2,7 +2,7 @@
 ```
 Date: 13/03/2023
 Time: 20.00
-Online/Offline: Online
+Online/Face-to-face: Online
 Location: Discord
 Duration: 40 minutes
 Note Taker: Mehmet Emin İpekdal
