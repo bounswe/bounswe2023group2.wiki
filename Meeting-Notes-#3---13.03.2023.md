@@ -47,4 +47,4 @@ Note Taker: Mehmet Emin İpekdal
 | **Item** | **Responsible Person** | **Due Date** |
 | -------- | ------------ | ---------------- |
 | Creating informal requirements | Begüm Arslan, Merve Gürbüz | 14/03/2023, 11.00 |
-| Preparing additional questions | Everyone | 14/03/2023 23.59 |
+| Preparing additional questions | Everyone | 14/03/2023, 23.59 |
