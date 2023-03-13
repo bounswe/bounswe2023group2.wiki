@@ -72,3 +72,6 @@ These are the requirements that are determined after the first meeting with the 
 &emsp; A user can follow a topic, so they can get notifications from certain topics. A driver can follow the driving actions(need for a driver) and road events(road is closed). Pushed notifications.
 
 * **The platform should have a web application and a native Android application.**
+* **The platform should provide all kinds of search functionality (e.g., search with filters, sort by date) for models.**
+* **The platform should use W3C Geolocation API [1] standard for implementing location-related information.** 
+* **The models in the platform (i.e., resources, events, actions) should be filled with rich meta-information: location, source, date, and/or anything related, so that the entity will have a semantic meaning, which would ultimately serve as a way to process/visualize information.**
