@@ -1,6 +1,7 @@
 # Welcome to Group 2
 ## Meetings
 * [Meeting - 1 (02.03.2023)](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023))
+* [Meeting - 2 (09.03.2023)](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023))
 
 ## Team Members
 * [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
