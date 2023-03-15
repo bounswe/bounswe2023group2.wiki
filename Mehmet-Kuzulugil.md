@@ -1,9 +1,10 @@
-<img src="https://avatars.githubusercontent.com/u/46297916?v=4" width="300" align="left"/>
+<img src="https://avatars.githubusercontent.com/u/46297916?v=4" width="160" align="left"/>
 
 # Personal Life
 Born in 1968 in Ankara. Admittance to BOUN CMPE in 1986. Dismissed in 1994.<br>
 Back to school in 2023. Determined to graduate before son begins university education.<br>
 _**Etc.**_ 
+
 # Professional Life
 Software "engineer" between 1993-2014.<br>
 Journalism since 2019.<br>
