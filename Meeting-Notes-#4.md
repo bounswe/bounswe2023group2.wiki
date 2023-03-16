@@ -20,22 +20,26 @@
 - [ ] Ramazan Burak Sarıtaş
 - [ ] Mehmet Kuzulugil
 ## Agenda
-* Static meeting day time and place.
-* Weekly Effort, peer working.
-* [Proposed] Remarks on requirements. Definition of i. workflow ii. Elements of the system etc. (The leader can decide on the amount of time for this and may limit at some point.)
-* [Proposed] Validation of the requirements. How we will validate them? Mockups? Some use cases to be discussed with Project Owner(s)
-* [Proposed] Open issues. Improvements. Reconsiderations (Check if the issues are valid for the group. Some might be cancelled, some might be considered to speed up.
-* [Proposed] Our collaboration tool. Github and Discord. Specifically using discussions feature to decide on tasks. (Considering pros and cons)  
-* [Proposed] Milestones. We may have a short discussion about that. And define an issue so that an assigned group member (or some members) works on defining the milestones. Probably not all of them but the ones which can be foreseen.
+1. Fixed meeting day time and place.
+2. Ways to document weekly Effort of team and team members
+3. Peer working - Should we do it?
+4. Elaborate on requirements. Planning for the draft document. Refining the information about the project by the team
+5. Tools and methods for the validation of the requirements. Specifically mockups
+6. Our collaboration tools. Github and Discord. How and when we will use them. 
+7. Using discussions feature to decide on tasks. (Considering pros and cons)  
 
-## Meeting Notes
-1. Weekly meeting time: Thursday 18.00 Hall (Will be booked before)
-2. Weekly report will be prepared for the group
-3. Peer working will be: 2 buddies (To catch up with)
-
+## Meeting Notes (Numbering is done according to the agenda)
+1. 
+1.1. Weekly meeting time: Thursday 18.00 Hall (Will be booked in advance)
+2. 
+2.1 Work reports will be issued weekly for the team. 
+2.2 Team members should also record their efforts for the project
+3. 
+3.1 Peer working is ok. Members of the team will pair with another for the benefit of information flow.
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
 | Action | link | Member | DD/MM @ HH.MM|
 | Example| usage | is | below | 
+| Issue: Weekly effort template| - | Begüm Arslan | |
 | Create a template| [#7](https://github.com/bounswe/bounswe2023group2/issues/7) | Egecan Serbester | 09/03 @16.59|
