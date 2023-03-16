@@ -1,0 +1,39 @@
+# Meeting#
+
+## Details
+🗓️   **Date:**  DD/MM/YYYY <br />
+🕖   **Time:**  17.00 - 18.30 <br />
+📍   **Location:** Zoom || Discord || BM || KK <br />
+📝   **Note Taker:** The last attendee :D <br />
+
+### Attendees
+- [ ] Aras Güngöre
+- [ ] Begüm Arslan
+- [ ] Cahid Enes Keleş
+- [ ] Ersel Çanakçılı
+- [ ] Egecan Serbester
+- [ ] Halil İbrahim Gürbüz
+- [ ] Hasan Bingölbali
+- [ ] Mehmet Emin İpekdal
+- [ ] Merve Gürbüz
+- [ ] Ömer Şahin Albayram
+- [ ] Ramazan Burak Sarıtaş
+## Agenda
+* 
+*
+*
+* [Proposed] Open issues. Improvements. Reconsiderations (Check if the issues are valid for the group. Some might be cancelled, some might be considered to speed up.
+* [Proposed] Our collaboration tool. Github and Discord. Specifically using discussions feature to decide on tasks. (Considering pros and cons)  
+* [Proposed] Milestones. We may have a short discussion about that. And define an issue so that an assigned group member (or some members) works on defining the milestones. Probably not all of them but the ones which can be foreseen.
+
+## Meeting Notes
+1.
+2.
+3.
+
+## Action Items
+|Action| Issue | Assignee(s) | Deadline |
+|---------|---|:-------------:|----------:|
+| Action | link | Member | DD/MM @ HH.MM|
+| Example| usage | is | below | 
+| Create a template| [#7](https://github.com/bounswe/bounswe2023group2/issues/7) | Egecan Serbester | 09/03 @16.59|
