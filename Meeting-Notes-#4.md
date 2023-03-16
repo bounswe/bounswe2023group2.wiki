@@ -1,7 +1,7 @@
 # Meeting 4
 
 ## Details
-🗓️   **Date:**  DD/MM/YYYY <br />
+🗓️   **Date:**  16/03/2014 <br />
 🕖   **Time:**  17.00 - 18.30 <br />
 📍   **Location:** Zoom || Discord || BM || KK <br />
 📝   **Note Taker:** The last attendee :D <br />
