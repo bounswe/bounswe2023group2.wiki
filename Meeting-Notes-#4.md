@@ -21,7 +21,8 @@
 ## Agenda
 * 
 *
-*
+* [Proposed] Validation of the requirements. How we will validate them? Mockups? Some use cases to be discussed with Project Owner(s)
+* [Proposed] Remarks on requirements. Definition of i. workflow ii. Elements of the system etc. (The leader can decide on the amount of time for this and may limit at some point.)
 * [Proposed] Open issues. Improvements. Reconsiderations (Check if the issues are valid for the group. Some might be cancelled, some might be considered to speed up.
 * [Proposed] Our collaboration tool. Github and Discord. Specifically using discussions feature to decide on tasks. (Considering pros and cons)  
 * [Proposed] Milestones. We may have a short discussion about that. And define an issue so that an assigned group member (or some members) works on defining the milestones. Probably not all of them but the ones which can be foreseen.
