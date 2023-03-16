@@ -30,12 +30,19 @@
 
 ## Meeting Notes (Numbering is done according to the agenda)
 1. 
+
 1.1. Weekly meeting time: Thursday 18.00 Hall (Will be booked in advance)
+
 2. 
+
 2.1 Work reports will be issued weekly for the team. 
+
 2.2 Team members should also record their efforts for the project
+
 3. 
+
 3.1 Peer working is ok. Members of the team will pair with another for the benefit of information flow.
+
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
