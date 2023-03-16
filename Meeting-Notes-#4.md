@@ -55,5 +55,5 @@ _Work in progress, to be completed by Friday noon_
 | Action | link | Member | DD/MM @ HH.MM|
 | Example| usage | is | below | 
 | Issue: Weekly effort template| - | Begüm Arslan | 18/03|
-| consult instructor: Other than glossary, using a concept map  | - | Begüm Arslan | 18/03|
+| consult instructor: Other than glossary, using a concept map  | - | Merve Gürbüz | 18/03|
 | Create a template| [#7](https://github.com/bounswe/bounswe2023group2/issues/7) | Egecan Serbester | 09/03 @16.59|
