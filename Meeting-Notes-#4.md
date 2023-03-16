@@ -20,8 +20,8 @@
 - [ ] Ramazan Burak Sarıtaş
 - [ ] Mehmet Kuzulugil
 ## Agenda
-* 
-*
+* Static meeting day time and place.
+* Weekly Effort, peer working.
 * [Proposed] Remarks on requirements. Definition of i. workflow ii. Elements of the system etc. (The leader can decide on the amount of time for this and may limit at some point.)
 * [Proposed] Validation of the requirements. How we will validate them? Mockups? Some use cases to be discussed with Project Owner(s)
 * [Proposed] Open issues. Improvements. Reconsiderations (Check if the issues are valid for the group. Some might be cancelled, some might be considered to speed up.
