@@ -29,9 +29,9 @@
 * [Proposed] Milestones. We may have a short discussion about that. And define an issue so that an assigned group member (or some members) works on defining the milestones. Probably not all of them but the ones which can be foreseen.
 
 ## Meeting Notes
-1.
-2.
-3.
+1. Weekly meeting time: Thursday 18.00 Hall (Will be booked before)
+2. Weekly report will be prepared for the group
+3. Peer working will be: 2 buddies (To catch up with)
 
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
