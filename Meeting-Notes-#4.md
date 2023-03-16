@@ -18,6 +18,7 @@
 - [ ] Merve Gürbüz
 - [ ] Ömer Şahin Albayram
 - [ ] Ramazan Burak Sarıtaş
+- [ ] Mehmet Kuzulugil
 ## Agenda
 * 
 *
