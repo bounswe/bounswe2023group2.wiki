@@ -62,7 +62,7 @@ _Final draft - Still the participants may check and add_
     1. Seems an effective tool to resolve issues, finalize specific tasks (needing common knowledge and agreement)
     2. A Rules for Discussions page should be prepared/drafted
     3. We can finalize the RfD page after a discussion in discussions tool!
-8. Github çalışması/araştırması: Milestone, discussion ve Project kullanımı
+8. Github research: Milestones, discussions and Projects
 
 ### Addendum - Discussions and postponed issues
 During the meeting, some issues were raised by group members, but were only noted for future discussion. These will be noted here for clarity.
