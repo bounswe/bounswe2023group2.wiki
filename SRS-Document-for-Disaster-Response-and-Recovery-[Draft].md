@@ -55,7 +55,7 @@ BOUN - CMPE 352 - Spring 2023
 ## 2.1. Workflow - Process
 To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
 ## 2.2. Definitions: Conceptual elements
-The rest of the document refers to the elements defined here in this section. Concepts, operators or information are defined and elaborated.
+Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
 * Collection centres
 * Providers
