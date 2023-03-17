@@ -114,6 +114,7 @@ Information about registered users will be represented as "Profile" information.
 5. Users' profile information will be subject to verification, correction and deletion by users having the rights to do.
 6. Users shall be designated to operational roles by users having the rights to do so.
 7. Users shall be able to confirm or reject the operational roles they are designated.
+8. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information. 
         
     
 ## 2.5. User Actions
