@@ -36,7 +36,7 @@ Group 2
 BOUN - CMPE 352 - Spring 2023
 
 # Table of Contents
-Unfortunately Github markdown does not support automatic TOC. So will be added manually - or using a processor program
+[TODO: Remove this - When docjob is done] Unfortunately Github markdown does not support automatic TOC. So will be added manually - or using a processor program
 
 ## Revision History
 
@@ -49,7 +49,7 @@ Unfortunately Github markdown does not support automatic TOC. So will be added m
 ## 1.2. Document conventions
 ## 1.3. Product scope
 ## 1.4. References
-_Should be written with relevant information. References are important. And should be._
+[TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
 
 # 2. Functional Requirements
 ## 2.1. Workflow - Process
