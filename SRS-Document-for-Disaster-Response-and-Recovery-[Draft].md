@@ -74,13 +74,15 @@ _Information providers, verifiers, administrators belong to this (doctors, truck
 
 ## 2.3. Account Features
 ## 2.4. Profile
-Information about registered users will be represented as "Profile" information. Profile information for a user consists of:
+Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. Profile information for a user consists of:
 * Personal data
     * Date of Birth
 * Formation data
     * Education
     * Health data
     * Works at/works as
+    * Marital status
+    * Children/respondents
 * Contact data
     * Address
     * Phone
