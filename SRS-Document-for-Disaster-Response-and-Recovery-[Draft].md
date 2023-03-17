@@ -79,8 +79,29 @@ Information about registered users will be represented as "Profile" information.
     * Date of Birth
 * Formation data
     * Education
+    * Health data
+    * Works at/works as
+* Contact data
+    * Address
+    * Phone
+    * E-mail
+    * Free format info for contacting them
+    * Second contact (Contact info of a relative, close friend etc.)
+* Operational data
+    * Specialities
+        * Definition
+        * Level
+        * Documented/certified by
+        * Uses
+            * Device, vehicle, instrument etc
+            * Certificates (e.g. Drivers license info)
     * Languages spoken
-    * Fields of Interest
+        * Language
+        * Level
+    * Professions
+    * Health problems/alergies etc.
+        
+    
 ## 2.5. User Actions
 ## 2.6. Admin
 
