@@ -105,7 +105,7 @@ TODO: The group will discuss whether to include in the model/workflow
     * Taxonomy of needs
     * Examples
 * Actors<br>
-_Information providers, verifiers, administrators belong to this (doctors, trucks or blankets don't)_
+_Information providers, verifiers, administrators belong to this (doctors, trucks, blankets or people in need don't)_
     * Taxonomy of actors
     * Examples
 * System Roles
