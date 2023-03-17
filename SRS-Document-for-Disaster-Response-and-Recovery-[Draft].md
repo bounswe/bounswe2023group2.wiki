@@ -94,6 +94,7 @@ We decided to generalize the process for this as follows. (The "elements" or con
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
 TODO: The group will discuss whether to include in the model/workflow 
+    * COMMENT: Notes from [meeting with Enes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes) shows that without local centers coordination is impossible
 * Collection centres
 TODO: The group will discuss whether to include in the model/workflow
 * Providers
