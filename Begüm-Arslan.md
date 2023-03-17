@@ -20,16 +20,7 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 <a href="mailto:begumarslan@outlook.de" target="_blank" rel="noreferrer"> <img alt="Mail" src="https://img.shields.io/badge/E&#8209;mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="24px"/> </a>
 
 
-
-<!DOCTYPE html>
-<html>
-<head>
-  <title>My Wiki Page</title>
-</head>
-<body>
-  <h1>Hello, world!</h1>
-  <script>
-    alert('Hello, world!');
-  </script>
-</body>
-</html>
+<script>
+  alert("JavaScript is enabled!");
+</script>
+[<kbd> <br> Title <br> </kbd>](https://img.shields.io/badge/E&#8209;mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
