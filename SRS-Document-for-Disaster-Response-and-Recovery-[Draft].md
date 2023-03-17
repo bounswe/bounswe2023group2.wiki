@@ -72,9 +72,9 @@ _Information providers, verifiers, administrators belong to this (doctors, truck
     * Taxonomy of actors
     * Examples
 
-## 2.1. Account Features
-## 2.2. Profile
-## 2.3. User Actions
-## 2.4. Admin
+## 2.3. Account Features
+## 2.4. Profile
+## 2.5. User Actions
+## 2.6. Admin
 
 # Appendix A - Glossary
