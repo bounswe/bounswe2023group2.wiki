@@ -54,7 +54,7 @@ BOUN - CMPE 352 - Spring 2023
 # 2. Functional Requirements
 ## 2.1. Workflow - Process
 
-
+TODO: Shall/should distinction is a bit mixed here should review 
 To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
 
 As stated in the introduction section, disasters being exceptional events require non ordinary responses by both corporate structures and individuals with unusual amounts through various and unconventional ways.
