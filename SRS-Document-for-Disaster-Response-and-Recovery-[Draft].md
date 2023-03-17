@@ -84,20 +84,23 @@ We decided to generalize the process for this as follows. (The "elements" or con
         * The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
         * The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
         * Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
-
-
+    * Verification activities
+        * Any record (need/demand, resource declaration, information) should have a verification state. 
+        * By default the verification state is assigned according to the "reliability" of the recording user.
+        * Authorized users shall be able to change the verification state or assign a user/users to verify.
 
 [](#definitions-section)
 ## 2.2. Definitions: Conceptual elements)
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
+TODO: The group will discuss whether to include in the model/workflow 
 * Collection centres
+TODO: The group will discuss whether to include in the model/workflow
 * Providers
 * Demanders
 * Resources
     * Taxonomy of resources
     * Examples
-
 * Needs
     * Taxonomy of needs
     * Examples
