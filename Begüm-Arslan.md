@@ -19,4 +19,19 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 
 <a href="mailto:begumarslan@outlook.de" target="_blank" rel="noreferrer"> <img alt="Mail" src="https://img.shields.io/badge/E&#8209;mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="24px"/> </a>
 
-  
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Wiki Page</title>
+  <script>
+    function createWeeklyEffortPage(title, template) {
+      console.log('Hello, world!')
+    }
+  </script>
+</head>
+<body>
+  <h1>Welcome to my wiki page</h1>
+  <button onclick="createWeeklyEffortPage('Week 1', 'Weekly Effort Template')">Create Weekly Effort Page</button>
+</body>
+</html>
