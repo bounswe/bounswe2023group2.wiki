@@ -40,8 +40,9 @@ Unfortunately Github markdown does not support automatic TOC. So will be added m
 
 ## Revision History
 
-|Name|Date|Reason for Change|Version|
-|Empty Draft|March, 17 2023|Document created with minimal content|
+|Name| Date | Reason for Change | Version |
+|---------|---|:-------------:|----------:|
+|Empty Draft|March, 17 2023|Document created with minimal content| Draft 0.1 |
 
 # 1. Introduction
 ## Glossary
