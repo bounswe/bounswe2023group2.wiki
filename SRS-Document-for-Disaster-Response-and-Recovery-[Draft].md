@@ -110,7 +110,7 @@ _Information providers, verifiers, administrators belong to this (doctors, truck
     * Examples
 * System Roles
  
-_Static Operational roles mentioned belove in Profiles section. Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
+_Static Operational roles mentioned belove in [Profiles](#24-profile section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
 
 ## 2.3. Account Features
 ## 2.4. Profile
