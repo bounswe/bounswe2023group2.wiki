@@ -45,11 +45,36 @@ Unfortunately Github markdown does not support automatic TOC. So will be added m
 |Empty Draft|March, 17 2023|Document created with minimal content| Draft 0.1 |
 
 # 1. Introduction
-## Glossary
-## Concept Map
-## Project Scope
+## 1.1. Purpose
+## 1.2. Document conventions
+## 1.3. Product scope
+## 1.4. References
+_Should be written with relevant information. References are important. And should be._
+
 # 2. Functional Requirements
+## 2.1. Workflow - Process
+To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
+## 2.2. Definitions: Conceptual elements
+The rest of the document refers to the elements defined here in this section. Concepts, operators or information are defined and elaborated.
+* Distribution centres
+* Collection centres
+* Providers
+* Demanders
+* Resources
+    * Taxonomy of resources
+    * Examples
+
+* Needs
+    * Taxonomy of needs
+    * Examples
+* Actors<br>
+_Information providers, verifiers, administrators belong to this (doctors, trucks or blankets don't)_
+    * Taxonomy of actors
+    * Examples
+
 ## 2.1. Account Features
 ## 2.2. Profile
 ## 2.3. User Actions
 ## 2.4. Admin
+
+# Appendix A - Glossary
