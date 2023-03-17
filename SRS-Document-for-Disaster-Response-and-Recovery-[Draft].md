@@ -86,9 +86,8 @@ We decided to generalize the process for this as follows. (The "elements" or con
 
 
 
-[Definitions]
-
-## 2.2. Definitions: Conceptual elements
+[](#definitions-section)
+## 2.2. Definitions: Conceptual elements)
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
 * Collection centres
