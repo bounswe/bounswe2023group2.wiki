@@ -1,0 +1,54 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/46297916/225848868-80d3feec-e643-45ca-b67a-126f2a1a99c5.png" width="100" height="100">
+</p>
+
+
+<p align="center">
+Work on progress
+</p>
+
+Software Requirements Specification [Draft]<br>
+for<br>
+System for Disaster Response and Recovery - Information and Action 
+<br>
+March, 18 2023
+<br>
+<br>
+
+**Prepared by:**<br>
+Group 2
+
+**Members**<br>
+- [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
+- [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
+- [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
+- [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
+- [Ersel Çanakçili](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
+- [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
+- [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
+- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
+- [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/Ömer-Şahin-Albayram)
+- [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
+- [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+
+**Prepared for**<br>
+BOUN - CMPE 352 - Spring 2023
+
+# Table of Contents
+Unfortunately Github markdown does not support automatic TOC. So will be added manually - or using a processor program
+
+## Revision History
+
+|Name|Date|Reason for Change|Version|
+|Empty Draft|March, 17 2023|Document created with minimal content|
+
+# 1. Introduction
+## Glossary
+## Concept Map
+## Project Scope
+# 2. Functional Requirements
+## 2.1. Account Features
+## 2.2. Profile
+## 2.3. User Actions
+## 2.4. Admin
