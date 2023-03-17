@@ -36,7 +36,7 @@ _Final draft - Still the participants may check and add_
     1. Work reports will be issued weekly for the team. 
     2. Team members should also record their efforts for the project
 3. Peer working
-    1. Peer working is ok. Members of the team will pair with another for the benefit of information flow.
+    1. Peer working is ok. Members of the team will pair with one another for the benefit of information flow.
 4. Requirements document
     1. Reviewed the structure of recent years' projects. Discussed about their significance for our specific task.
         1. A glossary will be presented before the effective content
