@@ -26,9 +26,10 @@
 5. Tools and methods for the validation of the requirements. Specifically mockups
 6. Our collaboration tools. Github and Discord. How and when we will use them. 
 7. Using discussions feature to decide on tasks. (Considering pros and cons)  
+8. Milestones
 
 ## Meeting Notes (Numbering is done according to the agenda)
-_Work in progress, to be completed by Friday noon_
+_Final draft - Still the participants may check and add_
 1. Fixed MT
     1. Weekly meeting time: Thursday 18.00 Hall (Will be booked in advance)
 2. Weekly reports
@@ -47,6 +48,27 @@ _Work in progress, to be completed by Friday noon_
            1. Account features - Login, authentication, registration etc. Egecan, Begüm
            2. Profiles - Not only the general profile information about the users but some details about their operational roles Mehmet, Aras
            3. User Actions - We will also be defining (in an indirect way) the operations - Hasan, Merve, Burak 
+        2. About the details
+           1. Account definitions is about the users. It is possible that system users with specific abilities (a doctor, a rescue expert, a diver) exist. But this information will be represented as a resource.
+           2. User profile is not only a static and non-operational information about the user. Some operational roles (in the workflow and the work in the area) will also be stored in the user profiles and possible extensions to the software itself may be considered.
+           3. User actions should be classified according to the "level of verification/reliability" of the users. User actions should be limited (or changed in effect) for unauthorized users self registering users.
+           4. About the "admin" role. Should be elaborated. A power user with technical abilities? Or operational rights and roles?  
+           5. Application should not divert between mobile and web/desktop regarding functionalities. 
+           6. The definition of entities in the system will be documented in related user actions. Alternative: A conceptual glossary should be introduced in the document, defining the entities and data entries of the system. So the user actions simply refers to these definitions.
+5. We will need the mockup tool later, so we have time. But "miro" is strongly recommended by members of the group.
+6. Github and Discord use
+    1. Issues in github. The group will communicate using discord to stimulate and inform members abount issues. "Issue completed" messages explicitly written to discord will keep the group updated. A new channel for this specific use in Discord?
+7. Using discussions in github
+    1. Seems an effective tool to resolve issues, finalize specific tasks (needing common knowledge and agreement)
+    2. A Rules for Discussions page should be prepared/drafted
+    3. We can finalize the RfD page after a discussion in discussions tool!
+8. Github çalışması/araştırması: Milestone, discussion ve Project kullanımı
+
+### Addendum - Discussions and postponed issues
+During the meeting, some issues were raised by group members, but were only noted for future discussion. These will be noted here for clarity.
+1. A workflow should be defined and presented to the Project Owner (This will support the validation) - [Mehmet Kuzulugil]
+2. Dilemma: Any user and unauthorized guests should also benefit using the system vs. Security and protection are important so the software should not be available for the public domain. [Should be resolved later - best of both worlds solution is possible?]
+3. "Good intention" for the users is assumed. But still ways to ensure the information provided by the users are to be designed.  
 
 
 ## Action Items
@@ -55,3 +77,6 @@ _Work in progress, to be completed by Friday noon_
 | Action | link | Member | DD/MM @ HH.MM|
 | Issue: Weekly effort template| - | Begüm Arslan | 18/03|
 | consult instructor: Other than glossary, using a concept map  | - | Merve Gürbüz | 18/03|
+| Appointed sections of the SRS-Draft will be written   | - | As described above | 18/03|
+| Issues will be declared and assigned about the SRS-Draft  | - | Begüm Aslan | 18/03|
+| Research/learn github features mentioned above  | - | Not assigned | xx/xx|
