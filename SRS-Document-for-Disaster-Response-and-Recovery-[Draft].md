@@ -102,11 +102,16 @@ Information about registered users will be represented as "Profile" information.
         * Level
     * Professions
     * Health problems/alergies etc.
+* Static Operational Roles
+    * Role/Authority type
+    * Context
 1. Users shall have their profile information recorded 
 2. Users shall be able to display profile information details. 
 3. Users shall be able to select which details of their profile information will be publicly displayed.
-4. Users shall be able to edit their profile info. (Verification 
-5. 
+4. Users shall be able to edit their profile info. 
+5. Users' profile information will be subject to verification, correction and deletion by users having the rights to do.
+6. Users shall be designated to operational roles by users having the rights to do so.
+7. Users shall be able to confirm or reject the operational roles they are designated.
         
     
 ## 2.5. User Actions
