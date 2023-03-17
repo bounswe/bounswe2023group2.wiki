@@ -9,7 +9,7 @@ Work on progress
 
 Software Requirements Specification [Draft]<br>
 for<br>
-System for Disaster Response and Recovery - Information and Action 
+Disaster Response and Recovery - Information and Action 
 <br>
 March, 18 2023
 <br>
