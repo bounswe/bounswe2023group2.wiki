@@ -65,7 +65,7 @@ Needs should be met by the declared resources and resources should be found/requ
 
 Information is also a crucial issue. Collecting, verifying and sharing information in a useful and structured manner is needed.
 
-We decided to generalize the process for this as follows:
+We decided to generalize the process for this as follows. (The "elements" or concepts of the system are defined in the definitions section:
 
 * Arising situation
     * Various types of resources is dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, even accommodation. 
@@ -78,11 +78,15 @@ We decided to generalize the process for this as follows:
         * All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
         * Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
     * Actions to be taken
+        * The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
         * Recorded resources should be notified about recorded needs and demands meeting their abilities.
-        * The administrative bodies using the software should be able to 
+        * Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
+        * The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
+        * The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. 
 
 
-## 2.2. Definitions: Conceptual elements
+
+[Definitions]## 2.2. Definitions: Conceptual elements
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
 * Collection centres
