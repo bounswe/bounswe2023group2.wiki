@@ -65,7 +65,7 @@ Needs should be met by the declared resources and resources should be found/requ
 
 Information is also a crucial issue. Collecting, verifying and sharing information in a useful and structured manner is needed.
 
-We decided to generalize the process for this as follows. (The "elements" or concepts of the system are defined in the [definitions](#22-definitions-conceptual-elements) section:
+We decided to generalize the process for this as follows. (The "elements" or concepts of the system are defined in the [definitions](#22-definitions-conceptual-elements) section)
 
 * Arising situation
     * Various types of resources is dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, even accommodation. 
