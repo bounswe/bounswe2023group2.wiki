@@ -53,7 +53,20 @@ BOUN - CMPE 352 - Spring 2023
 
 # 2. Functional Requirements
 ## 2.1. Workflow - Process
+
+
 To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
+As stated in the introduction section, disasters being exceptional events require non ordinary responses by both corporate structures and individuals with unusual amounts through various and unconventional ways.
+Needs of individuals and social/governmental bodies arise, while excessive amounts of resources by both individuals and corporate structures are declared for help.
+Needs should be met by the declared resources and resources should be found/requested for needs.
+Information is also a crucial issue. Collecting, verifying and sharing information in a useful and structured manner is needed.
+We decided to generalize the process for this as follows:
+* Arising situation
+    * Various types of resources is dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, even accommodation. 
+    * Various types of needs are declared by individuals, social or administrative bodies. Through defined, formal or undefined and informal channels.
+    * Various types of information circulate.     
+* Response
+    * All resources should be recorded with according data
 ## 2.2. Definitions: Conceptual elements
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
