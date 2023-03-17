@@ -71,7 +71,8 @@ The rest of the document refers to the elements defined here in this section. Co
 _Information providers, verifiers, administrators belong to this (doctors, trucks or blankets don't)_
     * Taxonomy of actors
     * Examples
-* Roles 
+* System Roles
+ 
 _Static Operational roles mentioned belove in Profiles section. Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
 
 ## 2.3. Account Features
