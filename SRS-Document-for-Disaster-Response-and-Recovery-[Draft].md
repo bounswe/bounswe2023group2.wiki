@@ -104,7 +104,7 @@ Information about registered users will be represented as "Profile" information.
         * Level
     * Professions
     * Health problems/alergies etc.
-* Static Operational Roles
+* System roles - User software rights/duties
     * Role/Authority type
     * Context
 1. Users shall have their profile information recorded 
