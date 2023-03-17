@@ -30,4 +30,4 @@
 * [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
 * [Weekly Effort Template](https://github.com/bounswe/bounswe2023group2/wiki/Weekly-Effort-Template)
 ## Interviews
-* [Meeting with Enes]()
+* [Meeting with Enes](https://github.com/bounswe/bounswe2023group2/wiki/_new)
