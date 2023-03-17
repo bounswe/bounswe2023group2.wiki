@@ -9,6 +9,7 @@ Work on progress
 # 1. Introduction
 ## Glossary
 ## Concept Map
+## Project Scope
 # 2. Functional Requirements
 ## 2.1. Account Features
 ## 2.2. Profile
