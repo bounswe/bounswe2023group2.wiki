@@ -20,7 +20,50 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 <a href="mailto:begumarslan@outlook.de" target="_blank" rel="noreferrer"> <img alt="Mail" src="https://img.shields.io/badge/E&#8209;mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="24px"/> </a>
 
 
-<script>
-  alert("JavaScript is enabled!");
-</script>
-[<kbd> <br> Title <br> </kbd>](https://img.shields.io/badge/E&#8209;mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+## Weekly Effort
+<details>
+<summary>Week 1</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended [Acquaintance Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting |   1 hr|
+| Created personal wiki page | Documentation | - |
+| Created research wiki page | Documentation | - |
+
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to and took notes in [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min |
+| Created questions for requirments    | Documentation | - |
+
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Online Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023)| Meeting | 40 min |
+| Created Informal Requirements | Documentation | - |
+
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to and took notes in [Interview with Enes]()| Meeting | 60 min |
+| Attended to and took notes in [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
+| Created Weekly Effort template | Documentation | 20 min |
+| Created Issues for Requirements | Documentation | 30 min |
+
+
+</details>
