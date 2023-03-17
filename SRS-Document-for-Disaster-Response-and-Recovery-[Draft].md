@@ -72,7 +72,16 @@ We decided to generalize the process for this as follows:
     * Various types of needs are declared by individuals, social or administrative bodies. Through defined, formal or undefined and informal channels.
     * Various types of information circulate.     
 * Response
-    * All resources should be recorded with according data
+    * Content/symantic structure of data
+        * All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
+        * All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
+        * All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
+        * Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
+    * Actions to be taken
+        * Recorded resources should be notified about recorded needs and demands meeting their abilities.
+        * The administrative bodies using the software should be able to 
+
+
 ## 2.2. Definitions: Conceptual elements
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
