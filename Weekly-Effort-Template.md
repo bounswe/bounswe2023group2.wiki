@@ -1,3 +1,4 @@
+## Weekly Effort
 <details>
 <summary>Week 1</summary>
 
