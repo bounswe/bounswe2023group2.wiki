@@ -79,10 +79,11 @@ We decided to generalize the process for this as follows. (The "elements" or con
         * Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
     * Actions to be taken
         * The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
-        * Recorded resources should be notified about recorded needs and demands meeting their abilities.
+        * Recorded resources should be notified about recorded needs and demands meeting their abilities. Through notifications to system users which are the owner of the resource information. The user may be the provider themselves or the user who registered the information to the system.
         * Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
         * The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
-        * The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. 
+        * The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
+        * Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
 
 
 
