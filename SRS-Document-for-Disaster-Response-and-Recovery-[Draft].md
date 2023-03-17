@@ -102,6 +102,11 @@ Information about registered users will be represented as "Profile" information.
         * Level
     * Professions
     * Health problems/alergies etc.
+1. Users shall have their profile information recorded 
+2. Users shall be able to display profile information details. 
+3. Users shall be able to select which details of their profile information will be publicly displayed.
+4. Users shall be able to edit their profile info. (Verification 
+5. 
         
     
 ## 2.5. User Actions
