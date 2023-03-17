@@ -74,6 +74,13 @@ _Information providers, verifiers, administrators belong to this (doctors, truck
 
 ## 2.3. Account Features
 ## 2.4. Profile
+Information about registered users will be represented as "Profile" information. Profile information for a user consists of:
+* Personal data
+    * Date of Birth
+* Formation data
+    * Education
+    * Languages spoken
+    * Fields of Interest
 ## 2.5. User Actions
 ## 2.6. Admin
 
