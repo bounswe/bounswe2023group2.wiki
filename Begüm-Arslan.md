@@ -64,6 +64,7 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 | Attended to and took notes in [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
 | Created Weekly Effort template | Documentation | 20 min |
 | Created Issues for Requirements | Documentation | 30 min |
+| Created the page for interview | Documentation | 60 min |
 
 
 </details>
