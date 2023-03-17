@@ -59,7 +59,7 @@ To draft the functional requirements, we need to put a brief description of the 
 
 As stated in the introduction section, disasters being exceptional events require non ordinary responses by both corporate structures and individuals with unusual amounts through various and unconventional ways.
 
-Needs of individuals and social/governmental bodies arise, while excessive amounts of resources by both individuals and corporate structures are declared for help.
+Needs of individuals and social/administrative bodies arise, while excessive amounts of resources by both individuals and corporate structures are declared for help.
 
 Needs should be met by the declared resources and resources should be found/requested for needs.
 
