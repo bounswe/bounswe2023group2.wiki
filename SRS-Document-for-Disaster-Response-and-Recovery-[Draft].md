@@ -67,11 +67,18 @@ Information is also a crucial issue. Collecting, verifying and sharing informati
 
 We decided to generalize the process for this as follows. (The "elements" or concepts of the system are defined in the [definitions](#22-definitions-conceptual-elements) section)
 
-* Arising situation
-    * Various types of resources is dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, even accommodation. 
-    * Various types of needs are declared by individuals, social or administrative bodies. Through defined, formal or undefined and informal channels.
-    * Various types of information circulate.     
-* Response
+### 2.1.1. Arising situation
+
+#### 2.1.1.1. Resources declared
+Various types of resources is dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, even accommodation. 
+
+#### 2.1.1.2. Needs announced
+Various types of needs are declared by individuals, social or administrative bodies. Through defined, formal or undefined and informal channels.
+#### 2.1.1.3. Information
+Various types of information circulate.     
+
+### 2.1.2. Response
+
     * Content/symantic structure of data
         * All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
         * All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
