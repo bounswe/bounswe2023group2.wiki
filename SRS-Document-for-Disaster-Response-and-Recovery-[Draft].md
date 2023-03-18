@@ -110,7 +110,20 @@ Various types of information circulate.
 Referrals to the elements defined in this section will be present in other parts of the document. Concepts, operators, or information are defined and elaborated.
 
 ### 2.2.3. Providers
-1. Providers are entities declaring resources. (e.g. Someone giving away a given amount of food voluntarily, Some doctor, volunteering to work) Providers are not users. 
+1. Providers are entities declaring resources. (e.g. Someone giving away a given amount of food voluntarily, Some doctor, volunteering to work) Providers are not users. Users (subjects logging on the system) may declares themselves as providers or delegate providers on the system.
+    1. A provider is linked to a system user by definition. (One user to many provider relation) Cases are: a. provider is an active user of the system. b. provider is delegated by an active user of the system (The user is in contact or is responsible of contacting the provider in this case)
+    2. Providers declare available resources.
+    3. Any contact by the system (including notifications) with the provider will be done via the linked user.
+
+2. Users -> Providers -> Resources... Redundancy will be eliminated in this schema in certain limits. If a user declares themselves as a provider, the profile of the user will be duplicated to the provider data. [#Tobediscussed]
+
+3. Providers are static elements of the system. The case of a doctor, for instance, being a provider might be confusing. So it is a good example to understand the distinctions.
+    1. A doctor declares himself/herself to be available from A_DATE to/until B_DATE in ACTIY. And declares that he/she is ready to serve as a orhopedist surgeon. The doctor as a person with a name and ID is a provider here. The resource declared is "an orthopedist surgeon who is available between A_DATE and B_DATE in ACITY. 
+    2. The same doctor may declare himself/herself as a rescue expert. This time he declares self as a human resource, but not a doctor this time.
+    3. Individuals, communities, foundations even governmental bodies can be declared as providers. For different types of resources: Human resources, food, clothing, machinery, trucks etc. 
+
+
+
 
 ### 2.2.4. Demanders
 
