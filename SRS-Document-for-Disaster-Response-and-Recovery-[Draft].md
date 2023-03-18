@@ -44,15 +44,20 @@ BOUN - CMPE 352 - Spring 2023
 |---------|---|:-------------:|----------:|
 |Empty Draft|March, 17 2023|Document created with minimal content| Draft 0.1 |
 
-<details><summary><h1>1. Introduction</h1></summary>
+<details><summary><h1> 1. Introduction</h1></summary>
+
 ## 1.1. Purpose
+
 ## 1.2. Document conventions
+
 ## 1.3. Product scope
+
 ## 1.4. References
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
 
-<details><summary><h1>2. Functional Requirements</h1></summary>
-<details><summary><h2>2.1. Process</h2></summary>
+<details><summary><h1> 2. Functional Requirements</h1></summary>
+
+<details><summary><h2> 2.1. Process</h2></summary>
 
 TODO: Shall/should distinction is a bit mixed here should review 
 To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
