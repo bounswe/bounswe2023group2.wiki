@@ -21,6 +21,7 @@
 * [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)
 * [Informal Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Informal-Requirements)
 * [Requirements - Draft](https://github.com/bounswe/bounswe2023group2/wiki/SRS-Document-for-Disaster-Response-and-Recovery-%5BDraft%5D)
+* [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
