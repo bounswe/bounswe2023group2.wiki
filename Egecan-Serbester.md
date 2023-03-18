@@ -58,6 +58,7 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 | -------- | -------- | -------- |
 | Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
 | Creating Weekly Effort Template | Documentation | 20 min |
+| Meet with Begum for Account Features and Creating Mock-ups| Meeting & Documentation | 2 hr |
 </details>
 
 
