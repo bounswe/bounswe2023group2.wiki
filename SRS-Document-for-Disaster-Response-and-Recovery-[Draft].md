@@ -99,7 +99,7 @@ Various types of information circulate.
 #### 2.1.2.3. Verification activities
 1. Any record (need/demand, resource declaration, information) should have a verification state. 
 2. By default the verification state is assigned according to the "reliability" of the recording user.
-3. Authorized users shall be able to change the verification state or assign a user/users to verify.
+3. Authorized users shall be able to change the verification state or assign a resource to verify.
 
 ## 2.2. Definitions: Conceptual elements)
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
@@ -116,35 +116,33 @@ TODO: The group will discuss whether to include in the model/workflow
 ### 2.2.4. Demanders
 
 ### 2.2.5. Resources
-    * Taxonomy of resources
-    * Examples
+* TODO: Taxonomy of resources and examples should be listed here
 
 ### 2.2.6. Needs
-    * Taxonomy of needs
-    * Examples
+* TODO: Taxonomy of needs and examples listed here
 
 ### 2.2.7. System Roles
  
-_Static Operational roles mentioned belove in [Profiles](#24-profile) section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
+TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
 
 ## 2.3. Account Features
 ## 2.4. Profile
 Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. Profile information for a user consists of:
-* Personal data
+### 2.4.1. Personal data
     * Date of Birth
-* Formation data
+### 2.4.2. Formation data
     * Education
     * Health data
     * Works at/works as
     * Marital status
     * Children/respondents
-* Contact data
+### 2.4.3. Contact data
     * Address
     * Phone
     * E-mail
     * Free format info for contacting them
     * Second contact (Contact info of a relative, close friend etc.)
-* Operational data
+### 2.4.4. Operational data
     * Specialities
         * Definition
         * Level
@@ -157,7 +155,7 @@ Information about registered users will be represented as "Profile" information.
         * Level
     * Professions
     * Health problems/alergies etc.
-* System roles - User software rights/duties
+### 2.4.5. System roles - User software rights/duties
     * Role/Authority type
     * Context
 1. Users shall have their profile information recorded 
