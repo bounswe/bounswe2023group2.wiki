@@ -151,10 +151,15 @@ Information about registered users will be represented as "Profile" information.
 Profile information for a user consists of:
 
 #### 2.4.1.1. Personal data
-1. Date of Birth
+1. Name and Surname
+2. Place of Birth
+3. Date of Birth
+4. Nationality
+5. ID number
+
 #### 2.4.1.2. Formation data
-1. Education
-2. Health data
+1. Educational background
+2. Health status
 3. Works at/works as
 4. Marital status
 5. Children/respondents
@@ -163,8 +168,9 @@ Profile information for a user consists of:
 1. Address
 2. Phone
 3. E-mail
-4. Free format info for contacting them
-5. Second contact (Contact info of a relative, close friend etc.)
+4. Social media links
+5. Free format info for contacting them
+6. Second contact (Contact info of a relative, close friend etc.)
 
 #### 2.4.1.4. Operational data
 1. Specialities
@@ -172,19 +178,20 @@ Profile information for a user consists of:
 * Level
 * Documented/certified by
     * Uses
-        * Device, vehicle, instrument etc
+        * Device, vehicle, instrument etc.
         * Certificates (e.g. Drivers license info)
 2. Languages spoken
-    * Language.  
+    * Language
     * Level
 3. Professions
 4. Health problems/alergies etc.
 
 #### 2.4.1.5. System roles - User software rights/duties
-  1. Role/Authority type
-  2. Context
+1. Role/Authority type
+2. Context
+
 ### 2.4.2. Profile data in action
-1. Users shall have their profile information recorded 
+1. Users shall have their profile information recorded.
 2. Users shall be able to display profile information details. 
 3. Users shall be able to select which details of their profile information will be publicly displayed.
 4. Users shall be able to edit their profile info. 
@@ -193,7 +200,7 @@ Profile information for a user consists of:
 7. Users shall be able to confirm or reject the operational roles they are designated.
 8. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information. 
 </details>        
-    
+
 <details><summary><h2> 2.5. User Actions</h2></summary>
 </details>
 <details><summary><h2> 2.6. Admin</h2></summary>
