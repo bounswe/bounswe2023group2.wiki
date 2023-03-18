@@ -129,35 +129,37 @@ TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) sect
 ## 2.4. Profile
 Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. Profile information for a user consists of:
 ### 2.4.1. Personal data
-    * Date of Birth
+1. Date of Birth
 ### 2.4.2. Formation data
-    * Education
-    * Health data
-    * Works at/works as
-    * Marital status
-    * Children/respondents
+1. Education
+2. Health data
+3. Works at/works as
+4. Marital status
+5. Children/respondents
 ### 2.4.3. Contact data
-    * Address
-    * Phone
-    * E-mail
-    * Free format info for contacting them
-    * Second contact (Contact info of a relative, close friend etc.)
+1. Address
+2. Phone
+3. E-mail
+4. Free format info for contacting them
+5. Second contact (Contact info of a relative, close friend etc.)
 ### 2.4.4. Operational data
-    * Specialities
-        * Definition
-        * Level
-        * Documented/certified by
-        * Uses
-            * Device, vehicle, instrument etc
-            * Certificates (e.g. Drivers license info)
-    * Languages spoken
-        * Language
-        * Level
-    * Professions
-    * Health problems/alergies etc.
+1. Specialities
+* Definition
+* Level
+* Documented/certified by
+* Uses
+    * Device, vehicle, instrument etc
+    * Certificates (e.g. Drivers license info)
+* Languages spoken
+    * Language.  
+    * Level
+* Professions
+* Health problems/alergies etc.
+
 ### 2.4.5. System roles - User software rights/duties
-    * Role/Authority type
-    * Context
+1. Role/Authority type
+2. Context
+
 1. Users shall have their profile information recorded 
 2. Users shall be able to display profile information details. 
 3. Users shall be able to select which details of their profile information will be publicly displayed.
