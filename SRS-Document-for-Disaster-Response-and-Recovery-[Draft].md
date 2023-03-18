@@ -133,7 +133,7 @@ TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) sect
     * 2.3.1.1. Users shall be able to create an account using a valid and unique email address, a username, and a password. 
     * 2.3.1.2. Users should see the data without login. (?)
 * 2.3.2. Log In
-    * 2.3.2.1. Users shall be able to log into their account using their email and password combination.
+    * 2.3.2.1. Users shall be able to log into their account using their email or username ,and password combination.
     * 2.3.2.2. Users shall be able to reset their password via email verification.
 * 2.3.3. Log Out
     * 2.3.3.1. Users shall be able to log out of their account.
