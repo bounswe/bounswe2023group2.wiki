@@ -44,15 +44,15 @@ BOUN - CMPE 352 - Spring 2023
 |---------|---|:-------------:|----------:|
 |Empty Draft|March, 17 2023|Document created with minimal content| Draft 0.1 |
 
-<details><summary># 1. Introduction</summary>
+<details><summary><h1>1. Introduction</h1></summary>
 ## 1.1. Purpose
 ## 1.2. Document conventions
 ## 1.3. Product scope
 ## 1.4. References
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
 
-<details><summary><h1># 2. Functional Requirements</summary>
-<details><summary><h2>## 2.1. Process</summary>
+<details><summary><h1>2. Functional Requirements</h1></summary>
+<details><summary><h2>2.1. Process</h2></summary>
 
 TODO: Shall/should distinction is a bit mixed here should review 
 To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
@@ -101,7 +101,7 @@ Various types of information circulate.
 2. By default the verification state is assigned according to the "reliability" of the recording user.
 3. Authorized users shall be able to change the verification state or assign a resource to verify.
 
-<details><summary><h2>## 2.2. Definitions: Conceptual elements)</h2></summary>
+<details><summary><h2>2.2. Definitions: Conceptual elements)</h2></summary>
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 
 ### 2.2.3. Providers
@@ -139,7 +139,7 @@ TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) sect
     * 2.3.3.1. Users shall be able to log out of their account.
 
 </details>
-<details><summary><h2>## 2.4. Profile</h2></summary>
+<details><summary><h2> 2.4. Profile</h2></summary>
 Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. 
 
 ### 2.4.1. Content of Profile data
@@ -189,7 +189,7 @@ Profile information for a user consists of:
 8. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information. 
         
     
-<details><summary><h2>## 2.5. User Actions</h2></summary>
-<details><summary><h2>## 2.6. Admin</h2></summary>
+<details><summary><h2> 2.5. User Actions</h2></summary>
+<details><summary><h2> 2.6. Admin</h2></summary>
 
-<details><summary><h2># Appendix A - Glossary</h2></summary>
+<details><summary><h1> Appendix A - Glossary</h1></summary>
