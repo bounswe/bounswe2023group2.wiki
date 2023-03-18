@@ -104,19 +104,20 @@ Various types of information circulate.
 ## 2.2. Definitions: Conceptual elements)
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 
-### 2.2.1. Distribution centres
-TODO: The group will discuss whether to include in the model/workflow 
-    * COMMENT: Notes from [meeting with Enes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes) shows that without local centers coordination is impossible
-
-### 2.2.2 Collection centres
-TODO: The group will discuss whether to include in the model/workflow
-
 ### 2.2.3. Providers
 
 ### 2.2.4. Demanders
 
 ### 2.2.5. Resources
 * TODO: Taxonomy of resources and examples should be listed here
+
+### 2.2.2 Collection and distribution centres
+1. CDCs are providers and demanders at the same time. 
+2. Every CDC have the ability to receive resources provided by Providers acting as a demander.
+3. Every CDC have the ability to provide demanders with resources acting as a Provider
+4. Every resource received by a CDC becomes a resource declared by the CDC
+5, Every resource provided to a demander by a CDC becomes a used resource fulfilling the need of a demander.
+
 
 ### 2.2.6. Needs
 * TODO: Taxonomy of needs and examples listed here
