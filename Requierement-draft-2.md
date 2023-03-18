@@ -1,0 +1,50 @@
+
+## Glossary
+
+## 1. Functional Requirements
+
+<details style=><summary><h3> 1.1 User Requirements</h3></summary>
+ 
+* <h4> 1.1.1 Account Features</h4>
+
+  * 1.1.1.1 Registration
+      * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address, a unique username,their name, their surname and a password. 
+      * 1.1.1.1.1.2 Users should see the data without login. (?)
+  * 1.1.1.2. Log In
+      * 1.1.1.2.1. Users shall be able to log into their account using their email or username, and password combination.
+      * 1.1.1.2.2. Users shall be able to reset their password via email verification.
+  * 1.1.1.3 Log Out
+      * 1.1.1.3.1 Users shall be able to log out of their accounts.
+* <h4> 1.1.2 Profile </h4>
+
+  * 1.1.2.1 Users shall have their profile information recorded.
+  * 1.1.2.2 Users shall be able to display profile information details.
+  * 1.1.2.3 Users shall be able to select which details of their profile information will be publicly displayed.
+  * 1.1.2.4 Users shall be able to edit their profile info.
+  * 1.1.2.5 Users' profile information will be subject to verification, correction, and deletion by users having the rights to do.
+  * 1.1.2.6 Users shall be designated to operational roles by users having the rights to do so.
+  * 1.1.2.7 Users shall be able to confirm or reject the operational roles they are designated.
+  * 1.1.2.8 Users shall be able to propose themselves as active resources (within available time limits) according to their profile information.
+* <h4> 1.1.3. User Actions</h4>
+
+  * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
+  * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions taken. 
+  * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
+  * 1.1.3.4 Users shall be able to report required resources related to a disaster.
+  * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area.
+  * 1.1.3.6 Users shall be able to filter and sort information about events, resources, and actions based on location, date, etc.
+ 
+  * ##### 1.1.3.2 Authenticated User Actions: 
+    * ##### 1.1.3.2.1 Verified User Actions: 
+      * 1.1.3.2.1.1 Verified users shall be able to view information about ongoing disasters in their area, including event types, resources available, and actions taken.
+      * 1.1.3.2.1.2 Verified users shall be able to see the contact information of other users.
+      * 1.1.3.2.1.3 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
+      * 1.1.3.2.1.4 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+      * 1.1.3.2.1.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.
+
+
+</details>
+<details><summary><h2>System Requirements</h2></summary> 
+
+
+</details>
