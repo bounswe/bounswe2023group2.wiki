@@ -203,7 +203,7 @@ Profile information for a user consists of:
 
 <details><summary><h2> 2.5. User Actions</h2></summary>
 
-#### 2.5.1 User Actions:
+#### 2.5.1 General User Actions:
 
 - Users shall be able to see the general information about disasters without logging in.
 - Users shall be able to view information about disasters, including event types, resources available, and actions taken. 
