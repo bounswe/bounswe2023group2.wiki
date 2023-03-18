@@ -74,29 +74,33 @@ Various types of resources is dynamically registered. Including instruments, veh
 
 #### 2.1.1.2. Needs announced
 Various types of needs are declared by individuals, social or administrative bodies. Through defined, formal or undefined and informal channels.
+
 #### 2.1.1.3. Information
 Various types of information circulate.     
 
 ### 2.1.2. Response
 
-    * Content/symantic structure of data
-        * All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
-        * All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
-        * All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
-        * Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
-    * Actions to be taken
-        * The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
-        * Recorded resources should be notified about recorded needs and demands meeting their abilities. Through notifications to system users which are the owner of the resource information. The user may be the provider themselves or the user who registered the information to the system.
-        * Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
-        * The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
-        * The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
-        * Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
-    * Verification activities
-        * Any record (need/demand, resource declaration, information) should have a verification state. 
-        * By default the verification state is assigned according to the "reliability" of the recording user.
-        * Authorized users shall be able to change the verification state or assign a user/users to verify.
+#### 2.1.2.1. Feeding information
 
-[](#definitions-section)
+* All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
+* All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
+* All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
+* Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
+
+#### 2.1.2.2. Action
+
+* The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
+* Recorded resources should be notified about recorded needs and demands meeting their abilities. Through notifications to system users which are the owner of the resource information. The user may be the provider themselves or the user who registered the information to the system.
+* Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
+* The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
+* The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
+* Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
+
+#### 2.1.2.3. Verification activities
+* Any record (need/demand, resource declaration, information) should have a verification state. 
+* By default the verification state is assigned according to the "reliability" of the recording user.
+* Authorized users shall be able to change the verification state or assign a user/users to verify.
+
 ## 2.2. Definitions: Conceptual elements)
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 * Distribution centres
