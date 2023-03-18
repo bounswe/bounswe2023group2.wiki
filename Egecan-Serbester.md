@@ -31,5 +31,33 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 <a href="mailto:egecanserbester@gmail.com" target="_blank"><img src="https://user-images.githubusercontent.com/87999176/223213759-fc87b818-c202-4a27-a30a-c14daaff3c24.png" width="80" height="80" /></a> <br />
 <a href="https://www.linkedin.com/in/egecanserbester/" target="_blank"><img src="https://user-images.githubusercontent.com/87999176/223216366-c1e5cea9-1743-477d-a4c5-f7370919e66d.png" width="40" height="40" /></a>
 
+## Weekly Effort
+<details>
+<summary>Week 1</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended [Acquaintance Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting |   1 hr|
+| Learning markdowns for wiki page | Learning | 45 min|
+| Created personal wiki page | Documentation | 45 min |
+| Created research wiki page | Documentation | 1 hr |
+</details>
+<details>
+<summary>Week 2</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Created questions for requirements  | Documentation | 30 min |
+| Attended and took notes in [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min |
+| Attended to online [meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 45 min | 
+</details>
+<details>
+<summary>Week 3</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
+| Creating Weekly Effort Template | Documentation | 20 min |
+</details>
 
 
