@@ -126,7 +126,18 @@ Referrals to the elements defined in this section will be present in other parts
  
 TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
 
-## 2.3. Account Features
+<details><summary><h2> 2.3. Account Features</h2></summary>
+
+* 2.3.1. Registration
+    * 2.3.1.1. Users shall be able to create an account using a valid and unique email address, a username, and a password. 
+    * 2.3.1.2. Users should see the data without login. (?)
+* 2.3.2. Log In
+    * 2.3.2.1. Users shall be able to log into their account using their email and password combination.
+    * 2.3.2.2. Users shall be able to reset their password via email verification.
+* 2.3.3. Log Out
+    * 2.3.3.1. Users shall be able to log out of their account.
+
+</details>
 ## 2.4. Profile
 Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. 
 
