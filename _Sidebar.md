@@ -18,7 +18,7 @@
 * [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
 
 ## Former Team Members
-* [Ersel Çanakçılı](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
+* [~~Ersel Çanakçılı~~](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
 
 ## Project
 * [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)
