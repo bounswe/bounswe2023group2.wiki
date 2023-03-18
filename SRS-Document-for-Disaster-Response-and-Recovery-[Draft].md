@@ -105,6 +105,7 @@ Various types of information circulate.
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 
 ### 2.2.3. Providers
+1. Providers are entities declaring resources. (e.g. Someone giving away a given amount of food voluntarily, Some doctor, volunteering to work) Providers are not users. 
 
 ### 2.2.4. Demanders
 
