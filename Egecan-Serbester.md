@@ -59,6 +59,7 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 | Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min | [#1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023) |
 | Creating Weekly Effort Template | Documentation | 30 min | [#2](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester) |
 | Meet with Begum for Account Features and Creating Mock-ups| Meeting & Documentation | 2 hr | [#3](https://github.com/bounswe/bounswe2023group2/issues/42) |
+| Meet with Merve and Begum for Editing Requirements Page| Meeting & Documentation | 1 hr | [#4] |
 </details>
 
 
