@@ -44,7 +44,7 @@ BOUN - CMPE 352 - Spring 2023
 |---------|---|:-------------:|----------:|
 |Empty Draft|March, 17 2023|Document created with minimal content| Draft 0.1 |
 
-<details><summary><h1># 1. Introduction</h1></summary>
+<details><summary># 1. Introduction</summary>
 ## 1.1. Purpose
 ## 1.2. Document conventions
 ## 1.3. Product scope
