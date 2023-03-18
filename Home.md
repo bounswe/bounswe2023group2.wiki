@@ -6,7 +6,7 @@ We will create a platform that will help to communicate between different source
 - [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 - [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
 - [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
-- [Ersel Çanakçili](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
+- [~~Ersel Çanakçili~~](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
 - [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
 - [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
