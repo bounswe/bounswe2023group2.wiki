@@ -202,6 +202,22 @@ Profile information for a user consists of:
 </details>
 
 <details><summary><h2> 2.5. User Actions</h2></summary>
+#### 2.5.1 User Actions:
+
+- Users shall be able to see the general information about disasters without logging in.
+- Users shall be able to view information about disasters, including event types, resources available, and actions taken. 
+- Users shall be able to report new disasters, such as fire, flood, or earthquake.
+- Users shall be able to report required resources related to a disaster.
+- Users should be able to receive notifications about available resources, or actions taken in their area.
+- Users shall be able to filter and sort information about events, resources, and actions based on location, date, etc.
+ 
+#### 	2.5.2 Verified User Actions: 
+
+- Verified users shall be able to view information about ongoing disasters in their area, including event types, resources available, and actions taken.
+- Verified users shall be able to see the contact information of other users.
+- Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
+- Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+- Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.
 </details>
 <details><summary><h2> 2.6. Admin</h2></summary>
 </details>
