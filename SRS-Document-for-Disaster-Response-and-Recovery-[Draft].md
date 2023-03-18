@@ -109,7 +109,7 @@ Various types of information circulate.
 <details><summary><h2>2.2. Definitions: Conceptual elements)</h2></summary>
 Referrals to the elements defined in this section will be present in other parts of the document. Concepts, operators, or information are defined and elaborated.
 
-### 2.2.3. Providers
+### 2.2.1. Providers
 1. Providers are entities declaring resources. (e.g. Someone giving away a given amount of food voluntarily, Some doctor, volunteering to work) Providers are not users. Users (subjects logging on the system) may declares themselves as providers or delegate providers on the system.
     1. A provider is linked to a system user by definition. (One user to many provider relation) Cases are: a. provider is an active user of the system. b. provider is delegated by an active user of the system (The user is in contact or is responsible of contacting the provider in this case)
     2. Providers declare available resources.
@@ -122,15 +122,29 @@ Referrals to the elements defined in this section will be present in other parts
     2. The same doctor may declare himself/herself as a rescue expert. This time he declares self as a human resource, but not a doctor this time.
     3. Individuals, communities, foundations even governmental bodies can be declared as providers. For different types of resources: Human resources, food, clothing, machinery, trucks etc. 
 
+### 2.2.2. Demanders
+1. Demanders are static entities with to be declared needs
+2. Demanders have 
+    * Contact information
+    * Personal data
+    * Reliability level 
+    * Scope (Geographical area and operational quality - e.g. A user is reliable in ACITY with Rescue knowledge)
 
+### 2.2.3. Resources
+1. Resources are dynamic (living) entities
+2. Resources have attributes:
+    * Definition/functionality (Blanket, truck, orthopedist surgeon, Shoe, boot, ability to collect information etc.
+    * Current location
+    * (will be) Available at location
+    * (will be/is) Available in certain time interval
+    * Quantity
+    * Reliability
+3. Resources have attributes:
+    * Allocated
+    * Used
+    * Cancelled
 
-
-### 2.2.4. Demanders
-
-### 2.2.5. Resources
-* TODO: Taxonomy of resources and examples should be listed here.
-
-### 2.2.2 Collection and distribution centers
+### 2.2.4. Collection and distribution centers
 1. CDCs are providers and demanders at the same time. 
 2. Every CDC can receive resources provided by Providers acting as a demander.
 3. Every CDC can provide demanders with resources by acting as a Provider.
@@ -138,12 +152,29 @@ Referrals to the elements defined in this section will be present in other parts
 5, Every resource provided to a demander by a CDC becomes a used resource fulfilling the need of a demander.
 
 
-### 2.2.6. Needs
-* TODO: Taxonomy of needs and examples listed here
+### 2.2.5. Needs
+1. Needs are dynamic (living) entities
+2. Needs have attributes:
+    * Definition/functionality (Blanket, truck, orthopedist surgeon, Shoe, boot, ability to collect information etc.
+    * location
+    * Wants to fulfilled in certain time interval
+    * Quantity
+    * Reliability
+3. Needs have attributes:
+    * Assigned to certain resource 
+    * Fulfilled
+    * Cancelled
 
-### 2.2.7. System Roles
+### 2.2.6. System Roles
  
 TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
+TODO: This definition seems to be redundant. Provider represents the static information with qualities/abilities. When put in action defines a resource (Keşif ve doğrulama elemanı in certain location at certain time is a resource)
+
+### 2.2.7. Reliability
+1. Users shall have a reliability level.
+2. Users shall record providers, demanders, resources, needs and information with their reliability level. 
+3. Users shall be able to change reliability of data according to their reliability level. (A more reliable user shall be able to upgrade the reliability of a recorded data by other "less reliable" users.
+
 </details>
 <details><summary><h2> 2.3. Account Features</h2></summary>
 
