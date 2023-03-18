@@ -52,7 +52,7 @@ BOUN - CMPE 352 - Spring 2023
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
 
 # 2. Functional Requirements
-## 2.1. Workflow - Process
+## 2.1. Process
 
 TODO: Shall/should distinction is a bit mixed here should review 
 To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
