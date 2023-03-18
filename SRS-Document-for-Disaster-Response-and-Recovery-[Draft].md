@@ -54,9 +54,9 @@ BOUN - CMPE 352 - Spring 2023
 
 ## 1.4. References
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
-
+</details>
 <details><summary><h1> 2. Functional Requirements</h1></summary>
-
+</details>
 <details><summary><h2> 2.1. Process</h2></summary>
 
 TODO: Shall/should distinction is a bit mixed here should review 
@@ -105,7 +105,7 @@ Various types of information circulate.
 1. Any record (need/demand, resource declaration, information) should have a verification state. 
 2. By default the verification state is assigned according to the "reliability" of the recording user.
 3. Authorized users shall be able to change the verification state or assign a resource to verify.
-
+</details>
 <details><summary><h2>2.2. Definitions: Conceptual elements)</h2></summary>
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
 
@@ -131,7 +131,7 @@ Referrals to the elements defined in this section will be present in other parts
 ### 2.2.7. System Roles
  
 TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
-
+</details>
 <details><summary><h2> 2.3. Account Features</h2></summary>
 
 * 2.3.1. Registration
@@ -192,9 +192,11 @@ Profile information for a user consists of:
 6. Users shall be designated to operational roles by users having the rights to do so.
 7. Users shall be able to confirm or reject the operational roles they are designated.
 8. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information. 
-        
+</details>        
     
 <details><summary><h2> 2.5. User Actions</h2></summary>
+</details>
 <details><summary><h2> 2.6. Admin</h2></summary>
-
+</details>
 <details><summary><h1> Appendix A - Glossary</h1></summary>
+</details>
