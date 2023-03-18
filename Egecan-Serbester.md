@@ -49,7 +49,7 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 | -------- | -------- | -------- |
 | Created questions for requirements  | Documentation | 30 min |
 | Attended and took notes in [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min |
-| Attended to online [meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 45 min | 
+| Attended to online [meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023) | Meeting | 45 min | 
 </details>
 <details>
 <summary>Week 3</summary>
