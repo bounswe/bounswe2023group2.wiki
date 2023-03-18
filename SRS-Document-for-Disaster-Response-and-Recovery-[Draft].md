@@ -82,45 +82,48 @@ Various types of information circulate.
 
 #### 2.1.2.1. Feeding information
 
-* All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
-* All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
-* All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
-* Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
+1. All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
+2. All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
+3. All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
+4. Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
 
 #### 2.1.2.2. Action
 
-* The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
-* Recorded resources should be notified about recorded needs and demands meeting their abilities. Through notifications to system users which are the owner of the resource information. The user may be the provider themselves or the user who registered the information to the system.
-* Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
-* The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
-* The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
-* Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
+1. The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
+2. Recorded resources should be notified about recorded needs and demands meeting their abilities. Through notifications to system users which are the owner of the resource information. The user may be the provider themselves or the user who registered the information to the system.
+3. Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
+4. The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
+5. The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
+6. Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
 
 #### 2.1.2.3. Verification activities
-* Any record (need/demand, resource declaration, information) should have a verification state. 
-* By default the verification state is assigned according to the "reliability" of the recording user.
-* Authorized users shall be able to change the verification state or assign a user/users to verify.
+1. Any record (need/demand, resource declaration, information) should have a verification state. 
+2. By default the verification state is assigned according to the "reliability" of the recording user.
+3. Authorized users shall be able to change the verification state or assign a user/users to verify.
 
 ## 2.2. Definitions: Conceptual elements)
 Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
-* Distribution centres
+
+### 2.2.1. Distribution centres
 TODO: The group will discuss whether to include in the model/workflow 
     * COMMENT: Notes from [meeting with Enes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes) shows that without local centers coordination is impossible
-* Collection centres
+
+### 2.2.2 Collection centres
 TODO: The group will discuss whether to include in the model/workflow
-* Providers
-* Demanders
-* Resources
+
+### 2.2.3. Providers
+
+### 2.2.4. Demanders
+
+### 2.2.5. Resources
     * Taxonomy of resources
     * Examples
-* Needs
+
+### 2.2.6. Needs
     * Taxonomy of needs
     * Examples
-* Actors<br>
-_Information providers, verifiers, administrators belong to this (doctors, trucks, blankets or people in need don't)_
-    * Taxonomy of actors
-    * Examples
-* System Roles
+
+### 2.2.7. System Roles
  
 _Static Operational roles mentioned belove in [Profiles](#24-profile) section). Roles like "keşif ve doğrulama elemanı" or "dağıtım merkezi yetkilisi" or "çağrı merkezi yetkilisi" but not "şöför", "doktor", "rescue expert". Operational is related to the operation of the software here. Not the field operation_ 
 
