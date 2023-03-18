@@ -151,14 +151,14 @@ Information about registered users will be represented as "Profile" information.
 Profile information for a user consists of:
 
 #### 2.4.1.1. Personal data
-1. Name and Surname
-2. Place of Birth
-3. Date of Birth
+1. Name and surname
+2. Place of birth
+3. Date of birth
 4. Nationality
 5. ID number
 
 #### 2.4.1.2. Formation data
-1. Educational background
+1. Education
 2. Health status
 3. Works at/works as
 4. Marital status
@@ -170,21 +170,22 @@ Profile information for a user consists of:
 3. E-mail
 4. Social media links
 5. Free format info for contacting them
-6. Second contact (Contact info of a relative, close friend, etc.)
+6. Second contact (contact info of a relative, close friend, etc.)
 
 #### 2.4.1.4. Operational data
 1. Specialities
 * Definition
-* Experience Level
+* Experience level
 * Documented/certified by
     * Uses
         * Device, vehicle, instrument, etc.
-        * Certificates (e.g. Drivers license info)
+        * Certificates (e.g. driver's license info)
 2. Languages spoken
     * Language
     * Proficiency
 3. Professions
-4. Health problems, allergies, etc.
+4. Other skills
+5. Medical condition (health problems, disabilities, allergies, etc.)
 
 #### 2.4.1.5. System roles - User software rights/duties
 1. Role/Authority type
