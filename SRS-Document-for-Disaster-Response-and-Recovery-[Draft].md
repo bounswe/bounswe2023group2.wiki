@@ -60,22 +60,22 @@ BOUN - CMPE 352 - Spring 2023
 <details><summary><h2> 2.1. Process</h2></summary>
 
 TODO: Shall/should distinction is a bit mixed here should review 
-To draft the functional requirements, we need to put a brief description of the process. The user actions refers to the workflow.
+To draft the functional requirements, we need to put a brief description of the process. The user actions refer to the workflow.
 
-As stated in the introduction section, disasters being exceptional events require non ordinary responses by both corporate structures and individuals with unusual amounts through various and unconventional ways.
+As stated in the introduction section, disasters being exceptional events require non-ordinary responses by both corporate structures and individuals with unusual amounts through various and unconventional ways.
 
 Needs of individuals and social/administrative bodies arise, while excessive amounts of resources by both individuals and corporate structures are declared for help.
 
 Needs should be met by the declared resources and resources should be found/requested for needs.
 
-Information is also a crucial issue. Collecting, verifying and sharing information in a useful and structured manner is needed.
+Information is also a crucial issue. Collecting, verifying, and sharing information in a useful and structured manner is needed.
 
 We decided to generalize the process for this as follows. (The "elements" or concepts of the system are defined in the [definitions](#22-definitions-conceptual-elements) section)
 
 ### 2.1.1. Arising situation
 
 #### 2.1.1.1. Resources declared
-Various types of resources is dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, even accommodation. 
+Various types of resources are dynamically registered. Including instruments, vehicles, goods (food, clothing, medicine), personnel with special abilities, volunteers, and even accommodation. 
 
 #### 2.1.1.2. Needs announced
 Various types of needs are declared by individuals, social or administrative bodies. Through defined, formal or undefined and informal channels.
@@ -89,16 +89,16 @@ Various types of information circulate.
 
 1. All resources should be recorded with according data. (e.g. A truck offered by an individual with certain ability/capacity with certain times of availability. A doctor with certain qualities/expertise volunteering to join the action in certain times of availability. )
 2. All demands/needs should be recorded with according data. (e.g. Need for help to evacuate a building or a village at risk of flooding. Need for help for rescue etc.)
-3. All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations) 
-4. Improvements, state changes of needs, events, resources and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available any more etc.) 
+3. All related information should be recorded with according data (e.g. A road is blocked. Flood risk arises in certain locations. Power cut in certain regions/locations)
+4. Improvements, state changes of needs, events, resources, and information should be recorded. (e.g. A demand is fulfilled by third parties. A resource is not available anymore etc.)
 
 #### 2.1.2.2. Action
 
-1. The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists etc.)
+1. The administrative bodies using the software should be able to monitor all the recorded data (With visual instruments, maps, lists, etc.)
 2. Recorded resources should be notified about recorded needs and demands meeting their abilities. Through notifications to system users which are the owner of the resource information. The user may be the provider themselves or the user who registered the information to the system.
 3. Activities to fulfill the demands by available resources should be recorded and be related to the demands and resources.
 4. The availability of the resource should be updated according to the action decisions taken. (e.g. Certain vehicle is on the way for certain recorded demand. A volunteering doctor is on the way. Or arrived!)
-5. The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand fulfilled. The priority of the demand is changed. Etc.)
+5. The need/demand records should be updated/extended according to the action decisions taken. (e.g. A resource is assigned for the demand. The demand is fulfilled. The priority of the demand is changed. Etc.)
 6. Any information recorded in the system should initiate notifications to the users interested/related. By definition (e.g. The drivers who will possibly use the route including the blocked road mentioned in the information) or by user interaction (e.g. An authorized user decides to notify certain users about the information)
 
 #### 2.1.2.3. Verification activities
@@ -107,7 +107,7 @@ Various types of information circulate.
 3. Authorized users shall be able to change the verification state or assign a resource to verify.
 </details>
 <details><summary><h2>2.2. Definitions: Conceptual elements)</h2></summary>
-Referrals to the elements defined in this section will be present in other parts the document. Concepts, operators or information are defined and elaborated.
+Referrals to the elements defined in this section will be present in other parts of the document. Concepts, operators, or information are defined and elaborated.
 
 ### 2.2.3. Providers
 1. Providers are entities declaring resources. (e.g. Someone giving away a given amount of food voluntarily, Some doctor, volunteering to work) Providers are not users. 
@@ -115,13 +115,13 @@ Referrals to the elements defined in this section will be present in other parts
 ### 2.2.4. Demanders
 
 ### 2.2.5. Resources
-* TODO: Taxonomy of resources and examples should be listed here
+* TODO: Taxonomy of resources and examples should be listed here.
 
-### 2.2.2 Collection and distribution centres
+### 2.2.2 Collection and distribution centers
 1. CDCs are providers and demanders at the same time. 
-2. Every CDC have the ability to receive resources provided by Providers acting as a demander.
-3. Every CDC have the ability to provide demanders with resources acting as a Provider
-4. Every resource received by a CDC becomes a resource declared by the CDC
+2. Every CDC can receive resources provided by Providers acting as a demander.
+3. Every CDC can provide demanders with resources by acting as a Provider.
+4. Every resource received by a CDC becomes a resource declared by the CDC.
 5, Every resource provided to a demander by a CDC becomes a used resource fulfilling the need of a demander.
 
 
@@ -138,14 +138,14 @@ TODO: _Static Operational roles mentioned belove in [Profiles](#24-profile) sect
     * 2.3.1.1. Users shall be able to create an account using a valid and unique email address, a username, and a password. 
     * 2.3.1.2. Users should see the data without login. (?)
 * 2.3.2. Log In
-    * 2.3.2.1. Users shall be able to log into their account using their email or username ,and password combination.
+    * 2.3.2.1. Users shall be able to log into their account using their email or username, and password combination.
     * 2.3.2.2. Users shall be able to reset their password via email verification.
 * 2.3.3. Log Out
-    * 2.3.3.1. Users shall be able to log out of their account.
+    * 2.3.3.1. Users shall be able to log out of their accounts.
 
 </details>
 <details><summary><h2> 2.4. Profile</h2></summary>
-Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. 
+Information about registered users will be represented as "Profile" information. It should be noted that although the records of information may change (or be corrected) in time, it is rather static data. The dynamic information about the users ("Where is he now") is a different issue. 
 
 ### 2.4.1. Content of Profile data
 Profile information for a user consists of:
@@ -170,21 +170,21 @@ Profile information for a user consists of:
 3. E-mail
 4. Social media links
 5. Free format info for contacting them
-6. Second contact (Contact info of a relative, close friend etc.)
+6. Second contact (Contact info of a relative, close friend, etc.)
 
 #### 2.4.1.4. Operational data
 1. Specialities
 * Definition
-* Level
+* Experience Level
 * Documented/certified by
     * Uses
-        * Device, vehicle, instrument etc.
+        * Device, vehicle, instrument, etc.
         * Certificates (e.g. Drivers license info)
 2. Languages spoken
     * Language
-    * Level
+    * Proficiency
 3. Professions
-4. Health problems/alergies etc.
+4. Health problems, allergies, etc.
 
 #### 2.4.1.5. System roles - User software rights/duties
 1. Role/Authority type
@@ -192,14 +192,14 @@ Profile information for a user consists of:
 
 ### 2.4.2. Profile data in action
 1. Users shall have their profile information recorded.
-2. Users shall be able to display profile information details. 
+2. Users shall be able to display profile information details.
 3. Users shall be able to select which details of their profile information will be publicly displayed.
-4. Users shall be able to edit their profile info. 
-5. Users' profile information will be subject to verification, correction and deletion by users having the rights to do.
+4. Users shall be able to edit their profile info.
+5. Users' profile information will be subject to verification, correction, and deletion by users having the rights to do.
 6. Users shall be designated to operational roles by users having the rights to do so.
 7. Users shall be able to confirm or reject the operational roles they are designated.
-8. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information. 
-</details>        
+8. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information.
+</details>
 
 <details><summary><h2> 2.5. User Actions</h2></summary>
 </details>
