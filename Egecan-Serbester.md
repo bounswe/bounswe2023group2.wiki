@@ -35,30 +35,30 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 <details>
 <summary>Week 1</summary>
 
-| Task | Type | Duration |
-| -------- | -------- | -------- |
-| Attended [Acquaintance Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting |   1 hr|
-| Learning markdowns for wiki page | Learning | 45 min|
-| Created personal wiki page | Documentation | 45 min |
-| Created research wiki page | Documentation | 1 hr |
+| Task | Type | Duration | Links |
+| -------- | -------- | -------- | -------- |
+| Attended [Acquaintance Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting |1 hr | [#1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023))|
+| Learning markdowns for wiki page | Learning | 45 min| [#2](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)|
+| Created personal wiki page | Documentation | 45 min | [#3](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester) |
+| Created research wiki page | Documentation | 1 hr | [#4](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester-Research) |
 </details>
 <details>
 <summary>Week 2</summary>
 
-| Task | Type | Duration |
-| -------- | -------- | -------- |
-| Created questions for requirements  | Documentation | 30 min |
-| Attended and took notes in [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min |
-| Attended to online [meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023) | Meeting | 45 min | 
+| Task | Type | Duration | Links |
+| -------- | -------- | -------- | -------- |
+| Created questions for requirements  | Documentation | 30 min | [#1](https://github.com/bounswe/bounswe2023group2/issues/17) |
+| Attended and took notes in [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min | [#2](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | 
+| Attended to online [meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023) | Meeting | 45 min | [#3](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023) |
 </details>
 <details>
 <summary>Week 3</summary>
 
-| Task | Type | Duration |
-| -------- | -------- | -------- |
-| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
-| Creating Weekly Effort Template | Documentation | 20 min |
-| Meet with Begum for Account Features and Creating Mock-ups| Meeting & Documentation | 2 hr |
+| Task | Type | Duration | Links |
+| -------- | -------- | -------- | -------- |
+| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min | [#1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023) |
+| Creating Weekly Effort Template | Documentation | 30 min | [#2](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester) |
+| Meet with Begum for Account Features and Creating Mock-ups| Meeting & Documentation | 2 hr | [#3](https://github.com/bounswe/bounswe2023group2/issues/42) |
 </details>
 
 
