@@ -127,19 +127,33 @@
 
   - 1.2.4.1 Event create
     - 1.2.4.1.1. Events shall be created with following attributes:
-      - type: all disaster related happenings should be flexible
-      - location
-  - 1.2.4.2 Events shall be edited and deleted by the creators
+      - Type: all disaster related happenings should be flexible
+      - Timestamp
+      - Reporter username
+      - Location
+      - Interaction rate
+      - Confirmer username
+  - 1.2.4.2 Events can be edited and deleted by the creators.
+  - 1.2.5.3 Events can be deleted by admin users if it contains duplicate or false information.
+  - 1.2.5.4 Events can be filtered based on type, location, reporter username, etc.
+  - 1.2.5.5 Events can be sorted based on date, interaction rate, etc.
 
 - <h4>1.2.5 Actions </h4>
 
   - 1.2.5.1 Action create
     - 1.2.5.1.1. Actions shall be created with following attributes:
-      - type: should be flexible(predefined type ı olmayanlar için type other: şuraya yardım götürme gibi mi olmalı)?
-      - start location 
-      - end location (is this true for all actions?)
-  - 1.2.5.2 Actions shall be edited and deleted by the creators
-
+      - Type: should be flexible(predefined type ı olmayanlar için type other: şuraya yardım götürme gibi mi olmalı)?
+      - Timestamp/Duration
+      - Reporter username
+      - Start location 
+      - End location (is this true for all actions?)
+      - Interaction rate
+      - Confirmer username
+  - 1.2.5.2 Actions can be edited and deleted by the creators.
+  - 1.2.5.3 Actions can be deleted by admin users if it contains duplicate or false information.
+  - 1.2.5.4 Actions can be filtered based on type, location, reporter username, etc.
+  - 1.2.5.5 Actions can be sorted based on date, interaction rate, etc.
+  
 - <h4>1.2.6 Needs </h4>
 
   - 1.2.6.1 Need create
