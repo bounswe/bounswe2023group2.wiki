@@ -18,7 +18,7 @@
 
   * 1.1.1.1 Registration
       * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address, a unique username,their name, their surname and a password. 
-      * 1.1.1.1.1.2 Users should see the data without login. (?)
+      * 1.1.1.1.2 Users should see the data without login. (?)
   * 1.1.1.2. Log In
       * 1.1.1.2.1. Users shall be able to log into their account using their email or username, and password combination.
       * 1.1.1.2.2. Users shall be able to reset their password via email verification.
@@ -34,7 +34,7 @@
   * 1.1.2.6 Users shall be designated to operational roles by users having the rights to do so.
   * 1.1.2.7 Users shall be able to confirm or reject the operational roles they are designated.
   * 1.1.2.8 Users shall be able to propose themselves as active resources (within available time limits) according to their profile information.
-* <h4> 1.1.3. User Actions</h4>
+* <h4> 1.1.3 User Actions</h4>
 
   * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
   * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions taken. 
@@ -92,52 +92,52 @@
       - location
   - 1.2.4.2 Events shall be edited and deleted by the creators
 
-- <h4>1.2.4 Actions </h4>
+- <h4>1.2.5 Actions </h4>
 
-  - 1.2.4.1 Action create
-    - 1.2.4.1.1. Actions shall be created with following attributes:
+  - 1.2.5.1 Action create
+    - 1.2.5.1.1. Actions shall be created with following attributes:
       - type: should be flexible(predefined type ı olmayanlar için type other: şuraya yardım götürme gibi mi olmalı)?
       - start location 
       - end location (is this true for all actions?)
-  - 1.2.4.2 Actions shall be edited and deleted by the creators
+  - 1.2.5.2 Actions shall be edited and deleted by the creators
 
-- <h4>1.2.4 Needs </h4>
+- <h4>1.2.6 Needs </h4>
 
-  - 1.2.4.1 Need create
-    - 1.2.4.1.1. Actions shall be created with following attributes:
+  - 1.2.6.1 Need create
+    - 1.2.6.1.1. Actions shall be created with following attributes:
       - type: can be food, clothes, heat; should be flexible
       - location
       - quantity
-    - 1.2.4.1.1. Actions should be created with following attributes:
+    - 1.2.6.1.1. Actions should be created with following attributes:
       - reliability scale
       - approval number
       - status
      
-  - 1.2.4.2 Needs shall be edited and deleted by the creators
-  - 1.2.4.3 Needs should allow users to assign themselves for providing the resource of it.(?)
+  - 1.2.6.2 Needs shall be edited and deleted by the creators
+  - 1.2.6.3 Needs should allow users to assign themselves for providing the resource of it.(?)
 
-- <h4>1.2.5 Filter, sort </h4>
+- <h4>1.2.7 Filter, sort </h4>
   
-  - 1.2.5.1: User’s should filter the events based on emergency level so sources are used efficiently.
-  - 1.2.5.2: User should sort the events based on recency. The default sort shall be based on interaction rate.
+  - 1.2.7.1: User’s should filter the events based on emergency level so sources are used efficiently.
+  - 1.2.7.2: User should sort the events based on recency. The default sort shall be based on interaction rate.
 
-- <h4>1.2.6 Map visualization </h4>
+- <h4>1.2.8 Map visualization </h4>
 
-  - 1.2.6.1 Maps shall contain some annotation on it. Annotations shall have different colors based on emergency level. 
-  - 1.2.6.2: User shall zoom in and out. The annotations in the map should scale up and down accordingly.
-  - 1.2.6.3: User’s location shall appear in the map so that users are able to understand what’s happening around them
-- <h4>1.2.7 Annotation </h4>
-- <h4>1.2.8 Notifications </h4>
+  - 1.2.8.1 Maps shall contain some annotation on it. Annotations shall have different colors based on emergency level. 
+  - 1.2.8.2: User shall zoom in and out. The annotations in the map should scale up and down accordingly.
+  - 1.2.8.3: User’s location shall appear in the map so that users are able to understand what’s happening around them
+- <h4>1.2.9 Annotation </h4>
+- <h4>1.2.10 Notifications </h4>
 
-  - 1.2.8.1: Users shall receive notifications based on their locations.
-  - 1.2.8.2: Operational users shall receive notifications when they are needed. *
-  - 1.2.8.3: The system shall create in-app and push notifications.
-  - 1.2.8.4: The system should create notifications, if they click “want to be notified” button on an information.
-  - 1.2.8.5: The system should create notifications, if their profession might be impliyng that they can be a resource to a certain need. *
-  - 1.2.8.6: The system should create notifications, if an event take place near to their address when they provide their address.
-- <h4>1.2.9 Administrations </h4>
+  - 1.2.10.1: Users shall receive notifications based on their locations.
+  - 1.2.10.2: Operational users shall receive notifications when they are needed. *
+  - 1.2.10.3: The system shall create in-app and push notifications.
+  - 1.2.10.4: The system should create notifications, if they click “want to be notified” button on an information.
+  - 1.2.10.5: The system should create notifications, if their profession might be impliyng that they can be a resource to a certain need. *
+  - 1.2.10.6: The system should create notifications, if an event take place near to their address when they provide their address.
+- <h4>1.2.11 Administrations </h4>
 
-  - 1.2.9.1: Admin’s must be able to temporarily or permanently ban registered users. This ban may be based on device identifier or Internal Protocol address.
-  - 1.2.9.2:  Admin’s are granted to delete or restrict posts in detection of disinformation. 
+  - 1.2.11.1: Admin’s must be able to temporarily or permanently ban registered users. This ban may be based on device identifier or Internal Protocol address.
+  - 1.2.11.2:  Admin’s are granted to delete or restrict posts in detection of disinformation. 
 
 </details>
