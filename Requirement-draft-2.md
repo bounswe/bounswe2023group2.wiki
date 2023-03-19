@@ -72,6 +72,33 @@
 <details><summary><h3>1.2 System Requirements</h3></summary> 
 
 - <h4> 1.2.1 Profile Page</h4>
+  - 1.2.1.1. A user shall be able to register to the system with minimum attributes
+  - 1.2.1.1.1. E-mail shall be mandatory to register the account. (Not part of the profile information)
+  - 1.2.1.2. A user profile shall have these attributes (in full):
+       -Name and surname
+       - Place of birth
+       - Date of birth
+       - Nationality
+       - ID number
+       - Education
+       - Health status (Free format information about chronic diseases, allergies, regular medications etc.)
+       - Blood type
+       - Address
+       - Phone
+       - Social media links
+       - Expertise
+          - Definition
+          - Experience level
+          - Documented/certified by
+          - Uses
+              - Device, vehicle, instrument, etc.
+              - Certificates (e.g. driver's license info)
+       - Languages spoken
+          - Language
+          - Proficiency
+       - Professions
+       - Other skills
+
 - <h4>1.2.2 Feedback System</h4>
 - <h4>1.2.3 Resources </h4>
   
