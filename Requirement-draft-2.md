@@ -1,5 +1,14 @@
 
 ## Glossary
+  - information: it can be 4 types: event, action, resource, need(demand?)
+  - event: static happenings
+  - action: dynamic happenings
+  - need or demand: needs that are needed by users related to a disaster
+  - disaster: an urgent happing causes disrelief. can be earthquake, fire(TODO write all that comes to mind)..
+  - resource: a resource that is being provided to disaster victims
+  - user: can have static types: guest, authenticated(users that sign up with an email and phone number?), verified(muhtar, eczacı (TODO all types should be written))
+    - can have dynamic types: disaster victim, disaster helper(or volunteer?)
+  - creator:  the user that creates the information
 
 ## 1. Functional Requirements
 
