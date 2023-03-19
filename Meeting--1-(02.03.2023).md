@@ -17,7 +17,7 @@
 - [ ] Mehmet Emin İpekdal
 - [ ] Halil İbrahim Gürbüz
 - [ ] Hasan Bingölbali
-- [ ] Ramazan Burak Sarıtaş
+- [x] Ramazan Burak Sarıtaş
 
 
 ## Headlines
