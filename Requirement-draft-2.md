@@ -49,7 +49,23 @@
       * 1.1.3.7.7.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.?
 
 </details>
-<details><summary><h2>System Requirements</h2></summary> 
+<details><summary><h3>1.2 System Requirements</h3></summary> 
 
+- <h4> 1.2.1 Profile Page</h4>
+- <h4>1.2.2 Feedback System</h4>
+- <h4>1.2.3 Resources </h4>
+  
+  - 1.2.3.1 Need Creation
+  - 1.2.3.2 Resource Logging
+- <h4>1.2.4 Actions </h4>
+
+  - 1.2.4.1 Action create
+  - 1.2.4.2 Action edit
+  - 1.2.4.3 Action delete
+- <h4>1.2.5 Filter, sort </h4>
+- <h4>1.2.6 Map visualization </h4>
+- <h4>1.2.7 Annotation </h4>
+- <h4>1.2.8 Notifications </h4>
+- <h4>1.2.9 Administrations </h4>
 
 </details>
