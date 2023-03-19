@@ -72,8 +72,9 @@
 <details><summary><h3>1.2 System Requirements</h3></summary> 
 
 - <h4> 1.2.1 Profile Page</h4>
+
   - 1.2.1.1. A user shall be able to register to the system with minimum attributes
-  - 1.2.1.1.1. E-mail shall be mandatory to register the account. (Not part of the profile information)
+       - 1.2.1.1.1. E-mail shall be mandatory to register the account. (Not part of the profile information)
   - 1.2.1.2. A user profile shall have these attributes (in full):
        -Name and surname
        - Place of birth
