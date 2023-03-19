@@ -63,9 +63,23 @@
   - 1.2.4.2 Action edit
   - 1.2.4.3 Action delete
 - <h4>1.2.5 Filter, sort </h4>
+  
+  - 1.2.5.1: User’s should filter the events based on emergency level so sources are used efficiently.
+  - 1.2.5.2: User should sort the events based on recency. The default sort shall be based on interaction rate.
+
 - <h4>1.2.6 Map visualization </h4>
+
+  - 1.2.6.1 Maps shall contain some annotation on it. Annotations shall have different colors based on emergency level. 
+  - 1.2.6.2: User shall zoom in and out. The annotations in the map should scale up and down accordingly.
+  - 1.2.6.3: User’s location shall appear in the map so that users are able to understand what’s happening around them
 - <h4>1.2.7 Annotation </h4>
 - <h4>1.2.8 Notifications </h4>
+
+  - 1.2.8.1: Users shall receive notifications based on their locations.
+  - 1.2.8.2: Operational users shall receive notifications when they are needed.
 - <h4>1.2.9 Administrations </h4>
+
+  - 1.2.9.1: Admin’s must be able to temporarily or permanently ban registered users. This ban may be based on device identifier or Internal Protocol address.
+  - 1.2.9.2:  Admin’s are granted to delete or restrict posts in detection of disinformation. 
 
 </details>
