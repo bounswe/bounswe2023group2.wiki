@@ -47,7 +47,9 @@ BOUN - CMPE 352 - Spring 2023
 <details><summary><h1> 1. Introduction</h1></summary>
 
 ## 1.1. Purpose
-The main purpose of this project is to provide a platform that quantizes and digitizes real-life events and actions that occur after a disaster, collecting, verifying, and sharing information in a structured manner. The platform aims to connect providers with demanders and eliminate the lack of coordination that can arise during disaster response efforts. By providing a platform for verified users and guest users, the system can help manage resources and aid distribution more efficiently.
+Every year, tens of thousands of people suffer from disasters. In particular, the 2023 Turkey–Syria earthquake is one of the biggest disasters to impact the region in recent times. The earthquake affected over 10 cities and caused tens of thousands of deaths and left many more injured and exposed to cold, hunger, and thirst. Some regions did not receive the help they desperately need due to significantly damaged logistics infrastructure and poor organization of aid distribution. To address this issue, we are developing a disaster response system that aims to facilitate the organization of relief teams and aid distribution.
+
+The main purpose of this project is to provide a platform that quantizes and digitizes real-life events and actions that occur after a disaster by collecting, verifying, and sharing information in a structured manner. The platform aims to connect providers with demanders and eliminate the lack of coordination that can arise during disaster response efforts. By providing a platform for verified users and guest users, the system can help manage resources and aid distribution more efficiently.
 
 ## 1.2. Document conventions
 
@@ -65,7 +67,7 @@ The benefits of the system include:
 - Improved coordination and organization of relief efforts, reducing redundancy and ensuring that aid is delivered to those who need it most.
 - Enhanced efficiency in the allocation of resources, minimizing waste, and ensuring that resources are used effectively.
 - Better communication and collaboration between relief teams, local authorities, and affected individuals, leading to more effective disaster response.
-- A centralized platform that can be easily accessed by various users, simplifying the management of disaster response efforts.
+- Providing a centralized platform that can be easily accessed by various users, simplifying the management of disaster response efforts.
 
 ## 1.4. References
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
