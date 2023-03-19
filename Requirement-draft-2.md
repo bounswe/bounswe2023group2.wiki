@@ -5,7 +5,7 @@
   - action: dynamic happenings
   - need or demand: needs that are needed by users related to a disaster
   - disaster: an urgent happing causes disrelief. can be earthquake, fire(TODO write all that comes to mind)..
-  - resource: a resource that is being provided to disaster victims
+  - resource: a resource that is being provided to disaster victims, including material resources, human resources etc.
   - user: can have static types: guest, authenticated(users that sign up with an email and phone number?), verified(muhtar, eczacı (TODO all types should be written))
     - can have dynamic types: disaster victim, disaster helper(or volunteer?)
   - creator:  the user that creates the information
@@ -65,18 +65,23 @@
 - <h4>1.2.3 Resources </h4>
   
   - 1.2.3.1 Resource Logging
-    - 1.2.3.1.1. Users shall be able to create resource information which means a resource is provided.
+    - 1.2.3.1.1. Users (which users, verified? all?) shall be able to create, update, or delete resource information.
     - 1.2.3.1.2. A resource shall have attributes:
-      - type 
+      - type (fixed, user created, or both -> should be new item)
       - location
       - quantity , what if it is electricity(is it an event?)(şu ilçeye elektrik geldi)
-      - location
       - username, provider
       - number of approvals(?)
+      - last update time
+      - confirmer username(?)
     - 1.2.3.1.3. A resource should have attributes:
       - reliability scale(?)
       - available in certain times
       - status: allocated, used, cancelled
+      - extra information
+      - wikidata ID(?)
+  - 1.2.3.2. Users shall be able to search a resource and receive present resources semantically related to the search (could be extendible to events/actions/needs)
+  - 1.2.3.3. Users shall be able to use filters related to attributes of resources while searching a resource (could be extendible to events/actions/needs).
 
 
 - <h4>1.2.4 Events </h4>
