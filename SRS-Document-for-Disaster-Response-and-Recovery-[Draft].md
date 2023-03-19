@@ -48,7 +48,7 @@ BOUN - CMPE 352 - Spring 2023
 
 </details>
 <details><summary><h2> 1.1. Purpose</h2></summary>
-Every year, tens of thousands of people suffer from disasters. In particular, the 2023 Turkey–Syria earthquake is one of the biggest disasters to impact the region in recent times. The earthquake affected over 10 cities and caused tens of thousands of deaths and left many more injured and exposed to cold, hunger, and thirst. Some regions did not receive the help they desperately need due to significantly damaged logistics infrastructure and poor organization of aid distribution. To address this issue, we are developing a disaster response system that aims to facilitate the organization of relief teams and aid distribution.
+Every year, tens of thousands of people suffer from disasters. In particular, the 2023 Turkey–Syria earthquake is one of the biggest disasters to impact the region in recent times. The earthquake affected over 10 cities and caused tens of thousands of deaths and left many more injured and exposed to cold, hunger, and thirst. Some regions did not receive the help they desperately need due to significantly damaged logistics infrastructure and poor organization of aid distribution. To address this issue, we are developing a disaster response system that aims to facilitate the organization of relief teams and aid distribution. <br><br />
 
 The main purpose of this project is to provide a platform that quantizes and digitizes real-life events and actions that occur after a disaster by collecting, verifying, and sharing information in a structured manner. The platform aims to connect providers with demanders and eliminate the lack of coordination that can arise during disaster response efforts. By providing a platform for verified users and guest users, the system can help manage resources and aid distribution more efficiently.
 
@@ -58,22 +58,23 @@ The main purpose of this project is to provide a platform that quantizes and dig
 
 </details>
 <details><summary><h2> 1.3. Product scope</h2></summary>
-The proposed disaster response system is a software application that enables effective coordination and distribution of relief efforts during a disaster. The system aims to provide a reliable and efficient platform for coordinating aid distribution, reducing redundancy, and ensuring that resources are used effectively to support those affected by the disaster.
+The proposed disaster response system is a software application that enables effective coordination and distribution of relief efforts during a disaster. The system aims to provide a reliable and efficient platform for coordinating aid distribution, reducing redundancy, and ensuring that resources are used effectively to support those affected by the disaster. <br><br />
 
 The objectives of the system include:
-- Facilitating the efficient allocation and distribution of resources, such as food, clothing, shelter, and medical supplies.
-- Providing real-time location tracking and mapping to optimize aid delivery to affected areas.
-- Streamlining communication between relief teams, local authorities, and affected individuals.
-- Supporting both predefined and generic events and actions to ensure that all types of aid requests and needs are addressed.
+1. Facilitating the efficient allocation and distribution of resources, such as food, clothing, shelter, and medical supplies.
+2. Providing real-time location tracking and mapping to optimize aid delivery to affected areas.
+3. Streamlining communication between relief teams, local authorities, and affected individuals.
+4. Supporting both predefined and generic events and actions to ensure that all types of aid requests and needs are addressed.
 
 The benefits of the system include:
-- Improved coordination and organization of relief efforts, reducing redundancy and ensuring that aid is delivered to those who need it most.
-- Enhanced efficiency in the allocation of resources, minimizing waste, and ensuring that resources are used effectively.
-- Better communication and collaboration between relief teams, local authorities, and affected individuals, leading to more effective disaster response.
-- Providing a centralized platform that can be easily accessed by various users, simplifying the management of disaster response efforts.
+1. Improved coordination and organization of relief efforts, reducing redundancy and ensuring that aid is delivered to those who need it most.
+2. Enhanced efficiency in the allocation of resources, minimizing waste, and ensuring that resources are used effectively.
+3. Better communication and collaboration between relief teams, local authorities, and affected individuals, leading to more effective disaster response.
+4. Providing a centralized platform that can be easily accessed by various users, simplifying the management of disaster response efforts.
 
 </details>
 <details><summary><h2> 1.4. References</h2></summary>
+1. https://deprem.io/
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
 </details>
 <details><summary><h1> 2. Functional Requirements</h1></summary>
