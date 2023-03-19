@@ -56,6 +56,17 @@
       * 1.1.3.7.7.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
       * 1.1.3.7.7.4 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
       * 1.1.3.7.7.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.?
+* <h4> 1.1.4. Admin</h4>
+
+  * 1.1.4.1 Admin user shall be able to create actions, such as relieving needs, sending rescue teams, etc...
+  * 1.1.4.2 Admin user shall be able to see the contact information of other users.
+  * 1.1.4.3 Admin user shall be able to view the misinformation reports.
+  * 1.1.4.4 Admin user shall be able to accept or reject a misinformation report. When the report is accepted, the event will be removed.
+  * 1.1.4.5 Admin user shall be able to remove events, actions, resources from the platform.
+  * 1.1.4.6 Admin user shall be able to remove replies from comments.
+  * 1.1.4.7 Admin user shall be able to see authenticated and verified users' logs.
+  * 1.1.4.8 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
+  * 1.1.4.9 Admin user shall be able to see and recover cancelled verification or authentication.
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
