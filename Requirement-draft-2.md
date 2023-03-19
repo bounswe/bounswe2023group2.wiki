@@ -31,17 +31,22 @@
   * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions taken. 
   * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
   * 1.1.3.4 Users shall be able to report required resources related to a disaster.
-  * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area.
+  * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area?
   * 1.1.3.6 Users shall be able to filter and sort information about events, resources, and actions based on location, date, etc.
  
-  * ##### 1.1.3.2 Authenticated User Actions: 
-    * ##### 1.1.3.2.1 Verified User Actions: 
-      * 1.1.3.2.1.1 Verified users shall be able to view information about ongoing disasters in their area, including event types, resources available, and actions taken.
-      * 1.1.3.2.1.2 Verified users shall be able to see the contact information of other users.
-      * 1.1.3.2.1.3 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
-      * 1.1.3.2.1.4 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
-      * 1.1.3.2.1.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.
-
+  * ##### 1.1.3.7 Authenticated User Actions:
+    * 1.1.3.7.1 Authenticated users shall be able display their own logs on their profiles.
+    * 1.1.3.7.2 Authenticated users shall create actions, such as relieving needs, sending rescue teams, etc...
+    * 1.1.3.7.3 Authenticated users shall verify their accounts by verifying phone number, providing TC number ?
+    * 1.1.3.7.4 Authenticated users should delete their accounts.
+    * 1.1.3.7.5 Authenticated users should change their username, phone number.
+    * 1.1.3.7.6 Authenticated users should change their profile photos.
+   
+    * ##### 1.1.3.7.7 Verified User Actions: 
+      * 1.1.3.7.7.1 Verified users shall be able to see the contact information of other users.
+      * 1.1.3.7.7.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
+      * 1.1.3.7.7.4 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+      * 1.1.3.7.7.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.?
 
 </details>
 <details><summary><h2>System Requirements</h2></summary> 
