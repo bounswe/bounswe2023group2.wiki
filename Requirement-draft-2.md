@@ -76,7 +76,11 @@
 - <h4>1.2.8 Notifications </h4>
 
   - 1.2.8.1: Users shall receive notifications based on their locations.
-  - 1.2.8.2: Operational users shall receive notifications when they are needed.
+  - 1.2.8.2: Operational users shall receive notifications when they are needed. *
+  - 1.2.8.3: The system shall create in-app and push notifications.
+  - 1.2.8.4: The system should create notifications, if they click “want to be notified” button on an information.
+  - 1.2.8.5: The system should create notifications, if their profession might be impliyng that they can be a resource to a certain need. *
+  - 1.2.8.6: The system should create notifications, if an event take place near to their address when they provide their address.
 - <h4>1.2.9 Administrations </h4>
 
   - 1.2.9.1: Admin’s must be able to temporarily or permanently ban registered users. This ban may be based on device identifier or Internal Protocol address.
