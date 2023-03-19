@@ -90,6 +90,6 @@ Hi there, my name is Aras Güngöre. I am a senior Electrical and Electronics En
 | Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 1 hr 30 min |
 | Created Weekly Effort | Documentation | 15 min |
 | Attended to Pre-Meeting | Meeting | 30 min |
-| Written the Introduction section of Requirement Draft | Documentation | 40 min |
+| Written the Introduction section of [Requirements Draft](https://github.com/bounswe/bounswe2023group2/wiki/SRS-Document-for-Disaster-Response-and-Recovery-%5BDraft%5D) | Documentation | 40 min |
 | Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235) | Meeting | 50 min |
 </details>
