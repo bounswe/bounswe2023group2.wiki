@@ -55,13 +55,53 @@
 - <h4>1.2.2 Feedback System</h4>
 - <h4>1.2.3 Resources </h4>
   
-  - 1.2.3.1 Need Creation
-  - 1.2.3.2 Resource Logging
+  - 1.2.3.1 Resource Logging
+    - 1.2.3.1.1. Users shall be able to create resource information which means a resource is provided.
+    - 1.2.3.1.2. A resource shall have attributes:
+      - type 
+      - location
+      - quantity , what if it is electricity(is it an event?)(şu ilçeye elektrik geldi)
+      - location
+      - username, provider
+      - number of approvals(?)
+    - 1.2.3.1.3. A resource should have attributes:
+      - reliability scale(?)
+      - available in certain times
+      - status: allocated, used, cancelled
+
+
+- <h4>1.2.4 Events </h4>
+
+  - 1.2.4.1 Event create
+    - 1.2.4.1.1. Events shall be created with following attributes:
+      - type: all disaster related happenings should be flexible
+      - location
+  - 1.2.4.2 Events shall be edited and deleted by the creators
+
 - <h4>1.2.4 Actions </h4>
 
   - 1.2.4.1 Action create
-  - 1.2.4.2 Action edit
-  - 1.2.4.3 Action delete
+    - 1.2.4.1.1. Actions shall be created with following attributes:
+      - type: should be flexible(predefined type ı olmayanlar için type other: şuraya yardım götürme gibi mi olmalı)?
+      - start location 
+      - end location (is this true for all actions?)
+  - 1.2.4.2 Actions shall be edited and deleted by the creators
+
+- <h4>1.2.4 Needs </h4>
+
+  - 1.2.4.1 Need create
+    - 1.2.4.1.1. Actions shall be created with following attributes:
+      - type: can be food, clothes, heat; should be flexible
+      - location
+      - quantity
+    - 1.2.4.1.1. Actions should be created with following attributes:
+      - reliability scale
+      - approval number
+      - status
+     
+  - 1.2.4.2 Needs shall be edited and deleted by the creators
+  - 1.2.4.3 Needs should allow users to assign themselves for providing the resource of it.(?)
+
 - <h4>1.2.5 Filter, sort </h4>
   
   - 1.2.5.1: User’s should filter the events based on emergency level so sources are used efficiently.
