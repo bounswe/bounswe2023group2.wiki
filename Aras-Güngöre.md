@@ -58,30 +58,39 @@ Hi there, my name is Aras Güngöre. I am a senior Electrical and Electronics En
 
 
 ## Weekly Effort
+
 <details><summary>Week 1</summary>
+
 | Task | Type | Duration |
 | -------- | -------- | -------- |
-| Attended [Acquaintance Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting | 60 min |
+| Attended [Acquaintance Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting | 1 h |
 | Created personal wiki page | Documentation | 15 min |
 | Created research wiki page | Documentation | 20 min |
+
 </details>
 
 <details><summary>Week 2</summary>
+
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Created questions for requirements | Documentation | 20 min |
 | Attended to [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min |
+
 </details>
 
 <details><summary>Week 3</summary>
+
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Attended to [Online Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023)| Meeting | 40 min |
+
 </details>
 
 <details><summary>Week 4</summary>
+
 | Task | Type | Duration |
 | -------- | -------- | -------- |
-| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 60 min |
+| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 1h 30 min |
 | Created Weekly Effort | Documentation | 10 min |
+
 </details>
