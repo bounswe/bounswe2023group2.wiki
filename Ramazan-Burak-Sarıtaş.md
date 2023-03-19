@@ -64,7 +64,7 @@ Adobe Photoshop | Adobe Illustrator
 | -------- | -------- | -------- |
 | Attended to [Meeting #4](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
 | Created "User Actions" section for Functional Requirements | Documentation | 60 min |
-| Added weekly effort to personal page | Documentation | 20 min |
+| Added weekly effort to personal page | Documentation | 10 min |
 | Attended to [Meeting #5](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235---19.03.2023)| Meeting | 40 min |
 
 </details>
