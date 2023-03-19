@@ -19,3 +19,52 @@ C++ | Java | Python | HTML | CSS | JavaScript
 
 - <strong>Graphic Design:</strong> 
 Adobe Photoshop | Adobe Illustrator
+
+## 
+
+## Weekly Effort
+<details>
+<summary>Week 1</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended [Meeting #1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) | Meeting | 60 min |
+| Created [personal wiki page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F) | Documentation | 30 min |
+| Created [research wiki page about React repo](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F---Research) | Documentation & Research | 60 min |
+| Created [Labels for issues](https://github.com/bounswe/bounswe2023group2/labels) | Documentation & Research | 60 min |
+
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Discussed questions before [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 30 min |
+| Attended to [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) | Meeting | 90 min |
+| Created several [questions for requirments](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)  | Documentation | 30 min |
+
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting #3](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023)| Meeting | 40 min |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting #4](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
+| Created "User Actions" section for Functional Requirements | Documentation | 60 min |
+| Added weekly effort to personal page | Documentation | 20 min |
+
+
+</details>
