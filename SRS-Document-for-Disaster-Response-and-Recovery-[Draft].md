@@ -55,6 +55,21 @@ The main purpose of this project is to provide a platform that quantizes and dig
 </details>
 <details><summary><h2> 1.2. Document conventions</h2></summary>
 
+  - Disaster: A sudden accident or a natural catastrophe that causes great damage or loss of life (earthquake, fire, flooding, rainstorm, hurricane, avalanche, etc.).
+  - Admin: User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
+  - Information: Various types of information which circulate on the application (event, action, resource, need).
+  - Event: Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
+  - Action: Disaster related dynamic happenings created by users (dispatch of a relief team, search for survivors).
+  - Resource: Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
+  - Need/Demand: Needs that are needed by demanders.
+  - Demander: Users who need resources due to suffering damage from disasters.
+  - Provider: Users who can provide material resources or him/herself as human resource to demanders.
+  - CDC: Collection and distribution center which act as a provider and demander by receiving and distributing resources at the same time.
+  - User: Anyone who is using the application. Can be a volunteer, demander, provider, etc.
+  - Guest user: Anyone who is using the application without registration. A guest user can view general information about disasters.
+  - Authenticated/General user: Anyone who is using the application with signing up and entering personal information (name, surname, phone number). An authenticated user can report information such as events, actions, resources, needs.
+  - Verified user: Special users with extra authority (headman, pharmacist) who can prioritize actions, verify information, contact users, etc.
+  - Profile: A page containing static data related to registered users (name, surname, phone number).
 
 </details>
 <details><summary><h2> 1.3. Product scope</h2></summary>
@@ -74,7 +89,10 @@ The benefits of the system include:
 
 </details>
 <details><summary><h2> 1.4. References</h2></summary>
-1. https://deprem.io/
+
+1. https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquake
+2. https://deprem.io/
+<br><br />
 [TODO: Remove this - When docjob is done] _Should be written with relevant information. References are important. And should be._
 </details>
 <details><summary><h1> 2. Functional Requirements</h1></summary>
