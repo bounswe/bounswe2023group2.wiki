@@ -120,7 +120,7 @@
 - <h4>1.2.3 Resources </h4>
   
   - 1.2.3.1 Resource Logging
-    - 1.2.3.1.1. Users (which users, verified? all?) shall be able to create, update, or delete resource information.
+    - 1.2.3.1.1. Users shall be able to create, edit and update, or delete resource information.
     - 1.2.3.1.2. A resource shall have attributes:
       - type (fixed, user created, or both -> should be new item)
       - location
@@ -199,12 +199,11 @@
 - <h4>1.2.9 Annotation </h4>
 - <h4>1.2.10 Notifications </h4>
 
-  - 1.2.10.1: Users shall receive notifications based on their locations.
-  - 1.2.10.2: Operational users shall receive notifications when they are needed. *
-  - 1.2.10.3: The system shall create in-app and push notifications.
-  - 1.2.10.4: The system should create notifications, if they click “want to be notified” button on an information.
-  - 1.2.10.5: The system should create notifications, if their profession might be impliyng that they can be a resource to a certain need. *
-  - 1.2.10.6: The system should create notifications, if an event take place near to their address when they provide their address.
+  
+  - 1.2.10.1: The system shall create in-app and push notifications.
+  - 1.2.10.2: The system should create notifications, if they click “want to be notified” button on an information.
+  - 1.2.10.3: The system should create notifications, if their profession might be impliyng that they can be a resource to a certain need. *
+  - 1.2.10.4: The system should create notifications, if an event take place near to their address when they provide their address.
 - <h4>1.2.11 Administrations </h4>
   
   - 1.2.11.1:  The system shall collect users's reports about other user in admin dashboard.
