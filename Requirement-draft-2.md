@@ -15,6 +15,8 @@
   - Authenticated/General user: Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report information (events, actions, resources, needs).
   - Verified user: Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify information, contact users, etc.
   - Profile: A page containing static data related to registered users (name, surname, phone number, etc.).
+  - Reliability scale: An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
+  - Interaction rate: An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
 
 ## 1. Functional Requirements
 
