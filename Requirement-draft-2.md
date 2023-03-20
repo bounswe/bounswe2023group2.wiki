@@ -37,12 +37,12 @@
 * <h4> 1.1.3 User Actions</h4>
 
   * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
-  * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions taken. 
+  * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions taken.
   * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
   * 1.1.3.4 Users shall be able to report required resources related to a disaster.
   * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area?
   * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
-  * 1.1.3.7 Users shall be able to filter and sort information about events, resources, and actions based on location, date, etc.
+  * 1.1.3.7 Users shall be able to filter and sort information about events, resources, actions, and needs based on location, date, etc.
  
   * ##### 1.1.3.7 Authenticated User Actions:
     * 1.1.3.7.1 Authenticated users shall be able display their own logs on their profiles.
@@ -114,6 +114,7 @@
       - number of approvals(?)
       - last update time
       - confirmer username(?)
+      - related needs (bkz. 1.2.4.1.4)
     - 1.2.3.1.3. A resource should have attributes:
       - reliability scale(?)
       - available in certain times
@@ -124,31 +125,32 @@
 
 - <h4>1.2.4 Events </h4>
 
-  - 1.2.4.1 Event create
-    - 1.2.4.1.1. Events shall be created with following attributes:
-      - Type: all disaster related happenings should be flexible
-      - Timestamp
-      - Reporter username
-      - Location
-      - Interaction rate
-      - Confirmer username
-  - 1.2.4.2 Events can be edited and deleted by the creators.
-  - 1.2.5.3 Events can be deleted by admin users if it contains duplicate or false information.
-  - 1.2.5.4 Events can be filtered based on type, location, reporter username, etc.
-  - 1.2.5.5 Events can be sorted based on date, interaction rate, etc.
+  - 1.2.4.1 Events shall be created with following attributes:
+    - 1.2.4.1.1 Type
+    - 1.2.4.1.2 Creation time
+    - 1.2.4.1.3 Reporter username
+    - 1.2.4.1.4 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
+    - 1.2.4.1.5 Location
+    - 1.2.4.1.6 Interaction rate
+    - 1.2.4.1.7 Confirmer username
+    - 1.2.4.1.8 Last confirmation time
+  - 1.2.4.2 Events can be edited and deleted by the creators. (I think 1.1.3 is a better place for this item)
+  - 1.2.4.3 Events can be deleted by admin users. (same as 1.1.4.5)
+  - 1.2.4.4 Events can be filtered based on type, location, reporter username, etc. (same as 1.1.3.7)
+  - 1.2.4.5 Events can be sorted based on date, interaction rate, etc. (same as 1.1.3.7)
 
 - <h4>1.2.5 Actions </h4>
 
-  - 1.2.5.1 Action create
-    - 1.2.5.1.1. Actions shall be created with following attributes:
-      - Type: should be flexible(predefined type ı olmayanlar için type other: şuraya yardım götürme gibi mi olmalı)?
-      - Timestamp/Duration
-      - Reporter username
-      - Start location 
-      - End location (is this true for all actions?)
-      - Interaction rate
-      - Confirmer username
-  - 1.2.5.2 Actions can be edited and deleted by the creators.
+  - 1.2.5.1 Actions shall be created with following attributes:
+    - Type
+    - Timestamp/Duration
+    - Reporter username
+    - Start location 
+    - End location (is this true for all actions?)
+    - Interaction rate
+    - Confirmer username
+    - Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
+  - 1.2.5.2 Actions can be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
   - 1.2.5.3 Actions can be deleted by admin users if it contains duplicate or false information.
   - 1.2.5.4 Actions can be filtered based on type, location, reporter username, etc.
   - 1.2.5.5 Actions can be sorted based on date, interaction rate, etc.
