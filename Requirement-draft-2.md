@@ -1,22 +1,22 @@
 
 ## Glossary
-  - Admin: User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
-  - Information: Various types of information which circulate on the application (event, action, resource, need).
-  - Event: Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
-  - Action: Disaster related dynamic happenings created by users (dispatch of a relief team, search for survivors).
-  - Resource: Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
-  - Need/Demand: Needs that are needed by demanders.
-  - User: Anyone who is using the application. Can have static types (guest, authenticated, verified) or dynamic types (volunteer, creator, confirmer, demander, provider).
-  - Demander: Users who need resources due to suffering damage from disasters.
-  - Provider: Users who can provide material resources or him/herself as human resource to demanders.
-  - Creator: A user that creates an information (event, action, resource, need).
-  - Confirmer: A user who validates an information (event, action).
-  - Guest user: Anyone who is using the application without registration. A guest user can view general information about disasters.
-  - Authenticated/General user: Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report information (events, actions, resources, needs).
-  - Verified user: Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify information, contact users, etc.
-  - Profile: A page containing static data related to registered users (name, surname, phone number, etc.).
-  - Reliability scale: An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
-  - Interaction rate: An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
+  - **Admin:** User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
+  - **Information:** Various types of information which circulate on the application (event, action, resource, need).
+  - **Event:** Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
+  - **Action:** Disaster related dynamic happenings created by users (dispatch of a relief team, search for survivors).
+  - **Resource:** Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
+  - **Need/Demand:** Needs that are needed by demanders.
+  - **User:** Anyone who is using the application. Can have static types (guest, authenticated, verified) or dynamic types (volunteer, creator, confirmer, demander, provider).
+  - **Demander:** Users who need resources due to suffering damage from disasters.
+  - **Provider:** Users who can provide material resources or him/herself as human resource to demanders.
+  - **Creator:** A user that creates an information (event, action, resource, need).
+  - **Confirmer:** A user who validates an information (event, action).
+  - **Guest user:** Anyone who is using the application without registration. A guest user can view general information about disasters.
+  - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report information (events, actions, resources, needs).
+  - **Verified user:** Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify information, contact users, etc.
+  - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
+  - **Reliability scale:** An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
+  - **Interaction rate:** An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
 
 ## 1. Functional Requirements
 
