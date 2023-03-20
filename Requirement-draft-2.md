@@ -51,6 +51,8 @@
     * 1.1.3.7.4 Authenticated users should delete their accounts.
     * 1.1.3.7.5 Authenticated users should change their username, phone number.
     * 1.1.3.7.6 Authenticated users should change their profile photos.
+    * 1.1.3.7.7 Authenticated users shall be able to confirm or reject need logs, event logs, resources logs.
+    * 1.1.3.7.8 Authenticated users shall be able to report malicious users, need logs, event logs, and resources logs.
    
     * ##### 1.1.3.7.7 Verified User Actions: 
       * 1.1.3.7.7.1 Verified users shall be able to see the contact information of other users.
@@ -102,6 +104,11 @@
        - Other skills
 
 - <h4>1.2.2 Feedback System</h4>
+
+  - 1.2.2.1: Feedback system shall allows users to report malicious users, need logs, event logs, and resource logs.
+  - 1.2.2.2: Feedback system shall allows users to check for number of other users' confirmation or rejection about users, need logs, event logs, and resource logs.
+  - 1.2.2.3: Feedback system shall carry on reports to administration system.
+
 - <h4>1.2.3 Resources </h4>
   
   - 1.2.3.1 Resource Logging
