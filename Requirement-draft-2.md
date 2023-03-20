@@ -137,11 +137,19 @@
       - related needs 
         - related need are for predefined needs and resources.
   - 1.2.3.2. Resource Structure
-    - 1.2.3.2.1. Resources should be showed in a structered manner.
-    - 1.2.3.2.2. Predefined resources shall be food, cloth, accomodation, human.
-      - 1.2.3.2.2.1. Subtypes of food shall be countable such as pasta, bread, tuna and baby food.
-      - 1.2.3.2.2.2. Subtypes of human shall be driver, rescuer, pharmacist, doctor and other.
-      - 1.2.3.2.2.3. Subtypes of clothes shall be shoes, sweaters... and other.
+    - 1.2.3.2.1. Resources should be organized in a structured manner to allow for easy access and management.
+    - 1.2.3.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
+      - 1.2.3.2.2.1. Subtypes of food shall include:
+        - Non-perishable items such as pasta, rice, canned goods, and other relevant items.
+        - Baby food and similar items for infants and young children.
+        - Dietary-specific items such as gluten-free, vegetarian, and other relevant items for individuals with specific dietary needs.
+      - 1.2.3.2.2.2. Subtypes of human resources shall include:
+        - Medical professionals such as doctors, nurses, pharmacists.
+        - Emergency responders such as firefighters and police officers.
+        - Support staff such as drivers, translators and other relevant roles necessary for disaster response.
+      - 1.2.3.2.2.3. Subtypes of clothes shall include:
+        - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves, shoes.
+        - Underwear clothing which is necessary for personal hygiene.
 
 - <h4>1.2.4 Events </h4>
 
