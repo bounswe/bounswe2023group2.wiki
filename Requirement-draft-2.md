@@ -130,6 +130,7 @@
       - creation time
       - last update time
     - 1.2.3.1.3. A resource should have attributes:
+      - different resources should have additional attributes if needed
       - reliability scale
       - available in certain times
       - status: allocated, used, cancelled
