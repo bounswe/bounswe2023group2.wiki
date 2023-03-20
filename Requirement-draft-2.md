@@ -41,7 +41,8 @@
   * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
   * 1.1.3.4 Users shall be able to report required resources related to a disaster.
   * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area?
-  * 1.1.3.6 Users shall be able to filter and sort information about events, resources, and actions based on location, date, etc.
+  * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
+  * 1.1.3.7 Users shall be able to filter and sort information about events, resources, and actions based on location, date, etc.
  
   * ##### 1.1.3.7 Authenticated User Actions:
     * 1.1.3.7.1 Authenticated users shall be able display their own logs on their profiles.
@@ -119,8 +120,6 @@
       - status: allocated, used, cancelled
       - extra information
       - wikidata ID(?)
-  - 1.2.3.2. Users shall be able to search a resource and receive present resources semantically related to the search (could be extendible to events/actions/needs)
-  - 1.2.3.3. Users shall be able to use filters related to attributes of resources while searching a resource (could be extendible to events/actions/needs).
 
 
 - <h4>1.2.4 Events </h4>
