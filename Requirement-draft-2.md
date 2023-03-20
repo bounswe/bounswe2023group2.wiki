@@ -191,7 +191,11 @@
   - 1.2.10.6: The system should create notifications, if an event take place near to their address when they provide their address.
 - <h4>1.2.11 Administrations </h4>
 
-  - 1.2.11.1: Admin’s must be able to temporarily or permanently ban registered users. This ban may be based on device identifier or Internal Protocol address.
-  - 1.2.11.2:  Admin’s are granted to delete or restrict posts in detection of disinformation. 
+  - 1.2.11.1:  System shall collect users's reports about other user in admin dashboard.
+  - 1.2.11.2:  System shall collect users's reports about a need log in admin dashboard.
+  - 1.2.11.3:  System shall collect users's reports about a resource log in admin dashboard.
+  - 1.2.11.4:  System shall collect users's reports about a event log in admin dashboard.
+  - 1.2.11.5:  System shall sort the reports according to number of reports on that report.
+  - 1.2.11.6   System shall track the banned users by their phone number in order to prevent new sign up.
 
 </details>
