@@ -1,14 +1,20 @@
 
 ## Glossary
-  - information: it can be 4 types: event, action, resource, need(demand?)
-  - event: static happenings
-  - action: dynamic happenings
-  - need or demand: needs that are needed by users related to a disaster
-  - disaster: an urgent happing causes disrelief. can be earthquake, fire(TODO write all that comes to mind)..
-  - resource: a resource that is being provided to disaster victims, including material resources, human resources etc.
-  - user: can have static types: guest, authenticated(users that sign up with an email and phone number?), verified(muhtar, eczacı (TODO all types should be written))
-    - can have dynamic types: disaster victim, disaster helper(or volunteer?)
-  - creator:  the user that creates the information
+  - Admin: User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
+  - Information: Various types of information which circulate on the application (event, action, resource, need).
+  - Event: Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
+  - Action: Disaster related dynamic happenings created by users (dispatch of a relief team, search for survivors).
+  - Resource: Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
+  - Need/Demand: Needs that are needed by demanders.
+  - User: Anyone who is using the application. Can have static types (guest, authenticated, verified) or dynamic types (volunteer, creator, confirmer, demander, provider).
+  - Demander: Users who need resources due to suffering damage from disasters.
+  - Provider: Users who can provide material resources or him/herself as human resource to demanders.
+  - Creator: A user that creates an information (event, action, resource, need).
+  - Confirmer: A user who validates an information (event, action).
+  - Guest user: Anyone who is using the application without registration. A guest user can view general information about disasters.
+  - Authenticated/General user: Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report information (events, actions, resources, needs).
+  - Verified user: Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify information, contact users, etc.
+  - Profile: A page containing static data related to registered users (name, surname, phone number, etc.).
 
 ## 1. Functional Requirements
 
@@ -135,7 +141,7 @@
   - 1.2.4.1 Events shall be created with following attributes:
     - 1.2.4.1.1 Type
     - 1.2.4.1.2 Creation time
-    - 1.2.4.1.3 Reporter username
+    - 1.2.4.1.3 Creator username
     - 1.2.4.1.4 Location
     - 1.2.4.1.5 Interaction rate
     - 1.2.4.1.6 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
@@ -143,7 +149,7 @@
     - 1.2.4.1.8 Last confirmation time
   - 1.2.4.2 Events can be edited and deleted by the creators. (I think 1.1.3 is a better place for this item)
   - 1.2.4.3 Events can be deleted by admin users. (same as 1.1.4.5)
-  - 1.2.4.4 Events can be filtered based on type, location, reporter username, etc. (same as 1.1.3.7)
+  - 1.2.4.4 Events can be filtered based on type, location, creator username, etc. (same as 1.1.3.7)
   - 1.2.4.5 Events can be sorted based on date, interaction rate, etc. (same as 1.1.3.7)
 
 - <h4>1.2.5 Actions </h4>
@@ -151,7 +157,7 @@
   - 1.2.5.1 Actions shall be created with following attributes:
     - 1.2.5.1.1 Type
     - 1.2.5.1.2 Creation time
-    - 1.2.5.1.3 Reporter username
+    - 1.2.5.1.3 Creator username
     - 1.2.5.1.4 Start location 
     - 1.2.5.1.5 End location (is this true for all actions?)
     - 1.2.5.1.6 Interaction rate
@@ -160,7 +166,7 @@
     - 1.2.5.1.9 Last confirmation time
   - 1.2.5.2 Actions can be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
   - 1.2.5.3 Actions can be deleted by admin users if it contains duplicate or false information.
-  - 1.2.5.4 Actions can be filtered based on type, location, reporter username, etc.
+  - 1.2.5.4 Actions can be filtered based on type, location, creator username, etc.
   - 1.2.5.5 Actions can be sorted based on date, interaction rate, etc.
   
 - <h4>1.2.6 Needs </h4>
