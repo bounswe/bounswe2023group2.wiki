@@ -34,14 +34,12 @@
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
 * <h4> 1.1.2 Profile </h4>
 
-  * 1.1.2.1 Users shall have their profile information recorded.
-  * 1.1.2.2 Users shall be able to display profile information details.
-  * 1.1.2.3 Users shall be able to select which details of their profile information will be publicly displayed.
-  * 1.1.2.4 Users shall be able to edit their profile info.
-  * 1.1.2.5 Users' profile information will be subject to verification, correction, and deletion by users having the rights to do.
-  * 1.1.2.6 Users shall be designated to operational roles by users having the rights to do so.
-  * 1.1.2.7 Users shall be able to confirm or reject the operational roles they are designated.
-  * 1.1.2.8 Users shall be able to propose themselves as active resources (within available time limits) according to their profile information.
+  * 1.1.2.1. Users shall have their profile information recorded.
+  * 1.1.2.2. Users shall be able to display profile information details.
+  * 1.1.2.3. Users shall be able to edit their profile info.
+  * 1.1.2.4. Users with necessary authorization shall be able to suggest system level operational roles (which are attributes of user profiles) to other users.
+  * 1.1.2.5. Users shall be able to confirm or reject system level operational roles suggested for them.
+  * 1.1.2.6. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information.
 * <h4> 1.1.3 User Actions</h4>
 
   * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
