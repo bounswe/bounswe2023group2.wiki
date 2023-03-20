@@ -119,24 +119,30 @@
 
 - <h4>1.2.3 Resources </h4>
   
-  - 1.2.3.1 Resource Logging
+  - 1.2.3.1 Resource Entry
     - 1.2.3.1.1. Users shall be able to create, edit and update, or delete resource information.
     - 1.2.3.1.2. A resource shall have attributes:
-      - type (fixed, user created, or both -> should be new item)
-      - location
-      - quantity , what if it is electricity(is it an event?)(şu ilçeye elektrik geldi)
-      - username, provider
-      - number of approvals(?)
+      - Type, it can be predefined or other typed.
+      - Subtype, it can be predefined or other type.
+      - Location
+      - Quantity , 
+      - username 
+      - creation time
       - last update time
-      - confirmer username(?)
-      - related needs (bkz. 1.2.4.1.4)
     - 1.2.3.1.3. A resource should have attributes:
-      - reliability scale(?)
+      - reliability scale
       - available in certain times
       - status: allocated, used, cancelled
       - extra information
-      - wikidata ID(?)
-
+      - number of approvals
+      - related needs 
+        - related need are for predefined needs and resources.
+  - 1.2.3.2. Resource Structure
+    - 1.2.3.2.1. Resources should be showed in a structered manner.
+    - 1.2.3.2.2. Predefined resources shall be food, cloth, accomodation, human.
+      - 1.2.3.2.2.1. Subtypes of food shall be countable such as pasta, bread, tuna and baby food.
+      - 1.2.3.2.2.2. Subtypes of human shall be driver, rescuer, pharmacist, doctor and other.
+      - 1.2.3.2.2.3. Subtypes of clothes shall be shoes, sweaters... and other.
 
 - <h4>1.2.4 Events </h4>
 
