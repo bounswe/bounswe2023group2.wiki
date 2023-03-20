@@ -1,23 +1,22 @@
 # Meeting 5
 
 ## Details
-🗓️   **Date:**  16/03/2014 <br />
-🕖   **Time:**  17.00 - 18.30 <br />
-📍   **Location:** Zoom || BM-A5 <br />
+🗓️   **Date:**  19/03/2023 <br />
+🕖   **Time:**  18.00 - 19.00 <br />
+📍   **Location:** Zoom <br />
 📝   **Note Takers:** Begüm Arslan <br />
 
 ### Attendees
 - Aras Güngöre
 - Begüm Arslan
-- Cahid Enes Keleş _via Zoom_
+- Cahid Enes Keleş
 - Egecan Serbester
-- Halil İbrahim Gürbüz _via Zoom_
+- Halil İbrahim Gürbüz 
 - Hasan Bingölbali
-- Mehmet Emin İpekdal _via Zoom_
+- Mehmet Emin İpekdal 
 - Merve Gürbüz
 - Ramazan Burak Sarıtaş
-- Mehmet Kuzulugil
-- **NA** Ersel Çanakçılı
+
 ## Agenda
 1. Review the previous req.
 2. system req, gorev dagilimi
