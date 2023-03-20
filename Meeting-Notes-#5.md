@@ -7,15 +7,17 @@
 📝   **Note Takers:** Begüm Arslan <br />
 
 ### Attendees
-- Aras Güngöre
-- Begüm Arslan
-- Cahid Enes Keleş
-- Egecan Serbester
-- Halil İbrahim Gürbüz 
-- Hasan Bingölbali
-- Mehmet Emin İpekdal 
-- Merve Gürbüz
-- Ramazan Burak Sarıtaş
+- [X] Aras Güngöre
+- [X] Begüm Arslan
+- [X] Cahid Enes Keleş
+- [X] Egecan Serbester
+- [X] Halil İbrahim Gürbüz
+- [X] Hasan Bingölbali
+- [X] Mehmet Emin İpekdal
+- [ ] Mehmet Kuzulugil
+- [X] Merve Gürbüz
+- [ ] Ömer Şahin Albayram
+- [X] Ramazan Burak Sarıtaş
 
 ## Agenda
 1. Review the previous req.
