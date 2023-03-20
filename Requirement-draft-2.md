@@ -129,9 +129,9 @@
     - 1.2.4.1.1 Type
     - 1.2.4.1.2 Creation time
     - 1.2.4.1.3 Reporter username
-    - 1.2.4.1.4 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
-    - 1.2.4.1.5 Location
-    - 1.2.4.1.6 Interaction rate
+    - 1.2.4.1.4 Location
+    - 1.2.4.1.5 Interaction rate
+    - 1.2.4.1.6 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
     - 1.2.4.1.7 Confirmer username
     - 1.2.4.1.8 Last confirmation time
   - 1.2.4.2 Events can be edited and deleted by the creators. (I think 1.1.3 is a better place for this item)
@@ -142,14 +142,15 @@
 - <h4>1.2.5 Actions </h4>
 
   - 1.2.5.1 Actions shall be created with following attributes:
-    - Type
-    - Timestamp/Duration
-    - Reporter username
-    - Start location 
-    - End location (is this true for all actions?)
-    - Interaction rate
-    - Confirmer username
-    - Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
+    - 1.2.5.1.1 Type
+    - 1.2.5.1.2 Creation time
+    - 1.2.5.1.3 Reporter username
+    - 1.2.5.1.4 Start location 
+    - 1.2.5.1.5 End location (is this true for all actions?)
+    - 1.2.5.1.6 Interaction rate
+    - 1.2.5.1.7 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
+    - 1.2.5.1.8 Confirmer username
+    - 1.2.5.1.9 Last confirmation time
   - 1.2.5.2 Actions can be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
   - 1.2.5.3 Actions can be deleted by admin users if it contains duplicate or false information.
   - 1.2.5.4 Actions can be filtered based on type, location, reporter username, etc.
