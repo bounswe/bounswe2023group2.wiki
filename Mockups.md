@@ -1,4 +1,4 @@
-Mockups are resided in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FTest%20Mockup)
+Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FTest%20Mockup)
 <details>
 <summary> Account Features</summary>
         <img src="https://user-images.githubusercontent.com/87999176/226549917-5bb9ef77-2482-4ae4-a82f-8547e8dc4fb1.png" width=800></a>
@@ -6,7 +6,7 @@ Mockups are resided in [app.diagrams.net](https://app.diagrams.net/?src=about#Hb
 
 <details>
 <summary> Main Page</summary>
-        <img src="https://user-images.githubusercontent.com/87999176/226550037-64da73c4-06bf-4537-9f01-9a32f2336527.png" width=200></a>
+        <img src="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png" width=200></a>
 </details>
 
 <details>
