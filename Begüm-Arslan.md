@@ -63,12 +63,12 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 | Attended to and took notes in [Interview with Enes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes)| Meeting | 60 min |
 | Attended to and took notes in [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
 | Created Weekly Effort template | Documentation | 20 min |
-| Created Issues for Requirements | Documentation | 30 min |
 | Attended to and took notes in [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235)| Meeting | 60 min |
-| Clear up [notes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes) for online meeting| Documentation | 20 min |
+| Clear up [notes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes) for the interview| Documentation | 20 min |
 | Clear up [notes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235) for online meeting| Documentation | 20 min |
 | Worked on User and System requirements | Documentation | 60 min |
-| Peer working with Egecan and Merve| Documentation | 3 hours at different times|
+| Meet with Egecan for Account Features and Creating Mock-ups|Meeting & Documentation | 2 hr|
+| Meet with Merve and Egecan for Editing Requirements Page| Meeting & Documentation | 2hr|
 | Worked on mockups | Documentation | 60 min |
 
 </details>
