@@ -74,10 +74,9 @@
   * 1.1.4.3 Admin user shall be able to view the misinformation reports.
   * 1.1.4.4 Admin user shall be able to accept or reject a misinformation report. When the report is accepted, the event will be removed.
   * 1.1.4.5 Admin user shall be able to remove events, actions, resources from the platform.
-  * 1.1.4.6 Admin user shall be able to remove replies from comments.
-  * 1.1.4.7 Admin user shall be able to see authenticated and verified users' logs.
-  * 1.1.4.8 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
-  * 1.1.4.9 Admin user shall be able to see and recover cancelled verification or authentication.
+  * 1.1.4.6 Admin user shall be able to see authenticated and verified users' logs.
+  * 1.1.4.7 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
+  * 1.1.4.8 Admin user shall be able to see and recover cancelled verification or authentication.
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
