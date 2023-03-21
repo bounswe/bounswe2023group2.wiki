@@ -188,26 +188,31 @@
   - 1.2.5.2 Actions should be created with following attributes:
     - 1.2.5.2.1 Start location
     - 1.2.5.2.2 End location
-  - 1.2.5.2 Actions should be able to be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
-  - 1.2.5.3 Actions should be able to be deleted by admin users if it contains duplicate or false information.
-  - 1.2.5.4 Actions should be able to be filtered based on type, location, creator username, etc.
-  - 1.2.5.5 Actions should be able to be sorted based on date, interaction rate, etc.
+  - 1.2.5.3 Actions should be able to be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
+  - 1.2.5.4 Actions should be able to be deleted by admin users if it contains duplicate or false information.
+  - 1.2.5.5 Actions should be able to be filtered based on type, location, creator username, etc.
+  - 1.2.5.6 Actions should be able to be sorted based on date, interaction rate, etc.
   
 - <h4>1.2.6 Needs </h4>
 
-  - 1.2.6.1 Need create
-    - 1.2.6.1.1. Actions shall be created with following attributes:
-      - type: can be food, clothes, heat; should be flexible
-      - location
-      - quantity
-	  - urgency
-    - 1.2.6.1.1. Actions should be created with following attributes:
-      - reliability scale
-      - approval number
-      - status
-     
-  - 1.2.6.2 Needs shall be edited and deleted by the creators
-  - 1.2.6.3 Needs should allow users to assign themselves for providing the resource of it.(?)
+  - 1.2.6.1 Needs shall be created with following attributes:
+    - 1.2.6.1.1 Type: can be food, clothes, shelter, medical assistance, heat; should be flexible
+    - 1.2.6.1.2 Creation time
+    - 1.2.6.1.3 Creator/Demander username
+    - 1.2.6.1.4 Location
+    - 1.2.6.1.5 Quantity
+    - 1.2.6.1.6 Urgency
+  - 1.2.6.2 Needs should be created with following attributes:
+    - 1.2.6.2.1 Reliability scale
+    - 1.2.6.2.2 Approval number
+    - 1.2.6.2.3 Current status
+  - 1.2.6.3 Needs shall be edited and deleted by the creators.
+  - 1.2.6.4 Needs should be able to be deleted by admin users if it contains duplicate or false needs.
+  - 1.2.6.5 Needs should be able to be filtered based on type, location, etc.
+  - 1.2.6.6 Needs should be able to be sorted based on date, urgency, reliability scale, approval number, etc. By default, it will be sorted based on urgency to ensure that the most critical needs are addressed first.
+  - 1.2.6.7 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
+  - 1.2.6.8 Needs should allow users to assign themselves for providing the resource of it.(?)
+  - 1.2.6.9 Status of needs should be timely updated and demanders shall receive status notifications for each update.
 
 - <h4>1.2.7 Filter, sort </h4>
   
