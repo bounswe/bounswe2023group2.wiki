@@ -1,7 +1,26 @@
 Mockups are resided in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FTest%20Mockup)
 <details>
 <summary> Account Features</summary>
-        <img src="https://user-images.githubusercontent.com/87999176/226110220-013870e9-1d81-4e03-abda-cc56c95fd706.png" width=550></a>
+        <img src="https://user-images.githubusercontent.com/87999176/226549917-5bb9ef77-2482-4ae4-a82f-8547e8dc4fb1.png" width=800></a>
 </details>
 
+<details>
+<summary> Main Page</summary>
+        <img src="https://user-images.githubusercontent.com/87999176/226550037-64da73c4-06bf-4537-9f01-9a32f2336527.png" width=200></a>
+</details>
+
+<details>
+<summary> Maps </summary>
+        <img src="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png" width=250></a>
+</details>
+
+<details>
+<summary> User Actions</summary>
+        <img src="https://user-images.githubusercontent.com/87999176/226550208-8511de48-cb9a-4ed6-bcda-65560a18c2e5.png" width=900></a>
+</details>
+
+<details>
+<summary> Resource</summary>
+        <img src="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png" width=400></a>
+</details>
 
