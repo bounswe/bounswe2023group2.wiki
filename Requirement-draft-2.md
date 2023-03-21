@@ -166,10 +166,15 @@
     - 1.2.4.1.6 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
     - 1.2.4.1.7 Confirmer username
     - 1.2.4.1.8 Last confirmation time
-  - 1.2.4.2 Events can be edited and deleted by the creators. (I think 1.1.3 is a better place for this item)
-  - 1.2.4.3 Events can be deleted by admin users. (same as 1.1.4.5)
-  - 1.2.4.4 Events can be filtered based on type, location, creator username, etc. (same as 1.1.3.7)
-  - 1.2.4.5 Events can be sorted based on date, interaction rate, etc. (same as 1.1.3.7)
+  - 1.2.4.2 The following predefined event types shall be included:
+    - Road Blocked Event
+	- Building With Live Human Collapsed Event
+	- Building Without Live Human Collapsed Event
+	- Building On Fire Event
+  - 1.2.4.3 Events should be able to be edited and deleted by the creators. (I think 1.1.3 is a better place for this item)
+  - 1.2.4.4 Events should be able to be deleted by admin users. (same as 1.1.4.5)
+  - 1.2.4.5 Events should be able to be filtered based on type, location, creator username, etc. (same as 1.1.3.7)
+  - 1.2.4.6 Events should be able to be sorted based on date, interaction rate, etc. (same as 1.1.3.7)
 
 - <h4>1.2.5 Actions </h4>
 
@@ -177,16 +182,17 @@
     - 1.2.5.1.1 Type
     - 1.2.5.1.2 Creation time
     - 1.2.5.1.3 Creator username
-    - 1.2.5.1.4 Start location 
-    - 1.2.5.1.5 End location (is this true for all actions?)
-    - 1.2.5.1.6 Interaction rate
-    - 1.2.5.1.7 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
-    - 1.2.5.1.8 Confirmer username
-    - 1.2.5.1.9 Last confirmation time
-  - 1.2.5.2 Actions can be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
-  - 1.2.5.3 Actions can be deleted by admin users if it contains duplicate or false information.
-  - 1.2.5.4 Actions can be filtered based on type, location, creator username, etc.
-  - 1.2.5.5 Actions can be sorted based on date, interaction rate, etc.
+    - 1.2.5.1.4 Interaction rate
+    - 1.2.5.1.5 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
+    - 1.2.5.1.6 Confirmer username
+    - 1.2.5.1.7 Last confirmation time
+  - 1.2.5.2 Actions should be created with following attributes:
+    - 1.2.5.2.1 Start location
+    - 1.2.5.2.2 End location
+  - 1.2.5.2 Actions should be able to be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
+  - 1.2.5.3 Actions should be able to be deleted by admin users if it contains duplicate or false information.
+  - 1.2.5.4 Actions should be able to be filtered based on type, location, creator username, etc.
+  - 1.2.5.5 Actions should be able to be sorted based on date, interaction rate, etc.
   
 - <h4>1.2.6 Needs </h4>
 
@@ -195,6 +201,7 @@
       - type: can be food, clothes, heat; should be flexible
       - location
       - quantity
+	  - urgency
     - 1.2.6.1.1. Actions should be created with following attributes:
       - reliability scale
       - approval number
