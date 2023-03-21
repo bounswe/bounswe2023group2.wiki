@@ -49,9 +49,10 @@
   * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area?
   * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
   * 1.1.3.7 Users shall be able to filter and sort information about events, resources, actions, and needs based on location, date, etc.
+  * 1.1.3.8 Users shall be able to report malicious users to the admins.
  
   * ##### 1.1.3.7 Authenticated User Actions:
-    * 1.1.3.7.1 Authenticated users shall be able display their own logs on their profiles.
+    * 1.1.3.7.1 Authenticated users shall be able to display their own logs on their profiles.
     * 1.1.3.7.2 Authenticated users shall create actions, such as relieving needs, sending rescue teams, etc...
     * 1.1.3.7.3 Authenticated users shall verify their accounts by verifying phone number, providing TC number ?
     * 1.1.3.7.4 Authenticated users should delete their accounts.
@@ -59,6 +60,7 @@
     * 1.1.3.7.6 Authenticated users should change their profile photos.
     * 1.1.3.7.7 Authenticated users shall be able to confirm or reject need logs, event logs, resources logs.
     * 1.1.3.7.8 Authenticated users shall be able to report malicious users, need logs, event logs, and resources logs.
+    * 1.1.3.7.9 Authenticated users shall be able to approve/reject the other user's logs.
    
     * ##### 1.1.3.7.7 Verified User Actions: 
       * 1.1.3.7.7.1 Verified users shall be able to see the contact information of other users.
@@ -111,9 +113,11 @@
 
 - <h4>1.2.2 Feedback System</h4>
 
-  - 1.2.2.1: Feedback system shall allows users to report malicious users, need logs, event logs, and resource logs.
-  - 1.2.2.2: Feedback system shall allows users to check for number of other users' confirmation or rejection about users, need logs, event logs, and resource logs.
-  - 1.2.2.3: Feedback system shall carry on reports to administration system.
+  - 1.2.2.1: System shall allows users to report malicious users, need logs, event logs, and resource logs.
+  - 1.2.2.2: System shall allows users to check for number of other users' confirmation or rejection about users, need logs, event logs, and resource logs.
+  - 1.2.2.3: System shall carry on reports to administration system.
+  - 1.2.2.4: System shall use the event,need, resource logs to score reliability of that logs.
+  - 1.2.2.5: System shall not accept the banned accounts to register again.
 
 - <h4>1.2.3 Resources </h4>
   
