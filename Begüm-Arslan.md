@@ -47,8 +47,6 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 
 
 
-| Task | Type | Duration |
-| -------- | -------- | -------- |
 
 
 
