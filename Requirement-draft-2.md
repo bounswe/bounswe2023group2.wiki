@@ -1,5 +1,4 @@
-
-## Glossary
+<details style=><summary><h2> Glossary</summary>
   - **Admin:** User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
   - **Information:** Various types of information which circulate on the application (event, action, resource, need).
   - **Event:** Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
@@ -17,7 +16,7 @@
   - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
   - **Reliability scale:** An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
   - **Interaction rate:** An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
-
+</details>
 ## 1. Functional Requirements
 
 <details style=><summary><h3> 1.1 User Requirements</h3></summary>
