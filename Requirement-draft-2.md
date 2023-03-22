@@ -77,6 +77,7 @@
   * 1.1.4.6 Admin user shall be able to see authenticated and verified users' logs.
   * 1.1.4.7 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
   * 1.1.4.8 Admin user shall be able to see and recover cancelled verification or authentication.
+  * 1.1.4.9 Admins shall be able to copy profile information of a user to another user
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
@@ -209,12 +210,12 @@
     - 1.2.6.2.3 Current status
   - 1.2.6.3 Needs shall be edited and deleted by the creators.
   - 1.2.6.4 Needs should be able to be deleted by admin users if it contains duplicate or false needs.
-  - 1.2.3.1.3. Users shall be able to replicate a created need
-  - 1.2.6.5 Needs should be able to be filtered based on type, location, etc.
-  - 1.2.6.6 Needs should be able to be sorted based on date, urgency, reliability scale, approval number, etc. By default, it will be sorted based on urgency to ensure that the most critical needs are addressed first.
-  - 1.2.6.7 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
-  - 1.2.6.8 Needs should allow users to assign themselves for providing the resource of it.(?)
-  - 1.2.6.9 Status of needs should be timely updated and demanders shall receive status notifications for each update.
+  - 1.2.6.5 Users shall be able to replicate a created need
+  - 1.2.6.6 Needs should be able to be filtered based on type, location, etc.
+  - 1.2.6.7 Needs should be able to be sorted based on date, urgency, reliability scale, approval number, etc. By default, it will be sorted based on urgency to ensure that the most critical needs are addressed first.
+  - 1.2.6.8 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
+  - 1.2.6.9 Needs should allow users to assign themselves for providing the resource of it.(?)
+  - 1.2.6.10 Status of needs should be timely updated and demanders shall receive status notifications for each update.
 
 - <h4>1.2.7 Filter, sort </h4>
   
