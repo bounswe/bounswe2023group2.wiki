@@ -139,6 +139,7 @@
       - number of approvals
       - related needs 
         - related need are for predefined needs and resources.
+    - 1.2.3.1.3. Users shall be able to replicate a created resource
   - 1.2.3.2. Resource Structure
     - 1.2.3.2.1. Resources should be organized in a structured manner to allow for easy access and management.
     - 1.2.3.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
@@ -208,6 +209,7 @@
     - 1.2.6.2.3 Current status
   - 1.2.6.3 Needs shall be edited and deleted by the creators.
   - 1.2.6.4 Needs should be able to be deleted by admin users if it contains duplicate or false needs.
+  - 1.2.3.1.3. Users shall be able to replicate a created need
   - 1.2.6.5 Needs should be able to be filtered based on type, location, etc.
   - 1.2.6.6 Needs should be able to be sorted based on date, urgency, reliability scale, approval number, etc. By default, it will be sorted based on urgency to ensure that the most critical needs are addressed first.
   - 1.2.6.7 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
