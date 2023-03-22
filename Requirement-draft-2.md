@@ -17,6 +17,7 @@
   - **Reliability scale:** An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
   - **Interaction rate:** An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
 </details>
+
 ## 1. Functional Requirements
 
 <details style=><summary><h3> 1.1 User Requirements</h3></summary>
