@@ -1,4 +1,5 @@
 <details style=><summary><h2> Glossary</summary>
+
   - **Admin:** User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
   - **Information:** Various types of information which circulate on the application (event, action, resource, need).
   - **Event:** Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
