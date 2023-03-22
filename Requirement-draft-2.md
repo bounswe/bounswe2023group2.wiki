@@ -67,6 +67,7 @@
       * 1.1.3.7.7.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
       * 1.1.3.7.7.4 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
       * 1.1.3.7.7.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.?
+      * 1.1.3.7.7.6 Verified users shall be able to copy profile information of a user to another user
 * <h4> 1.1.4. Admin</h4>
 
   * 1.1.4.1 Admin user shall be able to create actions, such as relieving needs, sending rescue teams, etc...
@@ -77,7 +78,6 @@
   * 1.1.4.6 Admin user shall be able to see authenticated and verified users' logs.
   * 1.1.4.7 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
   * 1.1.4.8 Admin user shall be able to see and recover cancelled verification or authentication.
-  * 1.1.4.9 Admins shall be able to copy profile information of a user to another user
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
