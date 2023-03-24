@@ -31,7 +31,7 @@ Note Taker: Mehmet Emin İpekdal
 ## Discussions
 - Face to face meetings will be held on Thursdays at 18.00. Extra online meetings may discussed if needed.
 - If possible, we shall avoid attending meetings online, face to face will be more efficient.
-- Everyone shall start getting familiar to UML diagrams and contribute to [diagram]().
+- Everyone shall start getting familiar to UML diagrams and contribute to [diagram](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FDisasterResponseUML).
 - We shall check if mockups show the functionalities of the project correctly.
 - In mockups page, resource and need inputs shall be able 
 - "Available time duration" input may be used for trucks or other transportation vehicles.
