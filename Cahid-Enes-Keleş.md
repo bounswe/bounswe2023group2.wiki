@@ -37,8 +37,6 @@ I'm currently an irregular junior in Computer Engineering. I have made android a
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Attended to [Online Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023)| Meeting | 40 min |
-
-
 </details>
 
 <details>
@@ -52,6 +50,15 @@ I'm currently an irregular junior in Computer Engineering. I have made android a
 | Revised 1.2.3 Resources part of the [Requirements Draft](https://github.com/bounswe/bounswe2023group2/wiki/Requirement-draft-2) | Documentation | 40 min |
 | Attended to Meeting | Meeting | 50 min |
 
+</details>
 
+<details>
+<summary>Week 5</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Edited Events and Actions parts of requirements | Documentation | 90 min |
+| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023)| Meeting | 90 min |
+| Contributed to discussions | Discussion | 90 min |
 
 </details>
