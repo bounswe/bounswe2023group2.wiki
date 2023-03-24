@@ -1,4 +1,4 @@
-# Meeting#
+# Meeting
 
 ## Details
 🗓️   **Date:**  30/03/2023 <br />
@@ -18,7 +18,7 @@
 - [ ] Ömer Şahin Albayram
 - [ ] Ramazan Burak Sarıtaş
 ## Agenda
-* 
+* Finalizing Discussion [#63](https://github.com/bounswe/bounswe2023group2/discussions/63)
 *
 *
 
