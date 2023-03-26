@@ -229,6 +229,12 @@
   - 1.2.8.2: User shall zoom in and out. The annotations in the map should scale up and down accordingly.
   - 1.2.8.3: User’s location shall appear in the map so that users are able to understand what’s happening around them
 - <h4>1.2.9 Annotation </h4>
+
+  - 1.2.9.1 The system shall use W3C Geolocation API standard for implementing location-related information.
+  - 1.2.9.2 The system shall provide all kinds of search functionality (e.g., search with filters, sort by date) for models.
+  - 1.2.9.3 Users should retrieve results that are semantically similar to their queries.
+  - 1.2.9.4 Users should be able to annotate different models, and annotations should comply with W3C Web Annotation Data Model.
+
 - <h4>1.2.10 Notifications </h4>
 
   
