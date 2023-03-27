@@ -1,3 +1,40 @@
+<h1>Software Requirements Specification<br>
+for<br>
+Disaster Response and Recovery</h1>
+<br>
+March, 27 2023
+<br>
+<br>
+
+**Prepared by:**<br>
+Group 2
+
+**Members**<br>
+- [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
+- [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
+- [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
+- [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
+- [Ersel Çanakçili](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
+- [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
+- [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
+- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
+- [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/Ömer-Şahin-Albayram)
+- [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
+- [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+
+**Prepared for**<br>
+BOUN - CMPE 352 - Spring 2023
+
+# Table of Contents
+[TODO: Remove this - When docjob is done] _Unfortunately Github markdown does not support automatic TOC. So will be added manually - or using a processor program_
+
+## Revision History
+
+|Name| Date | Reason for Change | Version |
+|---------|---|:-------------:|----------:|
+|Requirements|March, 23 2023|Document revised after work| 1.0 |
+
 <details style=><summary><h2> Glossary</summary>
 
   - **Admin:** User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
