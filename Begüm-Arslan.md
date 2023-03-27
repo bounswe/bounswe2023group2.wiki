@@ -69,3 +69,14 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 | Worked on mockups | Documentation | 60 min |
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023) | Meeting | 50 min |
+| Reviewed requirements and created performance and non reliability requirements | Documentation | 50 min |
+| Worked on diagrams as a start | Documentation | 80 min |
+
+</details>
