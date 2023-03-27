@@ -27,7 +27,6 @@ Group 2
 BOUN - CMPE 352 - Spring 2023
 
 # Table of Contents
-[TODO: Remove this - When docjob is done] _Unfortunately Github markdown does not support automatic TOC. So will be added manually - or using a processor program_
 
 ## Revision History
 
