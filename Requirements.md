@@ -296,6 +296,13 @@ BOUN - CMPE 352 - Spring 2023
 
 - <h4>2.4 Performance and Reliability </h4>
 
+- 2.4.1. Response time: The system should respond to user requests within 5 seconds.
+- 2.4.2. Throughput: The system should be able to handle a minimum of 500 concurrent users.
+- 2.4.3. The platform shall support at least 5000 user accounts.
+- 2.4.4. Fault Tolerance: The system should be designed to recover quickly from any failure, and data should not be lost during failures.
+- 2.4.5. Capacity: The system should be designed to handle a large volume of data and user requests without any slowdowns.
+- 2.4.6. Data integrity: The system should ensure that all data stored is accurate, complete, and consistent.
+
 - <h4>2.5 Backup and Recovery (Consistency) </h4>
 
 
