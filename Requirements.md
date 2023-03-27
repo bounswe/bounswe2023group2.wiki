@@ -78,30 +78,55 @@
 <details><summary><h3>1.2 System Requirements</h3></summary> 
 
 - <h4> 1.2.1 Profile Page</h4>
+
   - 1.2.1.1. A user profile shall have these attributes:
+
        -Name and surname (required)
+
        -Email            (required)
+
        - Date of birth   (optional)
+
        - Nationality     (optional)
+
        - ID number       (optional) 
+
        - Education       (optional)
+
        - Health status (Free format information about chronic diseases, allergies, regular medications etc.) (optional)
+
        - Blood type      (optional)
+
        - Address         (optional)
+
        - Phone           (optional)
+
        - Social media links (optional)
+
        - Expertise       (optional)
+
           - Definition
+
           - Experience level
+
           - Documented/certified by
+
           - Uses
+
               - Device, vehicle, instrument, etc.
+
               - Certificates (e.g. driver's license info)
+
        - Languages spoken (optional)
+
           - Language
+
           - Proficiency
+
        - Professions      (optional)
+
        - Other skills     (optional)
+
   - 1.2.1.2. System should show related actions, needs, resources and events to the authenticated user that has related proficiency. (i.e A doctor should see the event that medications arrive in the area.)
       
 
