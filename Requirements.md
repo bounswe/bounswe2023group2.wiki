@@ -26,55 +26,49 @@
 * <h4> 1.1.1 Account Features</h4>
 
   * 1.1.1.1 Registration
-      * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address, a unique username,their name, their surname and a password. 
-      * 1.1.1.1.2 Users should see the data without login. (?)
+      * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address, a unique username, their name, their surname and a password. 
   * 1.1.1.2. Log In
       * 1.1.1.2.1. Users shall be able to log into their account using their email or username, and password combination.
       * 1.1.1.2.2. Users shall be able to reset their password via email verification.
   * 1.1.1.3 Log Out
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
+
 * <h4> 1.1.2 Profile </h4>
-
-  * 1.1.2.1. Users shall have their profile information recorded.
-  * 1.1.2.2. Users shall be able to display profile information details.
-  * 1.1.2.3. Users shall be able to edit their profile info.
-  * 1.1.2.4. Users with necessary authorization shall be able to suggest system level operational roles (which are attributes of user profiles) to other users.
-  * 1.1.2.5. Users shall be able to confirm or reject system level operational roles suggested for them.
-  * 1.1.2.6. Users shall be able to propose themselves as active resources (within available time limits) according to their profile information.
+  * 1.1.2.1. Users shall be able to edit their profile info.
+  * 1.1.2.2. Users with the necessary authorization should be able to suggest system-level operational roles (which are attributes of user profiles) to other users. (?)
+  * 1.1.2.3. Users shall be able to choose their proficiency.
+  
 * <h4> 1.1.3 User Actions</h4>
-
   * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
-  * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions taken.
+  * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions are taken.
   * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
   * 1.1.3.4 Users shall be able to report required resources related to a disaster.
-  * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area?
+  * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area.
   * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
   * 1.1.3.7 Users shall be able to filter and sort information about events, resources, actions, and needs based on location, date, etc.
-  * 1.1.3.8 Users shall be able to report malicious users to the admins.
  
-  * ##### 1.1.3.7 Authenticated User Actions:
-    * 1.1.3.7.1 Authenticated users shall be able to display their own logs on their profiles.
-    * 1.1.3.7.2 Authenticated users shall create actions, such as relieving needs, sending rescue teams, etc...
-    * 1.1.3.7.3 Authenticated users shall verify their accounts by verifying phone number, providing TC number ?
-    * 1.1.3.7.4 Authenticated users should delete their accounts.
-    * 1.1.3.7.5 Authenticated users should change their username, phone number.
-    * 1.1.3.7.6 Authenticated users should change their profile photos.
-    * 1.1.3.7.7 Authenticated users shall be able to confirm or reject need logs, event logs, resources logs.
-    * 1.1.3.7.8 Authenticated users shall be able to report malicious users, need logs, event logs, and resources logs.
-    * 1.1.3.7.9 Authenticated users shall be able to approve/reject the other user's logs.
+  * ##### 1.1.3.8 Authenticated User Actions:
+    * 1.1.3.8.1 Authenticated users shall be able to display their own logs on their profiles.
+    * 1.1.3.8.2 Authenticated users shall create actions, such as relieving needs, sending rescue teams, etc...
+    * 1.1.3.8.3 Authenticated users shall verify their accounts by verifying their phone numbers.
+    * 1.1.3.8.4 Authenticated users should delete their accounts.
+    * 1.1.3.8.5 Authenticated users should change their usernames and passwords.
+    * 1.1.3.8.6 Authenticated users should change their profile photos.
+    * 1.1.3.8.7 Authenticated users shall be able to confirm or reject need logs, event logs and resource logs.
+    * 1.1.3.8.8 Authenticated users shall be able to report malicious users.
+    * 1.1.3.8.9 Authenticated users shall be able to report malicious users to the admins.
    
-    * ##### 1.1.3.7.7 Verified User Actions: 
-      * 1.1.3.7.7.1 Verified users shall be able to see the contact information of other users.
-      * 1.1.3.7.7.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
-      * 1.1.3.7.7.4 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
-      * 1.1.3.7.7.5 Verified users should be able to see a summary of all actions taken by users to help identify areas where additional resources or actions are needed.?
-      * 1.1.3.7.7.6 Verified users shall be able to copy profile information of a user to another user
+    * ##### 1.1.3.7.11 Verified User Actions: 
+      * 1.1.3.7.11.1 Verified users shall be able to see the contact information of other users.
+      * 1.1.3.7.11.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
+      * 1.1.3.7.11.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+      
 * <h4> 1.1.4. Admin</h4>
 
   * 1.1.4.1 Admin user shall be able to create actions, such as relieving needs, sending rescue teams, etc...
   * 1.1.4.2 Admin user shall be able to see the contact information of other users.
   * 1.1.4.3 Admin user shall be able to view the misinformation reports.
-  * 1.1.4.4 Admin user shall be able to accept or reject a misinformation report. When the report is accepted, the event will be removed.
+  * 1.1.4.4 Admin user shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event will be removed.
   * 1.1.4.5 Admin user shall be able to remove events, actions, resources from the platform.
   * 1.1.4.6 Admin user shall be able to see authenticated and verified users' logs.
   * 1.1.4.7 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
@@ -84,38 +78,37 @@
 <details><summary><h3>1.2 System Requirements</h3></summary> 
 
 - <h4> 1.2.1 Profile Page</h4>
-
-  - 1.2.1.1. A user shall be able to register to the system with minimum attributes
-       - 1.2.1.1.1. E-mail shall be mandatory to register the account. (Not part of the profile information)
-  - 1.2.1.2. A user profile shall have these attributes (in full):
-       -Name and surname
-       - Place of birth
-       - Date of birth
-       - Nationality
-       - ID number
-       - Education
-       - Health status (Free format information about chronic diseases, allergies, regular medications etc.)
-       - Blood type
-       - Address
-       - Phone
-       - Social media links
-       - Expertise
+  - 1.2.1.1. A user profile shall have these attributes:
+       -Name and surname (required)
+       -Email            (required)
+       - Date of birth   (optional)
+       - Nationality     (optional)
+       - ID number       (optional) 
+       - Education       (optional)
+       - Health status (Free format information about chronic diseases, allergies, regular medications etc.) (optional)
+       - Blood type      (optional)
+       - Address         (optional)
+       - Phone           (optional)
+       - Social media links (optional)
+       - Expertise       (optional)
           - Definition
           - Experience level
           - Documented/certified by
           - Uses
               - Device, vehicle, instrument, etc.
               - Certificates (e.g. driver's license info)
-       - Languages spoken
+       - Languages spoken (optional)
           - Language
           - Proficiency
-       - Professions
-       - Other skills
+       - Professions      (optional)
+       - Other skills     (optional)
+  - 1.2.1.2. System should show related actions, needs, resources and events to the authenticated user that has related proficiency. (i.e A doctor should see the event that medications arrive in the area.)
+      
 
 - <h4>1.2.2 Feedback System</h4>
 
-  - 1.2.2.1: System shall allows users to report malicious users, need logs, event logs, and resource logs.
-  - 1.2.2.2: System shall allows users to check for number of other users' confirmation or rejection about users, need logs, event logs, and resource logs.
+  - 1.2.2.1: System shall allow users to report malicious users, need logs, event logs, and resource logs.
+  - 1.2.2.2: System shall allow users to check for number of other users' confirmation or rejection about users, need logs, event logs, and resource logs.
   - 1.2.2.3: System shall carry on reports to administration system.
   - 1.2.2.4: System shall use the event,need, resource logs to score reliability of that logs.
   - 1.2.2.5: System shall not accept the banned accounts to register again.
@@ -128,7 +121,7 @@
       - Type, it can be predefined or other typed.
       - Subtype, it can be predefined or other type.
       - Location
-      - Quantity , 
+      - Quantity 
       - username 
       - creation time
       - last update time
