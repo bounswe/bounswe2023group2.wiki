@@ -27,7 +27,7 @@
 ## Project
 * [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)
 * [Informal Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Informal-Requirements)
-* [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirement-draft-2)
+* [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 * [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
