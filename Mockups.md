@@ -5,7 +5,14 @@ Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounsw
 </details>
 
 <details><summary>Account Profile </summary>
+
+Account profile in users's own perspective:
+
         <a href="https://user-images.githubusercontent.com/46297916/228054121-c6aaf1a8-af31-43fa-8965-215788cfac98.png"><img src="https://user-images.githubusercontent.com/46297916/228054121-c6aaf1a8-af31-43fa-8965-215788cfac98.png" width=800></a>
+
+Account profile in authorized other users's perspective:
+
+<a href="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png">
         <img src="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png" width=800></a>
 </details>
 
