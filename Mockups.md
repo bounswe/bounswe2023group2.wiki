@@ -22,16 +22,16 @@ _Account profile in authorized other users's perspective:_<br>
 
 <details>
 <summary> Maps </summary>
-        <img src="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png" width=250></a>
+        <a href="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png"><img src="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png" width=250></a>
 </details>
 
 <details>
 <summary> User Actions</summary>
-        <img src="https://user-images.githubusercontent.com/87999176/226550208-8511de48-cb9a-4ed6-bcda-65560a18c2e5.png" width=900></a>
+        <a href="https://user-images.githubusercontent.com/87999176/226550208-8511de48-cb9a-4ed6-bcda-65560a18c2e5.png"><img src="https://user-images.githubusercontent.com/87999176/226550208-8511de48-cb9a-4ed6-bcda-65560a18c2e5.png" width=900></a>
 </details>
 
 <details>
 <summary> Resource</summary>
-        <img src="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png" width=400></a>
+        <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png" width=400></a>
 </details>
 
