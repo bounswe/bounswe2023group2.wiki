@@ -6,12 +6,10 @@ Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounsw
 
 <details><summary>Account Profile </summary>
 
-Account profile in users's own perspective:
-
+_Account profile in users's own perspective:_<br>
         <a href="https://user-images.githubusercontent.com/46297916/228054121-c6aaf1a8-af31-43fa-8965-215788cfac98.png"><img src="https://user-images.githubusercontent.com/46297916/228054121-c6aaf1a8-af31-43fa-8965-215788cfac98.png" width=800></a>
 
-Account profile in authorized other users's perspective:
-
+_Account profile in authorized other users's perspective:_<br>
 <a href="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png">
         <img src="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png" width=800></a>
 </details>
@@ -19,7 +17,7 @@ Account profile in authorized other users's perspective:
 
 <details>
 <summary> Main Page</summary>
-        <img src="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png" width=200></a>
+        <a href="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png" width=200></a>
 </details>
 
 <details>
