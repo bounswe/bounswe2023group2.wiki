@@ -288,13 +288,16 @@ BOUN - CMPE 352 - Spring 2023
 </details>
 
 ## 2. Non-Functional Requirements
-- <h4>2.1 Availability </h4>
+<details><summary><h4>2.1 Availability</h4></summary> 
+</details>
 
-- <h4>2.2 Privacy </h4>
+<details><summary><h4>2.2 Privacy</h4></summary> 
+</details>
 
-- <h4>2.3 Security </h4>
+<details><summary><h4>2.3 Security</h4></summary> 
+</details>
 
-- <h4>2.4 Performance and Reliability </h4>
+<details><summary><h4>2.4 Performance and Reliability</h4></summary> 
 
 - 2.4.1. Response time: The system should respond to user requests within 5 seconds.
 - 2.4.2. Throughput: The system should be able to handle a minimum of 500 concurrent users.
@@ -302,8 +305,11 @@ BOUN - CMPE 352 - Spring 2023
 - 2.4.4. Fault Tolerance: The system should be designed to recover quickly from any failure, and data should not be lost during failures.
 - 2.4.5. Capacity: The system should be designed to handle a large volume of data and user requests without any slowdowns.
 - 2.4.6. Data integrity: The system should ensure that all data stored is accurate, complete, and consistent.
+</details>
+<details><summary><h4>2.5 Backup and Recovery (Consistency)</h4></summary> 
+</details>
 
-- <h4>2.5 Backup and Recovery (Consistency) </h4>
+
 
 
   
