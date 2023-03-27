@@ -254,3 +254,18 @@
   - 1.2.11.8:  The system shall hold the admins' logs.
 
 </details>
+
+## 2. Non-Functional Requirements
+- <h4>2.1 Availability </h4>
+
+- <h4>2.2 Privacy </h4>
+
+- <h4>2.3 Security </h4>
+
+- <h4>2.4 Performance and Reliability </h4>
+
+- <h4>2.5 Backup and Recovery (Consistency) </h4>
+
+
+  
+
