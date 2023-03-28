@@ -282,6 +282,18 @@ BOUN - CMPE 352 - Spring 2023
 
 ## 2. Non-Functional Requirements
 <details><summary><h4>2.1 Availability</h4></summary> 
+
+  - 2.1.1. The application shall be available as a native website via modern web browsers. (Chrome, Edge ,Firefox, Opera, Safari)
+  - 2.1.2. The application shall be available as a native mobile application on Android platforms.
+  - 2.1.3. Language
+      - 2.1.3.1. The application shall support the English and Turkish characters.
+      - 2.1.3.2. The application should be available in multiple languages to ensure that it can be used by people from diverse linguistic backgrounds
+  - 2.1.4. The application should support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
+  - 2.1.5 High availability
+      - 2.1.5.1 The application shall be available 7/24 to ensure that it can be accessed by emergency responders, government agencies, and affected communities at any time.
+  - 2.1.6. Scalability 
+      - 2.1.6.1 The application shall be designed to handle a large volume of traffic and users during peak times, such as during a disaster.
+  - 2.1.7. The application shall be easy to use, with a simple and intuitive interface that does not require extensive training or technical knowledge.
 </details>
 
 <details><summary><h4>2.2 Privacy</h4></summary> 
