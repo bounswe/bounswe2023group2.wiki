@@ -14,6 +14,7 @@
 - [ ] Halil İbrahim Gürbüz
 - [ ] Hasan Bingölbali
 - [ ] Mehmet Emin İpekdal
+- [ ] Mehmet Kuzulugil
 - [ ] Merve Gürbüz
 - [ ] Ömer Şahin Albayram
 - [ ] Ramazan Burak Sarıtaş
