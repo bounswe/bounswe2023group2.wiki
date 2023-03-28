@@ -95,13 +95,12 @@ BOUN - CMPE 352 - Spring 2023
     * 1.1.3.8.7 Authenticated users should change their usernames and passwords.
     * 1.1.3.8.8 Authenticated users should change their profile photos.
     * 1.1.3.8.9 Authenticated users shall be able to confirm or reject need logs, event logs and resource logs.
-    * 1.1.3.8.10 Authenticated users shall be able to report malicious users.
-    * 1.1.3.8.11 Authenticated users shall be able to report malicious users to the admins.
+    * 1.1.3.8.10 Authenticated users shall be able to report malicious users to the admins.
    
-    * ##### 1.1.3.8.12 Verified User Actions: 
-      * 1.1.3.7.12.1 Verified users shall be able to see the contact information of other users.
-      * 1.1.3.7.12.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
-      * 1.1.3.7.12.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+    * ##### 1.1.3.8.11 Verified User Actions: 
+      * 1.1.3.7.11.1 Verified users shall be able to see the contact information of other users.
+      * 1.1.3.7.11.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
+      * 1.1.3.7.11.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
       
 * <h4> 1.1.4. Admin</h4>
 
