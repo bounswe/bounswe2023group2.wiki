@@ -1,7 +1,5 @@
-* Software Requirements Specification
-for<br>
-Disaster Response and Recovery
-<br>
+# Software Requirements Specification for Disaster Response and Recovery
+
 March, 27 2023
 <br>
 <br>
@@ -26,7 +24,7 @@ Group 2
 **Prepared for**<br>
 BOUN - CMPE 352 - Spring 2023
 
-# Table of Contents
+## Table of Contents
 
 ## Revision History
 
