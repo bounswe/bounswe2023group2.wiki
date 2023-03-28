@@ -69,12 +69,14 @@ BOUN - CMPE 352 - Spring 2023
   * 1.1.1.3 Log Out
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
 
-* <h4> 1.1.2 Profile </h4>
+* <h4> 1.1.2 Profile</h4>
+
   * 1.1.2.1. Users shall be able to edit their profile info.
   * 1.1.2.2. Users with the necessary authorization should be able to suggest system-level operational roles (which are attributes of user profiles) to other users. (?)
   * 1.1.2.3. Users shall be able to choose their proficiency.
   
 * <h4> 1.1.3 User Actions</h4>
+
   * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
   * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions are taken.
   * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
