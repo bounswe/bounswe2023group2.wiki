@@ -19,8 +19,9 @@
 - [ ] Ramazan Burak Sarıtaş
 ## Agenda
 * Finalizing Discussion [#63](https://github.com/bounswe/bounswe2023group2/discussions/63)
-*
-*
+* How to improve communication between us
+* Should we prepare proposition template for tendering our ideas to group
+* 
 
 ## Meeting Notes
 1.
