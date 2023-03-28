@@ -45,8 +45,8 @@ BOUN - CMPE 352 - Spring 2023
   - **User:** Anyone who is using the application. Can have static types (guest, authenticated, verified) or dynamic types (volunteer, creator, confirmer, demander, provider).
   - **Demander:** Users who need resources due to suffering damage from disasters.
   - **Provider:** Users who can provide material resources or him/herself as human resource to demanders.
-  - **Creator:** A user that creates an information (event, action, resource, need).
-  - **Confirmer:** A user who validates an information (event, action).
+  - **Creator:** A user that creates information (event, action, resource, need).
+  - **Confirmer:** A user who validates information (event, action).
   - **Guest user:** Anyone who is using the application without registration. A guest user can view general information about disasters.
   - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report information (events, actions, resources, needs).
   - **Verified user:** Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify information, contact users, etc.
@@ -79,38 +79,40 @@ BOUN - CMPE 352 - Spring 2023
 
   * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
   * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions are taken.
-  * 1.1.3.3 Users shall be able to report new disasters, such as fire, flood, or earthquake.
-  * 1.1.3.4 Users shall be able to report required resources related to a disaster.
+  * 1.1.3.3 Users shall be able to create events.
+  * 1.1.3.4 Users shall be able to create needs.
   * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area.
   * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
   * 1.1.3.7 Users shall be able to filter and sort information about events, resources, actions, and needs based on location, date, etc.
  
   * ##### 1.1.3.8 Authenticated User Actions:
     * 1.1.3.8.1 Authenticated users shall be able to display their own logs on their profiles.
-    * 1.1.3.8.2 Authenticated users shall create actions, such as relieving needs, sending rescue teams, etc...
-    * 1.1.3.8.3 Authenticated users shall verify their accounts by verifying their phone numbers.
-    * 1.1.3.8.4 Authenticated users should delete their accounts.
-    * 1.1.3.8.5 Authenticated users should change their usernames and passwords.
-    * 1.1.3.8.6 Authenticated users should change their profile photos.
-    * 1.1.3.8.7 Authenticated users shall be able to confirm or reject need logs, event logs and resource logs.
-    * 1.1.3.8.8 Authenticated users shall be able to report malicious users.
-    * 1.1.3.8.9 Authenticated users shall be able to report malicious users to the admins.
+    * 1.1.3.8.2 Authenticated users shall create actions.
+    * 1.1.3.8.3 Authenticated users shall create resources.
+    * 1.1.3.8.4 Authenticated users shall update and delete events, actions, resources and needs that they create.
+    * 1.1.3.8.5 Authenticated users shall verify their accounts by verifying their phone numbers.
+    * 1.1.3.8.6 Authenticated users should delete their accounts.
+    * 1.1.3.8.7 Authenticated users should change their usernames and passwords.
+    * 1.1.3.8.8 Authenticated users should change their profile photos.
+    * 1.1.3.8.9 Authenticated users shall be able to confirm or reject need logs, event logs and resource logs.
+    * 1.1.3.8.10 Authenticated users shall be able to report malicious users.
+    * 1.1.3.8.11 Authenticated users shall be able to report malicious users to the admins.
    
-    * ##### 1.1.3.7.11 Verified User Actions: 
-      * 1.1.3.7.11.1 Verified users shall be able to see the contact information of other users.
-      * 1.1.3.7.11.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
-      * 1.1.3.7.11.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+    * ##### 1.1.3.8.12 Verified User Actions: 
+      * 1.1.3.7.12.1 Verified users shall be able to see the contact information of other users.
+      * 1.1.3.7.12.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
+      * 1.1.3.7.12.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
       
 * <h4> 1.1.4. Admin</h4>
 
-  * 1.1.4.1 Admin user shall be able to create actions, such as relieving needs, sending rescue teams, etc...
-  * 1.1.4.2 Admin user shall be able to see the contact information of other users.
-  * 1.1.4.3 Admin user shall be able to view the misinformation reports.
-  * 1.1.4.4 Admin user shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event will be removed.
-  * 1.1.4.5 Admin user shall be able to remove events, actions, resources from the platform.
-  * 1.1.4.6 Admin user shall be able to see authenticated and verified users' logs.
-  * 1.1.4.7 Admin user shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
-  * 1.1.4.8 Admin user shall be able to see and recover cancelled verification or authentication.
+  * 1.1.4.1 Admin users shall be able to create actions, such as relieving needs, sending rescue teams, etc...
+  * 1.1.4.2 Admin users shall be able to see the contact information of other users.
+  * 1.1.4.3 Admin users shall be able to view the misinformation reports.
+  * 1.1.4.4 Admin users shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event will be removed.
+  * 1.1.4.5 Admin users shall be able to remove events, actions and resources from the platform.
+  * 1.1.4.6 Admin users shall be able to see authenticated and verified users' logs.
+  * 1.1.4.7 Admin users shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
+  * 1.1.4.8 Admin users shall be able to see and recover cancelled verification or authentication.
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
@@ -137,45 +139,46 @@ BOUN - CMPE 352 - Spring 2023
           - Uses
               - Device, vehicle, instrument, etc.
               - Certificates (e.g. driver's license info)
-       - Languages spoken (optional)
+       - Languages are spoken (optional)
           - Language
           - Proficiency
        - Professions      (optional)
        - Other skills     (optional)
 
-  - 1.2.1.2. System should show related actions, needs, resources and events to the authenticated user that has related proficiency. (i.e A doctor should see the event that medications arrive in the area.)
+  - 1.2.1.2. The system should show related actions, needs, resources and events to the authenticated user that has related proficiency. (i.e A doctor should see the event that medications arrive in the area.)
       
 
 - <h4>1.2.2 Feedback System</h4>
 
-  - 1.2.2.1: System shall allow users to report malicious users, need logs, event logs, and resource logs.
-  - 1.2.2.2: System shall allow users to check for number of other users' confirmation or rejection about users, need logs, event logs, and resource logs.
-  - 1.2.2.3: System shall carry on reports to administration system.
-  - 1.2.2.4: System shall use the event,need, resource logs to score reliability of that logs.
-  - 1.2.2.5: System shall not accept the banned accounts to register again.
+  - 1.2.2.1: The system shall allow users to report malicious users, need logs, event logs, and resource logs.
+  - 1.2.2.2: The system shall allow users to check for a number of other users' confirmations or rejections about users, need logs, event logs, and resource logs.
+  - 1.2.2.3: The system shall carry on reports to the administration system.
+  - 1.2.2.4: The system shall use the event, need and resource logs to score the reliability of that logs.
+  - 1.2.2.5: The system shall not accept the banned accounts to register again.
 
 - <h4>1.2.3 Resources </h4>
   
   - 1.2.3.1 Resource Entry
-    - 1.2.3.1.1. Users shall be able to create, edit and update, or delete resource information.
-    - 1.2.3.1.2. A resource shall have attributes:
-      - Type, it can be predefined or other typed.
-      - Subtype, it can be predefined or other type.
-      - Location
-      - Quantity 
-      - username 
-      - creation time
-      - last update time
-    - 1.2.3.1.3. A resource should have attributes:
+    - 1.2.3.1.1. A resource shall have these attributes:
+      - Type, it can be predefined or other typed. (The platform shall offer some predefined types for a user to select, but the platform shall also let the user enter the type manually in cases of unexpected types.) (required)
+      - Subtype, can be predefined or other typed.  
+      - Location                                    
+      - Quantity                                    
+      - username                                    
+      - creation time                               
+      - last update time                            
+      - status: allocated, used, cancelled     
+     
+    - 1.2.3.1.2. A resource should have attributes:
       - different resources should have additional attributes if needed
-      - reliability scale
-      - available in certain times
-      - status: allocated, used, cancelled
-      - extra information
-      - number of approvals
-      - related needs 
-        - related need are for predefined needs and resources.
-    - 1.2.3.1.3. Users shall be able to replicate a created resource
+      - reliability scale                           
+      - available at certain times                  
+      - extra information                           
+      - number of approvals                         
+      - related needs  (related needs are for predefined needs and resources) (optional) 
+
+    - 1.2.3.1.3. Resources shall be able to be replicated by users.
+    - 1.2.3.1.4. Resources shall be able to be replicated by users.
   - 1.2.3.2. Resource Structure
     - 1.2.3.2.1. Resources should be organized in a structured manner to allow for easy access and management.
     - 1.2.3.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
@@ -184,17 +187,17 @@ BOUN - CMPE 352 - Spring 2023
         - Baby food and similar items for infants and young children.
         - Dietary-specific items such as gluten-free, vegetarian, and other relevant items for individuals with specific dietary needs.
       - 1.2.3.2.2.2. Subtypes of human resources shall include:
-        - Medical professionals such as doctors, nurses, pharmacists.
+        - Medical professionals such as doctors, nurses and pharmacists.
         - Emergency responders such as firefighters and police officers.
         - Support staff such as drivers, translators and other relevant roles necessary for disaster response.
       - 1.2.3.2.2.3. Subtypes of clothes shall include:
-        - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves, shoes.
+        - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
         - Underwear clothing which is necessary for personal hygiene.
 
 - <h4>1.2.4 Events </h4>
 
-  - 1.2.4.1 Events shall be created with following attributes:
-    - 1.2.4.1.1 Type
+  - 1.2.4.1 Events shall be created with the following attributes:
+    - 1.2.4.1.1 Type (it can be predefined or other typed)
     - 1.2.4.1.2 Creation time
     - 1.2.4.1.3 Creator username
     - 1.2.4.1.4 Location
@@ -207,64 +210,52 @@ BOUN - CMPE 352 - Spring 2023
 	- Building With Live Human Collapsed Event
 	- Building Without Live Human Collapsed Event
 	- Building On Fire Event
-  - 1.2.4.3 Events should be able to be edited and deleted by the creators. (I think 1.1.3 is a better place for this item)
-  - 1.2.4.4 Events should be able to be deleted by admin users. (same as 1.1.4.5)
-  - 1.2.4.5 Events should be able to be filtered based on type, location, creator username, etc. (same as 1.1.3.7)
-  - 1.2.4.6 Events should be able to be sorted based on date, interaction rate, etc. (same as 1.1.3.7)
 
 - <h4>1.2.5 Actions </h4>
 
-  - 1.2.5.1 Actions shall be created with following attributes:
-    - 1.2.5.1.1 Type
+  - 1.2.5.1 Actions shall be created with the following attributes:
+    - 1.2.5.1.1 Type (it can be predefined or other typed)
     - 1.2.5.1.2 Creation time
     - 1.2.5.1.3 Creator username
     - 1.2.5.1.4 Interaction rate
     - 1.2.5.1.5 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
     - 1.2.5.1.6 Confirmer username
     - 1.2.5.1.7 Last confirmation time
-  - 1.2.5.2 Actions should be created with following attributes:
+  - 1.2.5.2 Actions should be created with the following attributes:
     - 1.2.5.2.1 Start location
     - 1.2.5.2.2 End location
-  - 1.2.5.3 Actions should be able to be edited and deleted by the creators. (Bu 4 madde için yukarıdaki yorumlar geçerli)
-  - 1.2.5.4 Actions should be able to be deleted by admin users if it contains duplicate or false information.
-  - 1.2.5.5 Actions should be able to be filtered based on type, location, creator username, etc.
-  - 1.2.5.6 Actions should be able to be sorted based on date, interaction rate, etc.
+
   
 - <h4>1.2.6 Needs </h4>
 
-  - 1.2.6.1 Needs shall be created with following attributes:
+  - 1.2.6.1 Needs shall be created with the following attributes:
     - 1.2.6.1.1 Type: can be food, clothes, shelter, medical assistance, heat; should be flexible
     - 1.2.6.1.2 Creation time
     - 1.2.6.1.3 Creator/Demander username
     - 1.2.6.1.4 Location
     - 1.2.6.1.5 Quantity
     - 1.2.6.1.6 Urgency
-  - 1.2.6.2 Needs should be created with following attributes:
+  - 1.2.6.2 Needs should be created with the following attributes:
     - 1.2.6.2.1 Reliability scale
     - 1.2.6.2.2 Approval number
     - 1.2.6.2.3 Current status
-  - 1.2.6.3 Needs shall be edited and deleted by the creators.
-  - 1.2.6.4 Needs should be able to be deleted by admin users if it contains duplicate or false needs.
-  - 1.2.6.5 Users shall be able to replicate a created need
-  - 1.2.6.6 Needs should be able to be filtered based on type, location, etc.
-  - 1.2.6.7 Needs should be able to be sorted based on date, urgency, reliability scale, approval number, etc. By default, it will be sorted based on urgency to ensure that the most critical needs are addressed first.
-  - 1.2.6.8 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
-  - 1.2.6.9 Needs should allow users to assign themselves for providing the resource of it.(?)
-  - 1.2.6.10 Status of needs should be timely updated and demanders shall receive status notifications for each update.
+
+  - 1.2.6.3 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
+  - 1.2.6.4 Needs should allow users to assign themselves for providing the resource of it.(?)
+  - 1.2.6.5 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
 
 - <h4>1.2.7 Filter, sort </h4>
   
-  - 1.2.7.1: User’s should filter the events based on emergency level so sources are used efficiently.
-  - 1.2.7.2: User should sort the events based on recency. The default sort shall be based on interaction rate.
+  - 1.2.7.1: Events, needs, actions and resources shall be sorted based on location, date, emergency level etc.
 
 - <h4>1.2.8 Map visualization </h4>
 
-  - 1.2.8.1 Maps shall contain some annotation on it. Annotations shall have different colors based on emergency level. 
-  - 1.2.8.2: User shall zoom in and out. The annotations in the map should scale up and down accordingly.
-  - 1.2.8.3: User’s location shall appear in the map so that users are able to understand what’s happening around them
+  - 1.2.8.1 Maps shall contain some annotation on them. Annotations shall have different colours based on the emergency level. 
+  - 1.2.8.2: The map shall be zoomed in and out. The annotations in the map should scale up and down accordingly.
+  - 1.2.8.3: The user’s location shall appear on the map so that users are able to understand what’s happening around them
 - <h4>1.2.9 Annotation </h4>
 
-  - 1.2.9.1 The system shall use W3C Geolocation API standard for implementing location-related information.
+  - 1.2.9.1 The system shall use the W3C Geolocation API standard for implementing location-related information.
   - 1.2.9.2 The system shall provide all kinds of search functionality (e.g., search with filters, sort by date) for models.
   - 1.2.9.3 Users should retrieve results that are semantically similar to their queries.
   - 1.2.9.4 Users should be able to annotate different models, and annotations should comply with W3C Web Annotation Data Model.
@@ -273,18 +264,18 @@ BOUN - CMPE 352 - Spring 2023
 
   
   - 1.2.10.1: The system shall create in-app and push notifications.
-  - 1.2.10.2: The system should create notifications, if they click “want to be notified” button on an information.
-  - 1.2.10.3: The system should create notifications, if their profession might be impliyng that they can be a resource to a certain need. *
-  - 1.2.10.4: The system should create notifications, if an event take place near to their address when they provide their address.
+  - 1.2.10.2: The system should create notifications, if they click “want to be notified” button on information.
+  - 1.2.10.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
+  - 1.2.10.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses.
 - <h4>1.2.11 Administrations </h4>
   
-  - 1.2.11.1:  The system shall collect users's reports about other user in admin dashboard.
-  - 1.2.11.2:  The system shall collect users's reports about a need log in admin dashboard.
-  - 1.2.11.3:  The system shall collect users's reports about a resource log in admin dashboard.
-  - 1.2.11.4:  The system shall collect users's reports about a event log in admin dashboard.
-  - 1.2.11.5:  The system shall sort the reports according to number of reports on that report.
-  - 1.2.11.6:  The system shall hold list of banned users and their phone numbers.
-  - 1.2.11.7:  The system shall track the banned users by their phone number in order to prevent new sign up.
+  - 1.2.11.1:  The system shall collect users' reports about other users in the admin dashboard.
+  - 1.2.11.2:  The system shall collect users' reports about a need logs in the admin dashboard.
+  - 1.2.11.3:  The system shall collect users' reports about a resource log in the admin dashboard.
+  - 1.2.11.4:  The system shall collect users' reports about an event log in the admin dashboard.
+  - 1.2.11.5:  The system shall sort the reports according to the number of reports on that report.
+  - 1.2.11.6:  The system shall hold a list of banned users and their phone numbers.
+  - 1.2.11.7:  The system shall track the banned users by their phone number in order to prevent new signs up.
   - 1.2.11.8:  The system shall hold the admins' logs.
 
 </details>
