@@ -21,7 +21,8 @@
 * Finalizing Discussion [#63](https://github.com/bounswe/bounswe2023group2/discussions/63)
 * How to improve communication between us
 * Should we prepare proposition template for tendering our ideas to group
-* [Proposed] Ideas about enriching the [wiki main page issue](https://github.com/bounswe/bounswe2023group2/issues/68) (As @Sahin-Albayram mentioned in his comment) 
+* [Proposed] Ideas about enriching the [wiki main page issue](https://github.com/bounswe/bounswe2023group2/issues/68) (As @Sahin-Albayram mentioned in his comment)
+* [Proposed] UML Diagrams to prepare  
 
 ## Meeting Notes
 1.
