@@ -13,5 +13,14 @@ We will create a platform that will help to communicate between different source
 * [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 * [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 * [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [~~Ersel Çanakçili~~](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı) :'(
+***
+## About Project :pencil2:
+### [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements)
+### [Informal Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Informal-Requirements)
+### [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
+### [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 
-- [~~Ersel Çanakçili~~](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
+
+
+
