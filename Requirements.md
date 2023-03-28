@@ -300,6 +300,13 @@ BOUN - CMPE 352 - Spring 2023
 </details>
 
 <details><summary><h4>2.3 Security</h4></summary> 
+
+- 2.3.1. Passwords should be at least 8 characters long and contain at least one uppercase letter, one lowercase letter, one number, and one special character.
+- 2.3.2. API endpoints should be protected by access tokens in order to prevent users to access permissions that are not in the scope of their roles.
+- 2.3.3. Password should be encrypted with SHA-256 algorithms for account security.
+- 2.3.4. System shall use HTTPS protocol to prevent network related attacks.
+- 2.3.5. The system shall use encryption to protect all sensitive information stored or transmitted over insecure channels.
+
 </details>
 
 <details><summary><h4>2.4 Performance and Reliability</h4></summary> 
