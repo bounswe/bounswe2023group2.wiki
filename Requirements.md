@@ -1,6 +1,6 @@
-<h1>Software Requirements Specification<br>
+* Software Requirements Specification
 for<br>
-Disaster Response and Recovery</h1>
+Disaster Response and Recovery
 <br>
 March, 27 2023
 <br>
@@ -53,6 +53,36 @@ BOUN - CMPE 352 - Spring 2023
   - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
   - **Reliability scale:** An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
   - **Interaction rate:** An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
+</details>
+
+## Introduction
+<details><summary><h3>Purpose</h3></summary>
+Every year, tens of thousands of people suffer from disasters. In particular, the 2023 Turkey–Syria earthquake is one of the biggest disasters to impact the region in recent times. The earthquake affected over 10 cities and caused tens of thousands of deaths and left many more injured and exposed to cold, hunger, and thirst. Some regions did not receive the help they desperately need due to significantly damaged logistics infrastructure and poor organization of aid distribution. To address this issue, we are developing a disaster response system that aims to facilitate the organization of relief teams and aid distribution. <br><br />
+
+The main purpose of this project is to provide a platform that quantizes and digitizes real-life events and actions that occur after a disaster by collecting, verifying, and sharing information in a structured manner. The platform aims to connect providers with demanders and eliminate the lack of coordination that can arise during disaster response efforts. By providing a platform for verified users and guest users, the system can help manage resources and aid distribution more efficiently.
+</details>
+
+<details><summary><h3>Product scope</h3></summary>
+The proposed disaster response system is a software application that enables effective coordination and distribution of relief efforts during a disaster. The system aims to provide a reliable and efficient platform for coordinating aid distribution, reducing redundancy, and ensuring that resources are used effectively to support those affected by the disaster. <br><br />
+
+The objectives of the system include:
+1. Facilitating the efficient allocation and distribution of resources, such as food, clothing, shelter, and medical supplies.
+2. Providing real-time location tracking and mapping to optimize aid delivery to affected areas.
+3. Streamlining communication between relief teams, local authorities, and affected individuals.
+4. Supporting both predefined and generic events and actions to ensure that all types of aid requests and needs are addressed.
+
+The benefits of the system include:
+1. Improved coordination and organization of relief efforts, reducing redundancy and ensuring that aid is delivered to those who need it most.
+2. Enhanced efficiency in the allocation of resources, minimizing waste, and ensuring that resources are used effectively.
+3. Better communication and collaboration between relief teams, local authorities, and affected individuals, leading to more effective disaster response.
+4. Providing a centralized platform that can be easily accessed by various users, simplifying the management of disaster response efforts.
+
+</details>
+<details><summary><h3>References</h3></summary>
+
+1. https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquake
+2. https://deprem.io/
+<br><br />
 </details>
 
 ## 1. Functional Requirements
