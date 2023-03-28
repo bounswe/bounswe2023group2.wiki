@@ -1,7 +1,7 @@
 ## Welcome to the Disaster Response Group 2 wiki!
 We will create a platform that will help to communicate between different sources to respond disasters. While most applications aim to point the area needing to help, by using our app; users will also see actions that are being taken, so that resource allocation will be efficiently done.
 
-## Team Members
+## Team Members :busts_in_silhouette:
 * [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
 * [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
 * [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
@@ -21,6 +21,12 @@ We will create a platform that will help to communicate between different source
 ### [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 ### [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 
+## Rules and Management :pushpin:
+### [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
+### [Issue Template](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Template)
+### [Meeting Template](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Template)
+### [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
+### [Weekly Effort Template](https://github.com/bounswe/bounswe2023group2/wiki/Weekly-Effort-Template)
 
 
 
