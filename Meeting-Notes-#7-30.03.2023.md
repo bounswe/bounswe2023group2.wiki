@@ -25,7 +25,7 @@
 * [Proposed] Ideas about enriching the [wiki main page issue](https://github.com/bounswe/bounswe2023group2/issues/68) (As @Sahin-Albayram mentioned in his comment)
 * [Proposed] UML Diagrams to prepare  
 * Planning non-functional requirements
-
+* Reviewing & improving mock-ups
 
 ## Meeting Notes
 1.
