@@ -13,7 +13,7 @@
 - [X] Egecan Serbester
 - [X] Halil İbrahim Gürbüz
 - [ ] Hasan Bingölbali
-- [ ] Mehmet Emin İpekdal
+- [X] Mehmet Emin İpekdal
 - [X] Mehmet Kuzulugil
 - [X] Merve Gürbüz
 - [X] Ömer Şahin Albayram
