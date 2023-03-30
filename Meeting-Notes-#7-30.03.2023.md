@@ -7,23 +7,25 @@
 📝   **Note Taker:**  <br />
 
 ### Attendees
-- [ ] Aras Güngöre
-- [ ] Begüm Arslan
-- [ ] Cahid Enes Keleş
-- [ ] Egecan Serbester
-- [ ] Halil İbrahim Gürbüz
+- [X] Aras Güngöre
+- [X] Begüm Arslan
+- [X] Cahid Enes Keleş
+- [X] Egecan Serbester
+- [X] Halil İbrahim Gürbüz
 - [ ] Hasan Bingölbali
 - [ ] Mehmet Emin İpekdal
 - [ ] Mehmet Kuzulugil
-- [ ] Merve Gürbüz
-- [ ] Ömer Şahin Albayram
-- [ ] Ramazan Burak Sarıtaş
+- [X] Merve Gürbüz
+- [X] Ömer Şahin Albayram
+- [X] Ramazan Burak Sarıtaş
 ## Agenda
 * Finalizing Discussion [#63](https://github.com/bounswe/bounswe2023group2/discussions/63)
 * How to improve communication between us
 * Should we prepare proposition template for tendering our ideas to group
 * [Proposed] Ideas about enriching the [wiki main page issue](https://github.com/bounswe/bounswe2023group2/issues/68) (As @Sahin-Albayram mentioned in his comment)
 * [Proposed] UML Diagrams to prepare  
+* Planning non-functional requirements
+
 
 ## Meeting Notes
 1.
