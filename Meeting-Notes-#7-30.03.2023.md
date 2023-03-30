@@ -12,7 +12,7 @@
 - [X] Cahid Enes Keleş
 - [X] Egecan Serbester
 - [X] Halil İbrahim Gürbüz
-- [ ] Hasan Bingölbali
+- [X] Hasan Bingölbali
 - [X] Mehmet Emin İpekdal
 - [X] Mehmet Kuzulugil
 - [X] Merve Gürbüz
