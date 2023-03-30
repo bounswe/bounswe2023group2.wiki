@@ -33,14 +33,12 @@ Note Taker: Mehmet Emin İpekdal
 - If possible, we shall avoid attending meetings online, face to face will be more efficient.
 - Everyone shall start getting familiar to UML diagrams and contribute to [diagram](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FDisasterResponseUML).
 - We shall check if mockups show the functionalities of the project correctly.
-- In mockups page, resource and need inputs shall be able 
 - "Available time duration" input may be used for trucks or other transportation vehicles.
-- mockupsta resource_id ve onun altına bir ya da birden çok malzeme girilebilmeli, liste halinde gönderilebilsin.
 - Next meeting's agenda shall include discussing about requirements, mockups and decide how to make diagrams.
 - Next meeting's agenda shall include discussing about if needs should have expiration date or not (in case of changing location).
-- For decided meetings, there will be notes section on wiki 
-- Resource and need inputs will be list.
-- Actions shall be able to include just verification, or just resource, or just need, or both.
+- For Thursday meetings, there will be notes section on wiki for creating next meeting's agenda.
+- Resource and need inputs shall be list. Thus, in mockups resource page shall accept inputs more than one.
+- Actions shall be able to include just verification, or just resource/need, or both.
 
 
 ## Action Items
