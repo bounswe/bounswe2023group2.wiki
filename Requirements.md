@@ -346,6 +346,15 @@ The benefits of the system include:
 - 2.4.6. Data integrity: The system should ensure that all data stored is accurate, complete, and consistent.
 </details>
 <details><summary><h4>2.5 Backup and Recovery (Consistency)</h4></summary> 
+
+- 2.5.1 The system shall have a backup mechanism to ensure that all data is regularly backed up.
+  - 2.5.1.1 The backup process should be automatic and take place at regular intervals.
+  - 2.5.1.2 The system should maintain multiple copies of backups in different locations to ensure redundancy.
+- 2.5.2 The system shall have a recovery mechanism to restore data in case of system failure or data corruption.
+  - 2.5.2.1 The recovery process should be automatic and take place as soon as possible after detection of failure.
+- 2.5.3 The system should ensure data consistency during backup and recovery processes to avoid data loss or corruption.
+- 2.5.4 The system should allow the users to create needs, resources, actions, and events even when the app is not connected to the internet.
+- 2.5.5 The system should integrate the local actions of users with the app's data once the user is able to connect to the internet.
 </details>
 
 
