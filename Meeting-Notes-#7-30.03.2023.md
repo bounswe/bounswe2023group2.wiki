@@ -48,9 +48,9 @@
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
-| Create listing use cases issue |  | burak Sarıtaş | 04/04 |
+| Create listing use cases issue | [#78](https://github.com/bounswe/bounswe2023group2/issues/78) | burak Sarıtaş | 04/04 |
 | Revise action related requirements|  | Cahid Enes Keleş | 04/04 |
 | Revise notification related requirements | | Begum Arslan | 04/04 |
-| Revise user actions requirements |  | Şahin Albayram | 04/04 |
+| Revise user actions requirements | [#79](https://github.com/bounswe/bounswe2023group2/issues/79) | Şahin Albayram | 04/04 |
 | Revise notification related requirements | | Begum Arslan | 04/04 |
 | Start creating use cases |  | Group Work | 04/04 |
