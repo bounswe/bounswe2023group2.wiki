@@ -67,5 +67,22 @@ Adobe Photoshop | Adobe Illustrator
 | Added weekly effort to personal page | Documentation | 10 min |
 | Attended to [Meeting #5](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235---19.03.2023)| Meeting | 40 min |
 | Revised and edited Resources part of the [System Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirement-draft-2#123-resources-) | Documentation | 30 min |
+</details>
 
+<details>
+<summary>Week 5</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting #6](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023)| Meeting | 60 min |
+| Created "Backup and Recovery (Consistency)" section for Non-Functional Requirements | Documentation | 60 min |
+</details>
+
+<details>
+<summary>Week 6</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting #7](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023)| Meeting | 90 min |
+| Created issue to list the Use Cases to be used in Use Case Diagrams | - | 5 min |
 </details>
