@@ -63,10 +63,10 @@ Adobe Photoshop | Adobe Illustrator
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Attended to [Meeting #4](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023)| Meeting | 90 min |
-| Created "User Actions" section for Functional Requirements | Documentation | 60 min |
+| Created [User Actions](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-113-user-actions) section for Functional Requirements | Documentation | 60 min |
 | Added weekly effort to personal page | Documentation | 10 min |
 | Attended to [Meeting #5](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235---19.03.2023)| Meeting | 40 min |
-| Revised and edited Resources part of the [System Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirement-draft-2#123-resources-) | Documentation | 30 min |
+| Revised and edited [Resources](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-resources-) section of the System Requirements | Documentation | 30 min |
 </details>
 
 <details>
@@ -75,7 +75,7 @@ Adobe Photoshop | Adobe Illustrator
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Attended to [Meeting #6](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023)| Meeting | 60 min |
-| Created "Backup and Recovery (Consistency)" section for Non-Functional Requirements | Documentation | 60 min |
+| Created "Backup and Recovery (Consistency)" section for [Non-Functional Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#25-backup-and-recovery-consistency) | Documentation | 60 min |
 </details>
 
 <details>
