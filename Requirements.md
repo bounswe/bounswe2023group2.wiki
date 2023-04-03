@@ -129,6 +129,8 @@ The benefits of the system include:
       * 1.1.3.7.11.1 Verified users shall be able to see the contact information of other users.
       * 1.1.3.7.11.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
       * 1.1.3.7.11.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
+    * ##### 1.1.3.7.12 Credible User Actions:
+      * 1.1.3.7.12.1 Credible user shall be able to create special activity which is prioritized on lists and map.
       
 * <h4> 1.1.4. Admin</h4>
 
@@ -140,6 +142,8 @@ The benefits of the system include:
   * 1.1.4.6 Admin users shall be able to see authenticated and verified users' logs.
   * 1.1.4.7 Admin users shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
   * 1.1.4.8 Admin users shall be able to see and recover cancelled verification or authentication.
+  * 1.1.4.9 Admin users shall be able to select or approve user as credible user.
+  * 1.1.4.10 Admin users shall be able to cancel credible users' credibility.
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
