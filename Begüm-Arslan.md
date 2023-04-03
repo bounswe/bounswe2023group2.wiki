@@ -80,3 +80,14 @@ Hello everyone 😊 . I am Begüm. I am a 4th year student at Boğaziçi Univers
 | Worked on diagrams as a start | Documentation | 80 min |
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023) | Meeting | 110 min |
+| Reviewed notification requirements and created mockups for Account, notification settings and notification as web page | Documentation | 1hr 50 min |
+| Had refinement meeting with Egecan and Merve | Documentation | 20 min |
+
+</details>
