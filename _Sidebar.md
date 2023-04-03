@@ -29,6 +29,7 @@
 * [Informal Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Informal-Requirements)
 * [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 * [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
+* [Use cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
