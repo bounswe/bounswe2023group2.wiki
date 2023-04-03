@@ -11,7 +11,9 @@ _Account profile in users's own perspective:_<br>
 
 _Account profile in authorized other users's perspective:_<br>
 <a href="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png">
-        <img src="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png" width=800></a>
+       <img src="https://user-images.githubusercontent.com/46297916/228055229-89b08504-47bd-489a-8bac-47e30ffac118.png" width=800></a>
+
+_Account in general:_<br>
 ![Website wireframe](https://user-images.githubusercontent.com/53114791/229628042-12a8d924-da22-40ff-8ebe-d041135adb7f.png)
 
 </details>
