@@ -20,6 +20,7 @@ We will create a platform that will help to communicate between different source
 ### [Informal Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Informal-Requirements)
 ### [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 ### [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
+### [Use cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
 
 ## Rules and Management :pushpin:
 ### [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
