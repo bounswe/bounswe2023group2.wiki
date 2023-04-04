@@ -35,7 +35,7 @@ BOUN - CMPE 352 - Spring 2023
 <details style=><summary><h2> Glossary</summary>
 
   - **Admin:** User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
-  - **Information:** Various types of information which circulate on the application (event, action, resource, need).
+  - **Activity:** Various types of information which circulate on the application (event, action, resource, need).
   - **Event:** Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
   - **Action:** Disaster related dynamic happenings created by users (dispatch of a relief team, search for survivors).
   - **Resource:** Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
@@ -43,14 +43,14 @@ BOUN - CMPE 352 - Spring 2023
   - **User:** Anyone who is using the application. Can have static types (guest, authenticated, verified) or dynamic types (volunteer, creator, confirmer, demander, provider).
   - **Demander:** Users who need resources due to suffering damage from disasters.
   - **Provider:** Users who can provide material resources or him/herself as human resource to demanders.
-  - **Creator:** A user that creates information (event, action, resource, need).
-  - **Confirmer:** A user who validates information (event, action).
-  - **Guest user:** Anyone who is using the application without registration. A guest user can view general information about disasters.
-  - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report information (events, actions, resources, needs).
-  - **Verified user:** Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify information, contact users, etc.
+  - **Creator:** A user that creates an activity (event, action, resource, need).
+  - **Confirmer:** A user who validates an activity (event, action).
+  - **Guest user:** Anyone who is using the application without registration. A guest user can view general activities about disasters.
+  - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report an activity (events, actions, resources, needs).
+  - **Verified user:** Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify activities, contact users, etc.
   - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
-  - **Reliability scale:** An information sorting metric which measures the trustworthiness of the information based on feedback from other users.
-  - **Interaction rate:** An information sorting metric which measures how many times the information has been viewed/shared/reacted by other users.
+  - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users.
+  - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted by other users.
 </details>
 
 ## Introduction
@@ -105,13 +105,13 @@ The benefits of the system include:
   
 * <h4> 1.1.3 User Actions</h4>
 
-  * 1.1.3.1 Users shall be able to see the general information about disasters without logging in.
-  * 1.1.3.2 Users shall be able to view information about disasters, including event types, resources available, and actions are taken.
+  * 1.1.3.1 Users shall be able to see the general activity about disasters without logging in.
+  * 1.1.3.2 Users shall be able to view activities about disasters, including event types, resources available, and actions are taken.
   * 1.1.3.3 Users shall be able to create events.
   * 1.1.3.4 Users shall be able to create needs.
   * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area.
   * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
-  * 1.1.3.7 Users shall be able to filter and sort information about events, resources, actions, and needs based on location, date, etc.
+  * 1.1.3.7 Users shall be able to filter and sort activities about events, resources, actions, and needs based on location, date, etc.
  
   * ##### 1.1.3.8 Authenticated User Actions:
     * 1.1.3.8.1 Authenticated users shall be able to display their own logs on their profiles.
