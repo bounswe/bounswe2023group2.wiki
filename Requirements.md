@@ -328,6 +328,9 @@ The benefits of the system include:
 </details>
 
 <details><summary><h4>2.2 Privacy</h4></summary> 
+- 2.2.1. System shall follow the regulations and guidelines defined by [GDPR](https://gdpr-info.eu/) and [KVKK](https://www.kvkk.gov.tr/).
+- 2.2.2. Users shall agree to the Privacy Policy and User Agreement based on GDPR and KVKK before registration.
+- 2.2.3. User shall be notified if any change happens in the policy.
 </details>
 
 <details><summary><h4>2.3 Security</h4></summary> 
