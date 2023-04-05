@@ -72,5 +72,21 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 | Add Availability to Requirements | Documentation | 30 min | [#2](https://github.com/bounswe/bounswe2023group2/issues/70) |
 </details>
 
+<details>
+<summary>Week 5</summary>
+
+| Task | Type | Duration | Links |
+| -------- | -------- | -------- | -------- |
+| Attended to Meeting | Meeting | 1.30 hr | [#1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023) |
+| Creating need related use cases | Documentation | 3 hr | [#2](https://github.com/bounswe/bounswe2023group2/issues/84) |
+</details>
+
+<details>
+<summary>Week 6</summary>
+
+| Task | Type | Duration | Links |
+| -------- | -------- | -------- | -------- |
+</details>
+
 
 
