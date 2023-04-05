@@ -47,7 +47,8 @@ BOUN - CMPE 352 - Spring 2023
   - **Confirmer:** A user who validates an activity (event, action).
   - **Guest user:** Anyone who is using the application without registration. A guest user can view general activities about disasters.
   - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report an activity (events, actions, resources, needs).
-  - **Verified user:** Special users with extra authority (headman, pharmacist, etc.) who can prioritize actions, verify activities, contact users, etc.
+  - **Role-Based user:** Special users who have proficiency might help (headman, pharmacist, etc.).
+  - **Credible user:** Users who are trusted by admin. This type of users are able to create prioritized activities.
   - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
   - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users.
   - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted by other users.
@@ -90,47 +91,51 @@ The benefits of the system include:
 * <h4> 1.1.1 Account Features</h4>
 
   * 1.1.1.1 Registration
-      * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address, a unique username, their name, their surname and a password. 
+      * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address or phone number, a unique username, their name, their surname and a password. 
   * 1.1.1.2. Log In
-      * 1.1.1.2.1. Users shall be able to log into their account using their email or username, and password combination.
-      * 1.1.1.2.2. Users shall be able to reset their password via email verification.
+      * 1.1.1.2.1. Users shall be able to log into their account using their email , username or phone number ; and password combination.
+      * 1.1.1.2.2. Users shall be able to reset their password via email verification or sms verification.
   * 1.1.1.3 Log Out
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
 
 * <h4> 1.1.2 Profile</h4>
 
-  * 1.1.2.1. Users shall be able to edit their profile info.
-  * 1.1.2.2. Users with the necessary authorization should be able to suggest system-level operational roles (which are attributes of user profiles) to other users. (?)
-  * 1.1.2.3. Users shall be able to choose their proficiency.
-  
-* <h4> 1.1.3 User Actions</h4>
+  * 1.1.2.1 Authenticated User Profile:
+    * 1.1.2.1.1 Authenticated users shall be able to edit their profile info.
+    * 1.1.2.1.2 If users have not added their phone number or email address to their profile, they shall be able to do so.
+    * 1.1.2.1.3 Authenticated users shall be able to choose a role after adding a valid phone number.
+    * 1.1.2.1.4 Authenticated users shall be able to select who can see their contact informations. 
 
-  * 1.1.3.1 Users shall be able to see the general activity about disasters without logging in.
-  * 1.1.3.2 Users shall be able to view activities about disasters, including event types, resources available, and actions are taken.
-  * 1.1.3.3 Users shall be able to create events.
-  * 1.1.3.4 Users shall be able to create needs.
-  * 1.1.3.5 Users should be able to receive notifications about available resources, or actions taken in their area.
-  * 1.2.3.6 Users shall be able to search a resource, event or action, and receive results semantically related to the search
-  * 1.1.3.7 Users shall be able to filter and sort activities about events, resources, actions, and needs based on location, date, etc.
+  * 1.1.2.2 Role-Based User Profile:
+    * 1.1.2.2.1 Role-Based Users shall be able to add information about their proficiency and how they can help.
+
+
+* <h4> 1.1.3 User Actions</h4>
+  
+  * ##### 1.1.3.1 Guest User Actions:
+    * 1.1.3.1.1 Guest Users shall be able to create only one emergency. 
+    * 1.1.3.1.2 Users shall be able to see the general activity about disasters without logging in.
+    * 1.1.3.1.3 Users shall be able to view activities about disasters, including event types, resources available, and actions are taken.
  
-  * ##### 1.1.3.8 Authenticated User Actions:
-    * 1.1.3.8.1 Authenticated users shall be able to display their own logs on their profiles.
-    * 1.1.3.8.2 Authenticated users shall create actions.
-    * 1.1.3.8.3 Authenticated users shall create resources.
-    * 1.1.3.8.4 Authenticated users shall update and delete events, actions, resources and needs that they create.
-    * 1.1.3.8.5 Authenticated users shall verify their accounts by verifying their phone numbers.
-    * 1.1.3.8.6 Authenticated users should delete their accounts.
-    * 1.1.3.8.7 Authenticated users should change their usernames and passwords.
-    * 1.1.3.8.8 Authenticated users should change their profile photos.
-    * 1.1.3.8.9 Authenticated users shall be able to confirm or reject need logs, event logs and resource logs.
-    * 1.1.3.8.10 Authenticated users shall be able to report malicious users to the admins.
+  * ##### 1.1.3.2 Authenticated User Actions:
+    * 1.1.3.2.1 Authenticated users shall create activities. 
+    * 1.1.3.2.2 Authenticated users shall be able to update, delete their current active activities.
+    * 1.1.3.2.3 Authenticated users shall verify their accounts by verifying their phone numbers.
+    * 1.1.3.2.4 Authenticated users shall be able to delete their accounts.
+    * 1.1.3.2.5 Authenticated users shall be able to change their usernames and passwords.
+    * 1.1.3.2.6 Authenticated users shall be able to change their profile photos.
+    * 1.1.3.2.7 Authenticated users shall be able to confirm or reject other users activities.
+    * 1.1.3.2.8 Authenticated users shall be able to report malicious users or activities to the admins.
+    * 1.1.3.2.9 Authenticated users shall be able to receive notifications about available resources, or actions taken in their area.
+    * 1.1.3.2.10 Authenticated users shall be able to search a resource, event, action, profiles with related proficiency and receive results semantically related to the search
+    * 1.1.3.2.11 Authenticated users shall be able to filter and sort activities about events, resources, actions, and needs based on location, date, etc.
    
-    * ##### 1.1.3.8.11 Verified User Actions: 
-      * 1.1.3.7.11.1 Verified users shall be able to see the contact information of other users.
-      * 1.1.3.7.11.2 Verified users shall be able to verify the authenticity of events, resources, and actions reported by other users to avoid duplicate or false information.
-      * 1.1.3.7.11.3 Verified users should be able to prioritize actions based on the severity and urgency of the situation. 
-    * ##### 1.1.3.7.12 Credible User Actions:
-      * 1.1.3.7.12.1 Credible user shall be able to create special activity which is prioritized on lists and map.
+  * ##### 1.1.3.3 Role-Based User Actions: 
+    * 1.1.3.3.1 Role-Based users shall be able to search for activities that are related to their proficiency. 
+    * 1.1.3.3.2 Role-Based users shall be able to contact people who state their needs are related to Role-Based user proficiency. 
+
+  * ##### 1.1.3.4 Credible User Actions:
+    * 1.1.3.4.1 Credible user shall be able to create special activity which is prioritized on lists and map.
       
 * <h4> 1.1.4. Admin</h4>
 
