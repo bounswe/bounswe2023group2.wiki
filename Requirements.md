@@ -340,7 +340,7 @@ The benefits of the system include:
 
 <details><summary><h4>2.3 Security</h4></summary> 
 
-- 2.3.1. Passwords should be at least 8 characters long and contain at least one uppercase letter, one lowercase letter, one number, and one special character.
+- 2.3.1. Passwords should be at least 8 characters long and contain at least one uppercase letter, one lowercase letter and one number.
 - 2.3.2. API endpoints should be protected by access tokens in order to prevent users to access permissions that are not in the scope of their roles.
 - 2.3.3. Password should be encrypted with SHA-256 algorithms for account security.
 - 2.3.4. System shall use HTTPS protocol to prevent network related attacks.
@@ -351,8 +351,8 @@ The benefits of the system include:
 <details><summary><h4>2.4 Performance and Reliability</h4></summary> 
 
 - 2.4.1. Response time: The system should respond to user requests within 5 seconds.
-- 2.4.2. Throughput: The system should be able to handle a minimum of 500 concurrent users.
-- 2.4.3. User Accounts: The platform shall support at least 5000 user accounts.
+- 2.4.2. Throughput: The system should be able to handle a minimum of 10000 concurrent users.
+- 2.4.3. User Accounts: The platform shall support at least 100000 user accounts.
 - 2.4.4. Fault Tolerance: The system should be designed to recover quickly from any failure, and data should not be lost during failures.
 - 2.4.5. Capacity: The system should be designed to handle a large volume of data and user requests without any slowdowns.
 - 2.4.6. Data integrity: The system should ensure that all data stored is accurate, complete, and consistent.
