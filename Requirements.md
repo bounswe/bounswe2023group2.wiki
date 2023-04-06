@@ -48,10 +48,10 @@ BOUN - CMPE 352 - Spring 2023
   - **Guest user:** Anyone who is using the application without registration. A guest user can view general activities about disasters.
   - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report an activity (events, actions, resources, needs).
   - **Role-Based user:** Special users who have proficiency might help (headman, pharmacist, etc.).
-  - **Credible user:** Users who are trusted by admin. This type of users are able to create prioritized activities.
+  - **Credible user:** Users who are trusted by admin. This type of user is able to create prioritized activities.
   - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
-  - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users.
-  - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted by other users.
+  - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users. Calculated by #approvals/(#approvals+#rejections) ("#" is used for number of)
+  - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted to by other users.
 </details>
 
 ## Introduction
@@ -93,7 +93,7 @@ The benefits of the system include:
   * 1.1.1.1 Registration
       * 1.1.1.1.1 Users shall be able to create an account using a valid and unique email address or phone number, a unique username, their name, their surname and a password. 
   * 1.1.1.2. Log In
-      * 1.1.1.2.1. Users shall be able to log into their account using their email , username or phone number ; and password combination.
+      * 1.1.1.2.1. Users shall be able to log into their account using their email, username or phone number; and password combination.
       * 1.1.1.2.2. Users shall be able to reset their password via email verification or sms verification.
   * 1.1.1.3 Log Out
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
@@ -104,7 +104,7 @@ The benefits of the system include:
     * 1.1.2.1.1 Authenticated users shall be able to edit their profile info.
     * 1.1.2.1.2 If users have not added their phone number or email address to their profile, they shall be able to do so.
     * 1.1.2.1.3 Authenticated users shall be able to choose a role after adding a valid phone number.
-    * 1.1.2.1.4 Authenticated users shall be able to select who can see their contact informations. 
+    * 1.1.2.1.4 Authenticated users shall be able to select who can see their contact information. 
 
   * 1.1.2.2 Role-Based User Profile:
     * 1.1.2.2.1 Role-Based Users shall be able to add information about their proficiency and how they can help.
@@ -115,27 +115,30 @@ The benefits of the system include:
   * ##### 1.1.3.1 Guest User Actions:
     * 1.1.3.1.1 Guest Users shall be able to create only one emergency. 
     * 1.1.3.1.2 Users shall be able to see the general activity about disasters without logging in.
-    * 1.1.3.1.3 Users shall be able to view activities about disasters, including event types, resources available, and actions are taken.
- 
+    * 1.1.3.1.3 Users shall be able to view activities about disasters, including event types, resources available, and actions taken.
+    * 1.1.3.1.4 Users shall be able to filter and sort activities about events, resources, actions, and needs based on location, date, etc.
+
   * ##### 1.1.3.2 Authenticated User Actions:
-    * 1.1.3.2.1 Authenticated users shall create activities. 
-    * 1.1.3.2.2 Authenticated users shall be able to update, delete their current active activities.
-    * 1.1.3.2.3 Authenticated users shall verify their accounts by verifying their phone numbers.
-    * 1.1.3.2.4 Authenticated users shall be able to delete their accounts.
-    * 1.1.3.2.5 Authenticated users shall be able to change their usernames and passwords.
-    * 1.1.3.2.6 Authenticated users shall be able to change their profile photos.
-    * 1.1.3.2.7 Authenticated users shall be able to confirm or reject other users activities.
-    * 1.1.3.2.8 Authenticated users shall be able to report malicious users or activities to the admins.
-    * 1.1.3.2.9 Authenticated users shall be able to receive notifications about available resources, or actions taken in their area.
-    * 1.1.3.2.10 Authenticated users shall be able to search a resource, event, action, profiles with related proficiency and receive results semantically related to the search
-    * 1.1.3.2.11 Authenticated users shall be able to filter and sort activities about events, resources, actions, and needs based on location, date, etc.
+    * 1.1.3.2.1 Authenticated users shall have all functionalities that guest users have.
+    * 1.1.3.2.2 Authenticated users shall create activities. 
+    * 1.1.3.2.3 Authenticated users shall be able to update, delete their current active activities.
+    * 1.1.3.2.4 Authenticated users shall verify their accounts by verifying their phone numbers.
+    * 1.1.3.2.5 Authenticated users shall be able to delete their accounts.
+    * 1.1.3.2.6 Authenticated users shall be able to change their usernames and passwords.
+    * 1.1.3.2.7 Authenticated users shall be able to change their profile photos.
+    * 1.1.3.2.8 Authenticated users shall be able to confirm or reject other users' activities.
+    * 1.1.3.2.9 Authenticated users shall be able to report malicious users or activities to the admins.
+    * 1.1.3.2.10 Authenticated users shall be able to receive notifications about available resources, or actions taken in their area.
+    * 1.1.3.2.11 Authenticated users shall be able to search a resource, event, action, profile with related proficiency and receive results semantically related to the search
    
   * ##### 1.1.3.3 Role-Based User Actions: 
-    * 1.1.3.3.1 Role-Based users shall be able to search for activities that are related to their proficiency. 
-    * 1.1.3.3.2 Role-Based users shall be able to contact people who state their needs are related to Role-Based user proficiency. 
+    * 1.1.3.3.1 Role-Based users shall have all functionalities that authenticated users have.
+    * 1.1.3.3.2 Role-Based users shall be able to search for activities that are related to their proficiency. 
+    * 1.1.3.3.3 Role-Based users shall be able to contact people who state their needs are related to Role-Based user proficiency. 
 
   * ##### 1.1.3.4 Credible User Actions:
-    * 1.1.3.4.1 Credible user shall be able to create special activity which is prioritized on lists and map.
+    * 1.1.3.4.1 Credible users shall have all functionalities that role-based users have.
+    * 1.1.3.4.2 Credible user shall be able to create a special activity which is prioritized on lists and maps.
       
 * <h4> 1.1.4. Admin</h4>
 
@@ -143,11 +146,11 @@ The benefits of the system include:
   * 1.1.4.2 Admin users shall be able to see the contact information of other users.
   * 1.1.4.3 Admin users shall be able to view the misinformation reports.
   * 1.1.4.4 Admin users shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event will be removed.
-  * 1.1.4.5 Admin users shall be able to remove events, actions and resources from the platform.
-  * 1.1.4.6 Admin users shall be able to see authenticated and verified users' logs.
-  * 1.1.4.7 Admin users shall be able to cancel verified users' verification or authenticated user's authentication. Once admin user cancel verification/authentication, they shall not be able to be verified or authenticated again.
+  * 1.1.4.5 Admin users shall be able to remove activities from the platform.
+  * 1.1.4.6 Admin users shall be able to see authenticated and verified users' activities.
+  * 1.1.4.7 Admin users shall be able to cancel verified users' verification or authenticated user's authentication. Once admin users cancel verification/authentication, they shall not be able to be verified or authenticated again.
   * 1.1.4.8 Admin users shall be able to see and recover cancelled verification or authentication.
-  * 1.1.4.9 Admin users shall be able to select or approve user as credible user.
+  * 1.1.4.9 Admin users shall be able to select or approve users as credible users.
   * 1.1.4.10 Admin users shall be able to cancel credible users' credibility.
 
 </details>
@@ -202,18 +205,17 @@ The benefits of the system include:
         - username                                    
         - creation time                               
         - last update time                            
-        - status: allocated, used, cancelled     
+        - status: allocated, used, cancelled 
+        - number of approvals and rejections    
+        - reliability scale  
      
      - 1.2.3.1.1.2. A resource should have attributes:
-       - different resources should have additional attributes if needed
-       - reliability scale                           
+       - different resources should have additional attributes if needed                         
        - available at certain times                  
-       - extra information                           
-       - number of approvals                         
+       - extra information                                                    
        - related needs  (related needs are for predefined needs and resources) (optional) 
 
      - 1.2.3.1.1.3. Resources shall be able to be replicated by users.
-     - 1.2.3.1.1.4. Resources shall be able to be replicated by users.
    - 1.2.3.1.2. Resource Structure
      - 1.2.3.1.2.1. Resources should be organized in a structured manner to allow for easy access and management.
      - 1.2.3.1.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
@@ -231,15 +233,17 @@ The benefits of the system include:
 
   - 1.2.3.2 Events
 
-    - 1.2.3.2.1 Events shall be created with the following attributes:
-      - 1.2.3.2.1.1 Type (it can be predefined or other typed)
-      - 1.2.3.2.1.2 Creation time
-      - 1.2.3.2.1.3 Creator username
-      - 1.2.3.2.1.4 Location
-      - 1.2.3.2.1.5 Interaction rate
-      - 1.2.3.2.1.6 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
-      - 1.2.3.2.1.7 Confirmer username
-      - 1.2.3.2.1.8 Last confirmation time
+    - 1.2.3.2.1 Events shall have these attributes:
+      - 1.2.3.2.1.1  Type (it can be predefined or other typed)
+      - 1.2.3.2.1.2  Creation time
+      - 1.2.3.2.1.3  Creator username
+      - 1.2.3.2.1.4  Location
+      - 1.2.3.2.1.5  Interaction rate
+      - 1.2.3.2.1.6  Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
+      - 1.2.3.2.1.7  Confirmer username
+      - 1.2.3.2.1.8  Last confirmation time
+      - 1.2.3.2.1.9  Approval and Rejection number   
+      - 1.2.3.2.1.10 Reliability scale  
     - 1.2.3.2.2 The following predefined event types shall be included:
       - Road Blocked Event
 	  - Building With Live Human Collapsed Event
@@ -248,7 +252,7 @@ The benefits of the system include:
 
   - 1.2.3.3 Actions 
 
-    - 1.2.3.3.1 Actions shall be created with the following attributes:
+    - 1.2.3.3.1 Actions shall have these attributes:
       - 1.2.3.3.1.1 Type (it can be predefined or other typed)
       - 1.2.3.3.1.2 Creation time
       - 1.2.3.3.1.3 Creator username
@@ -256,6 +260,8 @@ The benefits of the system include:
       - 1.2.3.3.1.5 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
       - 1.2.3.3.1.6 Confirmer username
       - 1.2.3.3.1.7 Last confirmation time
+      - 1.2.3.3.1.8 Approval and Rejection number
+      - 1.2.3.3.1.9 Reliability scale
     - 1.2.3.3.2 Actions should be created with the following attributes:
       - 1.2.3.3.2.1 Start location
       - 1.2.3.3.2.2 End location
@@ -263,17 +269,17 @@ The benefits of the system include:
   
   - 1.2.3.4 Needs
 
-    - 1.2.3.4.1 Needs shall be created with the following attributes:
+    - 1.2.3.4.1 Needs shall have these attributes:
       - 1.2.3.4.1.1 Type: can be food, clothes, shelter, medical assistance, heat; should be flexible
       - 1.2.3.4.1.2 Creation time
       - 1.2.3.4.1.3 Creator/Demander username
       - 1.2.3.4.1.4 Location
       - 1.2.3.4.1.5 Quantity
       - 1.2.3.4.1.6 Urgency
-    - 1.2.3.4.2 Needs should be created with the following attributes:
-      - 1.2.3.4.2.1 Reliability scale
-      - 1.2.3.4.2.2 Approval number
-      - 1.2.3.4.2.3 Current status
+      - 1.2.3.4.1.7 Approval and Rejection number
+      - 1.2.3.4.1.8 Reliability scale
+    - 1.2.3.4.2 Needs should have these attributes:
+      - 1.2.3.4.2.1 Current status
 
     - 1.2.3.4.3 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
     - 1.2.3.4.4 Needs should allow users to assign themselves for providing the resource of it.(?)
@@ -281,7 +287,7 @@ The benefits of the system include:
 
 - <h4>1.2.4 Filter, sort </h4>
   
-  - 1.2.4.1: Events, needs, actions and resources shall be sorted based on location, date, emergency level etc.
+  - 1.2.4.1: Events, needs, actions and resources shall be sorted based on location, reliability scale, date, emergency level etc.
 
 - <h4>1.2.5 Map visualization </h4>
 
@@ -299,26 +305,24 @@ The benefits of the system include:
 
   
   - 1.2.7.1: The system shall create in-app and push notifications.
-  - 1.2.7.2: The system should create notifications, if they click “want to be notified” button on information.
+  - 1.2.7.2: The system should create notifications, if they click “want to be notified” button on the activity.
   - 1.2.7.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
   - 1.2.7.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses.
 - <h4>1.2.8 Administrations </h4>
   
   - 1.2.8.1:  The system shall collect users' reports about other users in the admin dashboard.
-  - 1.2.8.2:  The system shall collect users' reports about a need logs in the admin dashboard.
-  - 1.2.8.3:  The system shall collect users' reports about a resource log in the admin dashboard.
-  - 1.2.8.4:  The system shall collect users' reports about an event log in the admin dashboard.
-  - 1.2.8.5:  The system shall sort the reports according to the number of reports on that report.
-  - 1.2.8.6:  The system shall hold a list of restricted users and their phone numbers.
-  - 1.2.8.7:  The system shall track the restricted users by their phone number in order to prevent new signs up.
-  - 1.2.8.8:  The system shall hold the admins' logs.
+  - 1.2.8.2:  The system shall collect users' reports about activities in the admin dashboard.
+  - 1.2.8.3:  The system shall sort the reports according to the number of reports.
+  - 1.2.8.4:  The system shall hold a list of restricted users and their phone numbers.
+  - 1.2.8.5:  The system shall track the restricted users by their phone number in order to prevent new signs up.
+  - 1.2.8.6:  The system shall hold the admins' logs.
 
 </details>
 
 ## 2. Non-Functional Requirements
 <details><summary><h4>2.1 Availability</h4></summary> 
 
-  - 2.1.1. The application shall be available as a native website via modern web browsers. (Chrome, Edge ,Firefox, Opera, Safari)
+  - 2.1.1. The application shall be available as a native website via modern web browsers. (Chrome, Edge, Firefox, Opera, Safari)
   - 2.1.2. The application shall be available as a native mobile application on Android platforms.
   - 2.1.3. Language
       - 2.1.3.1. The application shall support the English and Turkish characters.
@@ -333,7 +337,7 @@ The benefits of the system include:
 
 <details><summary><h4>2.2 Privacy</h4></summary> 
 
-- 2.2.1. System shall follow the regulations and guidelines defined by [GDPR](https://gdpr-info.eu/) and [KVKK](https://www.kvkk.gov.tr/).
+- 2.2.1. The system shall follow the regulations and guidelines defined by [GDPR](https://gdpr-info.eu/) and [KVKK](https://www.kvkk.gov.tr/).
 - 2.2.2. Users shall read and accept the Privacy Policy and User Agreement based on GDPR and KVKK before registration.
 - 2.2.3. Users shall be notified if any change happens in the policy.
 </details>
@@ -343,7 +347,7 @@ The benefits of the system include:
 - 2.3.1. Passwords should be at least 8 characters long and contain at least one uppercase letter, one lowercase letter and one number.
 - 2.3.2. API endpoints should be protected by access tokens in order to prevent users to access permissions that are not in the scope of their roles.
 - 2.3.3. Password should be encrypted with SHA-256 algorithms for account security.
-- 2.3.4. System shall use HTTPS protocol to prevent network related attacks.
+- 2.3.4. The system shall use HTTPS protocol to prevent network-related attacks.
 - 2.3.5. The system shall use encryption to protect all sensitive information stored or transmitted over insecure channels.
 
 </details>
@@ -363,7 +367,7 @@ The benefits of the system include:
   - 2.5.1.1 The backup process should be automatic and take place at regular intervals.
   - 2.5.1.2 The system should maintain multiple copies of backups in different locations to ensure redundancy.
 - 2.5.2 The system shall have a recovery mechanism to restore data in case of system failure or data corruption.
-  - 2.5.2.1 The recovery process should be automatic and take place as soon as possible after detection of failure.
+  - 2.5.2.1 The recovery process should be automatic and take place as soon as possible after the detection of failure.
 - 2.5.3 The system should ensure data consistency during backup and recovery processes to avoid data loss or corruption.
 - 2.5.4 The system should allow the users to create needs, resources, actions, and events even when the app is not connected to the internet.
 - 2.5.5 The system should integrate the local actions of users with the app's data once the user is able to connect to the internet.
