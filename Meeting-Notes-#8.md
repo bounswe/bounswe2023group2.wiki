@@ -20,6 +20,8 @@
 - [ ] Ramazan Burak Sarıtaş
 ## Agenda
 
+- Things to be done before Monday. Missing parts. 
+
 ## Meeting Notes
 
   
