@@ -20,7 +20,8 @@
 - [ ] Ramazan Burak Sarıtaş
 ## Agenda
 
-- Things to be done before Monday. Missing parts. 
+- Things to be done before Monday. Missing parts.
+- How will we gather all elements in one report?
 
 ## Meeting Notes
 
