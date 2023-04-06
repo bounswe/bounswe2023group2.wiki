@@ -158,7 +158,7 @@ The benefits of the system include:
   - 1.2.1.1. A user profile shall have these attributes:
 
        - Name and surname (required)
-       - Email            (required)
+       - Email, Phone     (at least one of them is required)
        - Date of birth   (optional)
        - Nationality     (optional)
        - ID number       (optional) 
@@ -166,7 +166,6 @@ The benefits of the system include:
        - Health status (Free format information about chronic diseases, allergies, regular medications etc.) (optional)
        - Blood type      (optional)
        - Address         (optional)
-       - Phone           (optional)
        - Social media links (optional)
        - Expertise       (optional)
           - Definition
@@ -186,133 +185,133 @@ The benefits of the system include:
 
 - <h4>1.2.2 Feedback System</h4>
 
-  - 1.2.2.1: The system shall allow users to report malicious users, need logs, event logs, and resource logs.
-  - 1.2.2.2: The system shall allow users to check for a number of other users' confirmations or rejections about users, need logs, event logs, and resource logs.
+  - 1.2.2.1: The system shall allow users to report malicious users and activities.
+  - 1.2.2.2: The system shall allow users to check for a number of other users' confirmations or rejections about users, activities.
   - 1.2.2.3: The system shall carry on reports to the administration system.
-  - 1.2.2.4: The system shall use the event, need and resource logs to score the reliability of that logs.
-  - 1.2.2.5: The system shall not accept the banned accounts to register again.
+  - 1.2.2.4: The system shall not accept the restricted accounts to register again.
 
-- <h4>1.2.3 Resources </h4>
-  
-  - 1.2.3.1 Resource Entry
-    - 1.2.3.1.1. A resource shall have these attributes:
-      - Type, it can be predefined or other typed. (The platform shall offer some predefined types for a user to select, but the platform shall also let the user enter the type manually in cases of unexpected types.) (required)
-      - Subtype, can be predefined or other typed.  
-      - Location                                    
-      - Quantity                                    
-      - username                                    
-      - creation time                               
-      - last update time                            
-      - status: allocated, used, cancelled     
+- <h4>1.2.3 Activities </h4>
+
+  - 1.2.3.1 Resources  
+    - 1.2.3.1.1 Resource Entry
+      - 1.2.3.1.1.1. A resource shall have these attributes:
+        - Type, it can be predefined or other typed. (The platform shall offer some predefined types for a user to select, but the platform shall also let the user enter the type manually in cases of unexpected types.) (required)
+        - Subtype, can be predefined or other typed.  
+        - Location                                    
+        - Quantity                                    
+        - username                                    
+        - creation time                               
+        - last update time                            
+        - status: allocated, used, cancelled     
      
-    - 1.2.3.1.2. A resource should have attributes:
-      - different resources should have additional attributes if needed
-      - reliability scale                           
-      - available at certain times                  
-      - extra information                           
-      - number of approvals                         
-      - related needs  (related needs are for predefined needs and resources) (optional) 
+     - 1.2.3.1.1.2. A resource should have attributes:
+       - different resources should have additional attributes if needed
+       - reliability scale                           
+       - available at certain times                  
+       - extra information                           
+       - number of approvals                         
+       - related needs  (related needs are for predefined needs and resources) (optional) 
 
-    - 1.2.3.1.3. Resources shall be able to be replicated by users.
-    - 1.2.3.1.4. Resources shall be able to be replicated by users.
-  - 1.2.3.2. Resource Structure
-    - 1.2.3.2.1. Resources should be organized in a structured manner to allow for easy access and management.
-    - 1.2.3.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
-      - 1.2.3.2.2.1. Subtypes of food shall include:
-        - Non-perishable items such as pasta, rice, canned goods, and other relevant items.
-        - Baby food and similar items for infants and young children.
-        - Dietary-specific items such as gluten-free, vegetarian, and other relevant items for individuals with specific dietary needs.
-      - 1.2.3.2.2.2. Subtypes of human resources shall include:
-        - Medical professionals such as doctors, nurses and pharmacists.
-        - Emergency responders such as firefighters and police officers.
-        - Support staff such as drivers, translators and other relevant roles necessary for disaster response.
-      - 1.2.3.2.2.3. Subtypes of clothes shall include:
-        - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
-        - Underwear clothing which is necessary for personal hygiene.
+     - 1.2.3.1.1.3. Resources shall be able to be replicated by users.
+     - 1.2.3.1.1.4. Resources shall be able to be replicated by users.
+   - 1.2.3.1.2. Resource Structure
+     - 1.2.3.1.2.1. Resources should be organized in a structured manner to allow for easy access and management.
+     - 1.2.3.1.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
+       - 1.2.3.1.2.1. Subtypes of food shall include:
+         - Non-perishable items such as pasta, rice, canned goods, and other relevant items.
+         - Baby food and similar items for infants and young children.
+         - Dietary-specific items such as gluten-free, vegetarian, and other relevant items for individuals with specific dietary needs.
+       - 1.2.3.1.2.2. Subtypes of human resources shall include:
+         - Medical professionals such as doctors, nurses and pharmacists.
+         - Emergency responders such as firefighters and police officers.
+         - Support staff such as drivers, translators and other relevant roles necessary for disaster response.
+       - 1.2.3.1.2.3. Subtypes of clothes shall include:
+         - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
+         - Underwear clothing which is necessary for personal hygiene.
 
-- <h4>1.2.4 Events </h4>
+  - 1.2.3.2 Events
 
-  - 1.2.4.1 Events shall be created with the following attributes:
-    - 1.2.4.1.1 Type (it can be predefined or other typed)
-    - 1.2.4.1.2 Creation time
-    - 1.2.4.1.3 Creator username
-    - 1.2.4.1.4 Location
-    - 1.2.4.1.5 Interaction rate
-    - 1.2.4.1.6 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
-    - 1.2.4.1.7 Confirmer username
-    - 1.2.4.1.8 Last confirmation time
-  - 1.2.4.2 The following predefined event types shall be included:
-    - Road Blocked Event
-	- Building With Live Human Collapsed Event
-	- Building Without Live Human Collapsed Event
-	- Building On Fire Event
+    - 1.2.3.2.1 Events shall be created with the following attributes:
+      - 1.2.3.2.1.1 Type (it can be predefined or other typed)
+      - 1.2.3.2.1.2 Creation time
+      - 1.2.3.2.1.3 Creator username
+      - 1.2.3.2.1.4 Location
+      - 1.2.3.2.1.5 Interaction rate
+      - 1.2.3.2.1.6 Related needs (Ex. enkaz altinda canli var, related needs: vinc, kurtarma ekibi vs)
+      - 1.2.3.2.1.7 Confirmer username
+      - 1.2.3.2.1.8 Last confirmation time
+    - 1.2.3.2.2 The following predefined event types shall be included:
+      - Road Blocked Event
+	  - Building With Live Human Collapsed Event
+	  - Building Without Live Human Collapsed Event
+	  - Building On Fire Event
 
-- <h4>1.2.5 Actions </h4>
+  - 1.2.3.3 Actions 
 
-  - 1.2.5.1 Actions shall be created with the following attributes:
-    - 1.2.5.1.1 Type (it can be predefined or other typed)
-    - 1.2.5.1.2 Creation time
-    - 1.2.5.1.3 Creator username
-    - 1.2.5.1.4 Interaction rate
-    - 1.2.5.1.5 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
-    - 1.2.5.1.6 Confirmer username
-    - 1.2.5.1.7 Last confirmation time
-  - 1.2.5.2 Actions should be created with the following attributes:
-    - 1.2.5.2.1 Start location
-    - 1.2.5.2.2 End location
-
-  
-- <h4>1.2.6 Needs </h4>
-
-  - 1.2.6.1 Needs shall be created with the following attributes:
-    - 1.2.6.1.1 Type: can be food, clothes, shelter, medical assistance, heat; should be flexible
-    - 1.2.6.1.2 Creation time
-    - 1.2.6.1.3 Creator/Demander username
-    - 1.2.6.1.4 Location
-    - 1.2.6.1.5 Quantity
-    - 1.2.6.1.6 Urgency
-  - 1.2.6.2 Needs should be created with the following attributes:
-    - 1.2.6.2.1 Reliability scale
-    - 1.2.6.2.2 Approval number
-    - 1.2.6.2.3 Current status
-
-  - 1.2.6.3 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
-  - 1.2.6.4 Needs should allow users to assign themselves for providing the resource of it.(?)
-  - 1.2.6.5 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
-
-- <h4>1.2.7 Filter, sort </h4>
-  
-  - 1.2.7.1: Events, needs, actions and resources shall be sorted based on location, date, emergency level etc.
-
-- <h4>1.2.8 Map visualization </h4>
-
-  - 1.2.8.1 Maps shall contain some annotation on them. Annotations shall have different colours based on the emergency level. 
-  - 1.2.8.2: The map shall be zoomed in and out. The annotations in the map should scale up and down accordingly.
-  - 1.2.8.3: The user’s location shall appear on the map so that users are able to understand what’s happening around them
-- <h4>1.2.9 Annotation </h4>
-
-  - 1.2.9.1 The system shall use the W3C Geolocation API standard for implementing location-related information.
-  - 1.2.9.2 The system shall provide all kinds of search functionality (e.g., search with filters, sort by date) for models.
-  - 1.2.9.3 Users should retrieve results that are semantically similar to their queries.
-  - 1.2.9.4 Users should be able to annotate different models, and annotations should comply with W3C Web Annotation Data Model.
-
-- <h4>1.2.10 Notifications </h4>
+    - 1.2.3.3.1 Actions shall be created with the following attributes:
+      - 1.2.3.3.1.1 Type (it can be predefined or other typed)
+      - 1.2.3.3.1.2 Creation time
+      - 1.2.3.3.1.3 Creator username
+      - 1.2.3.3.1.4 Interaction rate
+      - 1.2.3.3.1.5 Related resources, needs and events (Using these resources, handling these needs, related to these events etc)
+      - 1.2.3.3.1.6 Confirmer username
+      - 1.2.3.3.1.7 Last confirmation time
+    - 1.2.3.3.2 Actions should be created with the following attributes:
+      - 1.2.3.3.2.1 Start location
+      - 1.2.3.3.2.2 End location
 
   
-  - 1.2.10.1: The system shall create in-app and push notifications.
-  - 1.2.10.2: The system should create notifications, if they click “want to be notified” button on information.
-  - 1.2.10.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
-  - 1.2.10.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses.
-- <h4>1.2.11 Administrations </h4>
+  - 1.2.3.4 Needs
+
+    - 1.2.3.4.1 Needs shall be created with the following attributes:
+      - 1.2.3.4.1.1 Type: can be food, clothes, shelter, medical assistance, heat; should be flexible
+      - 1.2.3.4.1.2 Creation time
+      - 1.2.3.4.1.3 Creator/Demander username
+      - 1.2.3.4.1.4 Location
+      - 1.2.3.4.1.5 Quantity
+      - 1.2.3.4.1.6 Urgency
+    - 1.2.3.4.2 Needs should be created with the following attributes:
+      - 1.2.3.4.2.1 Reliability scale
+      - 1.2.3.4.2.2 Approval number
+      - 1.2.3.4.2.3 Current status
+
+    - 1.2.3.4.3 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
+    - 1.2.3.4.4 Needs should allow users to assign themselves for providing the resource of it.(?)
+    - 1.2.3.4.5 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
+
+- <h4>1.2.4 Filter, sort </h4>
   
-  - 1.2.11.1:  The system shall collect users' reports about other users in the admin dashboard.
-  - 1.2.11.2:  The system shall collect users' reports about a need logs in the admin dashboard.
-  - 1.2.11.3:  The system shall collect users' reports about a resource log in the admin dashboard.
-  - 1.2.11.4:  The system shall collect users' reports about an event log in the admin dashboard.
-  - 1.2.11.5:  The system shall sort the reports according to the number of reports on that report.
-  - 1.2.11.6:  The system shall hold a list of banned users and their phone numbers.
-  - 1.2.11.7:  The system shall track the banned users by their phone number in order to prevent new signs up.
-  - 1.2.11.8:  The system shall hold the admins' logs.
+  - 1.2.4.1: Events, needs, actions and resources shall be sorted based on location, date, emergency level etc.
+
+- <h4>1.2.5 Map visualization </h4>
+
+  - 1.2.5.1 Maps shall contain some annotation on them. Annotations shall have different colours based on the emergency level. 
+  - 1.2.5.2: The map shall be zoomed in and out. The annotations in the map should scale up and down accordingly.
+  - 1.2.5.3: The user’s location shall appear on the map so that users are able to understand what’s happening around them
+- <h4>1.2.6 Annotation </h4>
+
+  - 1.2.6.1 The system shall use the W3C Geolocation API standard for implementing location-related information.
+  - 1.2.6.2 The system shall provide all kinds of search functionality (e.g., search with filters, sort by date) for models.
+  - 1.2.6.3 Users should retrieve results that are semantically similar to their queries.
+  - 1.2.6.4 Users should be able to annotate different models, and annotations should comply with W3C Web Annotation Data Model.
+
+- <h4>1.2.7 Notifications </h4>
+
+  
+  - 1.2.7.1: The system shall create in-app and push notifications.
+  - 1.2.7.2: The system should create notifications, if they click “want to be notified” button on information.
+  - 1.2.7.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
+  - 1.2.7.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses.
+- <h4>1.2.8 Administrations </h4>
+  
+  - 1.2.8.1:  The system shall collect users' reports about other users in the admin dashboard.
+  - 1.2.8.2:  The system shall collect users' reports about a need logs in the admin dashboard.
+  - 1.2.8.3:  The system shall collect users' reports about a resource log in the admin dashboard.
+  - 1.2.8.4:  The system shall collect users' reports about an event log in the admin dashboard.
+  - 1.2.8.5:  The system shall sort the reports according to the number of reports on that report.
+  - 1.2.8.6:  The system shall hold a list of restricted users and their phone numbers.
+  - 1.2.8.7:  The system shall track the restricted users by their phone number in order to prevent new signs up.
+  - 1.2.8.8:  The system shall hold the admins' logs.
 
 </details>
 
