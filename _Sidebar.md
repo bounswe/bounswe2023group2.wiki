@@ -7,7 +7,7 @@
 * [Meeting Notes #5 - 19/03/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235)
 * [Meeting Notes #6 - 23/03/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023)
 * [Meeting Notes #7 - 30/03/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023)
-
+* [Meeting Notes #8 - 06/04/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)
 ## Team Members
 * [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
 * [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
