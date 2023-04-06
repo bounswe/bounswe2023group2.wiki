@@ -23,6 +23,7 @@
 - Things to be done before Monday. Missing parts.
 - How will we gather all elements in one report?
 - Which term will we use  topic or tag for notifications? 
+- How should we ask for extension
 
 ## Meeting Notes
 
