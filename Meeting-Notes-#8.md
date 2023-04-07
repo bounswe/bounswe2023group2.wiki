@@ -39,7 +39,7 @@
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
-| Action | link | Member | DD/MM |
+| Action | link | Member | dd/mm |
 |Reading [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements) carefully.|-|Everyone|07/04|
 |Assigning unassigned use-case parts.|-|Merve Gürbüz|07/04|
 |Completing use-case parts.|-|Everyone|08/04|
