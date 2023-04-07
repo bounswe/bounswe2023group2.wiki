@@ -166,7 +166,7 @@ The benefits of the system include:
        - Nationality     (optional)
        - ID number       (optional) 
        - Education       (optional)
-       - Health status (Free format information about chronic diseases, allergies, regular medications etc.) (optional)
+       - Condition of healt (Free format information about chronic diseases, allergies, regular medications etc.) (optional)
        - Blood type      (optional)
        - Address         (optional)
        - Social media links (optional)
