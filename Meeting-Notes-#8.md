@@ -4,7 +4,7 @@
 🗓️   **Date:**  06/04/2023 <br />
 🕖   **Time:**  17.15 - 17.55 <br />
 📍   **Location:**  BM-A5/Zoom <br />
-📝   **Note Taker:**   <br />
+📝   **Note Taker:**  Mehmet Emin İpekdal <br />
 
 ### Attendees
 - [X] Aras Güngöre (via zoom)
