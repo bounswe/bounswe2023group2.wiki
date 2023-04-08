@@ -310,7 +310,9 @@ The benefits of the system include:
   - 1.2.7.1: The system shall create in-app and push notifications.
   - 1.2.7.2: The system should create notifications, if they click “want to be notified” button on the activity.
   - 1.2.7.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
-  - 1.2.7.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses.
+    - 1.2.7.3.1: The system should be able to add (resource | translator | any topic) to notification settings as default when user have a role.
+  - 1.2.7.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses. 
+    - 1.2.7.4.1: The system should be able to add event | any | (user's city) topic to notification settings as default.
 - <h4>1.2.8 Administrations </h4>
   
   - 1.2.8.1:  The system shall collect users' reports about other users in the admin dashboard.
