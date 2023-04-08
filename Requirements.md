@@ -52,9 +52,10 @@ BOUN - CMPE 352 - Spring 2023
   - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
   - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users. Calculated by #approvals/(#approvals+#rejections) ("#" is used for number of)
   - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted to by other users.
-</details>
   - **Topic:** Topics consist of activity, type and event. Any of the three can be "any". Users can subscribe to the topics for notifications
 
+</details>
+  
 ## Introduction
 <details><summary><h3>Purpose</h3></summary>
 Every year, tens of thousands of people suffer from disasters. In particular, the 2023 Turkey–Syria earthquake is one of the biggest disasters to impact the region in recent times. The earthquake affected over 10 cities and caused tens of thousands of deaths and left many more injured and exposed to cold, hunger, and thirst. Some regions did not receive the help they desperately need due to significantly damaged logistics infrastructure and poor organization of aid distribution. To address this issue, we are developing a disaster response system that aims to facilitate the organization of relief teams and aid distribution. <br><br />
