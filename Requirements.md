@@ -128,8 +128,11 @@ The benefits of the system include:
     * 1.1.3.2.7 Authenticated users shall be able to change their profile photos.
     * 1.1.3.2.8 Authenticated users shall be able to confirm or reject other users' activities.
     * 1.1.3.2.9 Authenticated users shall be able to report malicious users or activities to the admins.
-    * 1.1.3.2.10 Authenticated users shall be able to receive notifications about available resources, or actions taken in their area.
+    * 1.1.3.2.10 Authenticated users should be able to receive notifications about certain topics based on location.
     * 1.1.3.2.11 Authenticated users shall be able to search a resource, event, action, profile with related proficiency and receive results semantically related to the search
+      * 1.1.3.2.11.2 Users should be able to subscribe to a topic based on thier filter and search
+    * 1.1.3.2.12 Authenticated users should be able to add and delete topics for notifications.
+    * 1.1.3.2.13 Authenticated users should be able to view details or dismiss when they receive a notification
    
   * ##### 1.1.3.3 Role-Based User Actions: 
     * 1.1.3.3.1 Role-Based users shall have all functionalities that authenticated users have.
