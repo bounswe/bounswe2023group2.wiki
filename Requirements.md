@@ -53,6 +53,7 @@ BOUN - CMPE 352 - Spring 2023
   - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users. Calculated by #approvals/(#approvals+#rejections) ("#" is used for number of)
   - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted to by other users.
 </details>
+  - **Topic:** Topics consist of activity, type and event. Any of the three can be "any". Users can subscribe to the topics for notifications
 
 ## Introduction
 <details><summary><h3>Purpose</h3></summary>
