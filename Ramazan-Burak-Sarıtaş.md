@@ -94,4 +94,5 @@ Adobe Photoshop | Adobe Illustrator
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Attended to [Meeting #8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)| Meeting | 40 min |
+| Edited General Use Case Diagram Concurrently with team members | Documentation | 30 min |
 </details>
