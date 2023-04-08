@@ -85,4 +85,13 @@ Adobe Photoshop | Adobe Illustrator
 | -------- | -------- | -------- |
 | Attended to [Meeting #7](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023)| Meeting | 90 min |
 | Created issue to list the Use Cases to be used in Use Case Diagrams | - | 5 min |
+| Created UML Use Case Diagrams for [Filter and Sort](https://lucid.app/lucidchart/67d9f652-dcdf-4f1b-bc23-7fe323dac3aa/edit?beaconFlowId=9EE4B734A1B12CFA&invitationId=inv_66fa75ff-0e3d-4085-9ee1-5d04d27b3da9&page=0_0#) | Documentation | 90 min |
+</details>
+
+<details>
+<summary>Week 7</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Attended to [Meeting #8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)| Meeting | 40 min |
 </details>
