@@ -85,7 +85,10 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 <summary>Week 6</summary>
 
 | Task | Type | Duration | Links |
-| -------- | -------- | -------- | -------- |
+| Attended to Meeting | Meeting | 40 min | [#1]() |
+| Attended to Meeting | Meeting | 40 min | [#2]() |
+| Create and Edit Use Cases | Documentation | 6 hr | [#3] |
+
 </details>
 
 
