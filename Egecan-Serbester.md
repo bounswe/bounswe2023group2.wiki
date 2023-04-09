@@ -88,7 +88,7 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 | -------- | -------- | -------- | -------- |
 | Attended to Meeting | Meeting | 40 min | [#1]() |
 | Attended to Meeting | Meeting | 40 min | [#2]() |
-| Create and Edit Use Cases | Documentation | 6 hr | [#3] |
+| Create and Edit Use Cases | Documentation | 9 hr | [#3] |
 
 </details>
 
