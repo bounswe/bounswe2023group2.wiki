@@ -52,5 +52,16 @@ Hello, I'm a computer engineering student at Boğaziçi University.
 | Task | Type | Duration |
 | -------- | -------- | -------- |
 | Created Weekly Effort | Documentation | 10 min |
+| Attended to [Meeting #7](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023)| Meeting | 1hr 50 min |
+</details>
 
+<details>
+<summary>Week 6</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| Created Resource Use Cases | Documentation | 2 hr |
+| Edited Some Use Cases | Documentation | 2 hr |
+| Created Need Class Diagrams | Documentation | 1 hr |
+| Attended to [Meeting #8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)| Meeting | 40 min |
 </details>
