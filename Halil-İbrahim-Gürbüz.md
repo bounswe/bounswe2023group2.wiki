@@ -60,8 +60,7 @@ Hello, I'm a computer engineering student at Boğaziçi University.
 
 | Task | Type | Duration |
 | -------- | -------- | -------- |
-| Created Resource Use Cases | Documentation | 2 hr |
-| Edited Some Use Cases | Documentation | 2 hr |
+| Created Resource Use Cases and Edited Some Use Cases| Documentation | 4 hr |
 | Created Need Class Diagrams | Documentation | 1 hr |
 | Attended to [Meeting #8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)| Meeting | 40 min |
 </details>
