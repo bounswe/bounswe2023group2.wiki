@@ -1,4 +1,4 @@
-# Scenerio 1
+# Scenario 2 Use Map
 ## The User, Persona
 |User photo| Persona |
 | --- | --- |
