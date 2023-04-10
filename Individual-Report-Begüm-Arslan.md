@@ -15,7 +15,7 @@
 - Wrote informal requirements page.
 - Contributed to Functional and Non-Functional Requirements.
 - Contributed to UML Diagrams.
-- Made the project plan.
+- Made the project plan for Milestone 1.
 
  
 ### Main contributions: 
