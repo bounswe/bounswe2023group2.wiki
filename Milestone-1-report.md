@@ -810,3 +810,7 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
 - [Mehmet Kuzulugil - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Contributions-of-Mehmet-Kuzulugil)
 - [Ramazan Burak Sarıtaş - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sarıtaş-Individual-Contribution-Report-1)
 - [Egecan Serbester - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Contribution-Report-1-Egecan-Serbester)
+
+# Project P
+[DPRfinal.pdf](https://github.com/bounswe/bounswe2023group2/files/11194248/DPRfinal.pdf)
+lan
