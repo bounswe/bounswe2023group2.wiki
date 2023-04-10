@@ -10,6 +10,7 @@
 - Created a research wiki page about Tensorflow repository.
 - Took notes in 3 meetings
 - Made an interview with Enes and took notes.
+- Wrote weekly effort template
 - Created and organized issues.
 - Contributed and organized the questions to be asked on Requirement Elicitation.
 - Wrote informal requirements page.
