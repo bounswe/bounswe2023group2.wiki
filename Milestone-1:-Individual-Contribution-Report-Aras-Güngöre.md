@@ -5,8 +5,6 @@
 
 ### Responsibilities:
 
-- Overall description of the responsibilities that are assigned to me
-- ...
 - Attended all group meetings held face-to-face or online.
 - Created a introductory [personal page](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re) on our repository wiki.
 - Created a [research page](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re---Research) about OpenCV repository.
@@ -67,10 +65,7 @@
 
 ### Management related significant issues: 
 
-- My issues that contribute to the management of our software project (Please only lists the most-significant ones, we DO track all your issues separately.)
-- To be added...
+
 
 ### Additional information (optional):
 
-- Further relevant information related to my contributions
-- To be added...
