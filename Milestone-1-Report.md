@@ -220,3 +220,14 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
 :-)
 
 # 5. Individual Contribution Reports
+- [Ömer Şahin Albayram - Individual Contribution Report]()
+- [Begüm Arslan - Individual Contribution Report]()
+- [Hasan Bingölbali - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bing%C3%B6lbali-Individual-Contribution-Report)
+- [Aras Güngöre - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re-Individual-Contribution-Report)
+- [Halil İbrahim Gürbüz - Individual Contribution Report]()
+- [Merve Gürbüz - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Report---Merve-G%C3%BCrb%C3%BCz)
+- [Mehmet Emin İpekdal - Individual Contribution Report]()
+- [Cahid Enes Keleş -  Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Kele%C5%9F-Individual-Contribution-Report)
+- [Mehmet Kuzulugil - Individual Contribution Report]()
+- [Ramazan Burak Sarıtaş - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1:-Individual-Contribution-Report---Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [Egecan Serbester - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Contribution-Report-1-Egecan-Serbester)
