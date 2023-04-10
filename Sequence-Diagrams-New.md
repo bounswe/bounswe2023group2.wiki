@@ -1,4 +1,4 @@
-![Uses cases for needs - Sequence diagrams](https://user-images.githubusercontent.com/25232403/230994363-e53c8a45-d920-46ec-a889-b1cb7264af2b.svg)
+![Uses cases for needs - Sequence diagrams (1)](https://user-images.githubusercontent.com/25232403/230995295-ff31bc33-dcf5-4cd5-81b9-5ae457946989.svg)
 
 
 ![Uses cases for needs - SDs for Events](https://user-images.githubusercontent.com/25232403/230994101-efd21e2e-310a-49de-bf97-9df50844e9d8.svg)
