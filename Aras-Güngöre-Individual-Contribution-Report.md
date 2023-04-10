@@ -65,7 +65,7 @@
 
 ### Management related significant issues: 
 
-
+- Contributed to [#55](https://github.com/bounswe/bounswe2023group2/discussions/55) and suggested term "activity".
 
 ### Additional information (optional):
 
