@@ -35,12 +35,19 @@ _Account in general:_<br>
 <details>
 <summary> User Actions</summary>
         <a href="https://user-images.githubusercontent.com/87999176/226550208-8511de48-cb9a-4ed6-bcda-65560a18c2e5.png"><img src="https://user-images.githubusercontent.com/87999176/226550208-8511de48-cb9a-4ed6-bcda-65560a18c2e5.png" width=900></a>
+<a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/230981330-eb6e8a0e-7911-4bb9-b6bc-1d6d31d0fdaf.png" height=300 ></a>
 </details>
 
 <details>
 <summary> Resource</summary>
         <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png" width=400></a>
 </details>
+
+<details>
+<summary> Edit</summary>
+        <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/230981506-d5dc7333-402a-4392-9f85-42420cb8230b.png" height=300 ></a>
+</details>
+
 
 <details>
 <summary> Delete</summary>
