@@ -36,8 +36,8 @@
 | Created registration, resource, view event, map and notification mockups| [#41](https://github.com/bounswe/bounswe2023group2/issues/41) [#41](https://github.com/bounswe/bounswe2023group2/issues/41) [#42](https://github.com/bounswe/bounswe2023group2/issues/42) [#86](https://github.com/bounswe/bounswe2023group2/issues/86) |  |
 | Created use case diagrams for registration, notifications and overall profile view| [#82](https://github.com/bounswe/bounswe2023group2/issues/82) [#97](https://github.com/bounswe/bounswe2023group2/issues/97)  | |
 | Created use class diagrams for resource, notification and topic| [#135](https://github.com/bounswe/bounswe2023group2/issues/135) [#103](https://github.com/bounswe/bounswe2023group2/issues/103)  | |
-| Created sequence diagrams for notifications| [#120](https://github.com/bounswe/bounswe2023group2/issues/135) [#103](https://github.com/bounswe/bounswe2023group2/issues/120)  | |
-| Created project plan| [#120](https://github.com/bounswe/bounswe2023group2/issues/145) [#103](https://github.com/bounswe/bounswe2023group2/issues/145)  | |
+| Created sequence diagrams for notifications| [#120](https://github.com/bounswe/bounswe2023group2/issues/135)  | |
+| Created project plan| [#145](https://github.com/bounswe/bounswe2023group2/issues/145) | |
 | Took notes in Meetings | | [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)),  [Meeting 4](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023), [Meeting 5](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235---19.03.2023)|
 
 ### Management related significant issues: 
