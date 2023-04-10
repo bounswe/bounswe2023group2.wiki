@@ -22,7 +22,9 @@ _Account in general:_<br>
 
 <details>
 <summary> Main Page</summary>
-        <a href="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png" width=200></a>
+<a href="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://user-images.githubusercontent.com/87999176/230980669-df630f3a-89c5-4da8-925e-0502dbc408aa.png" width=300></a>
+<a Guest Userhref="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://user-images.githubusercontent.com/87999176/230980650-26886037-8909-48f4-ae30-82bc8edd5767.png" width=250></a>
+
 </details>
 
 <details>
