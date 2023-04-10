@@ -1,6 +1,6 @@
 ### Member:
 
-- Name: [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
+- Name: [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
 - Group [A2](https://github.com/bounswe/bounswe2023group2)
 
 ### Responsibilities:
