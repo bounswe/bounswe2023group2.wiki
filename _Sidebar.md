@@ -43,5 +43,6 @@
 * [Meeting Template](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Template)
 * [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
 * [Weekly Effort Template](https://github.com/bounswe/bounswe2023group2/wiki/Weekly-Effort-Template)
+* [Milestone 1 Individual Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1:-Individual-Contribution-Report-Template)
 ## Interviews
 * [Meeting with Enes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes)
