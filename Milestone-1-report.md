@@ -92,7 +92,7 @@
 * [1. Executive Summary](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#1-executive-summary)
 * [2. List and Status of Deliverables](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#2-list-and-status-of-deliverables)
 * [3. Evaluation of Deliverable Status and Impact on Project Plan](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
-    * [3.1. Project Repository](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#8-project-plan-ram-and-communication-plan)
+    * [3.1. Project Repository](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#31-project-repository)
     * [3.2. Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#32-requirements)
     * [3.3. Software design documents in UML](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#33-software-design-documents-in-uml)
     * [3.4. Project plan, RAM](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#34-project-plan-ram)
@@ -138,7 +138,7 @@ Currently, we have finalized our requirements, mockups, scenarios, use case diag
 
 # 3. Evaluation of Deliverable Status and Impact on Project Plan
 
-## 3.1.Project Repository
+## 3.1. Project Repository
 Github repository provides us collaborative and asynchronous work area so it is a good tool to use in group work. We have used the repository created by our assistants. Our repository is named bounswe2023group2 , and we are group of 12 people who are taking CMPE352 class. We have used many features of GitHub.
   - 3.1.1 README.md page welcomes the users at the first sight. We provide a short description for everyone, interested to our repository, and we list the team members in there, First we just wrote our names, but we decided to put our photos since it is our first meetings. we provide wiki page links, if someone wants to learn further about the project, they can click the wiki page link provided in there.
   - 3.1.2 Wiki Pages: It is heart of our project. You can see the main content in the first wiki page, we have used sidebar in order to navigating between pages without any difficulties. When we try to write the same page at the same times, GitHub only keeps the one of them works. It took time to find a way to work together in the same page. Requirements, descriptions, our own profiles, to sum all the information apart from code is resides there. 
