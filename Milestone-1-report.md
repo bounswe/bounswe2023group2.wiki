@@ -728,10 +728,12 @@ Github repository provides us collaborative and asynchronous work area so it is 
   - 3.2 Use Case Diagram: We first designed use case diagrams, since we cannot work on other diagrams without completing that one. Use case diagram reveal a big problem in our app structure, first we resolved the  problem and revise the requirements and continue on diagram. While writing use cases, we decided to change the view for better understanding. We used arrow colors and colorful backgrounds to better visualizing the user scope. We decided to list the use cases and then assign them between ourselves. But since use cases are not seperate completely, we work on the same document.  
   - 3.3 Class Diagram: We separate the class diagram related issues according to distribution in use case diagrams. Each one of  us is more knowledgeable than others so we want to keep it that way. Class diagram helped us to define entities types and enumerations.
   - 3.4 Sequence Diagram: We decided that everyone should also do the sequence of the use cases they wrote. We define some services since we will use the functions created there. While everyone worked on sequence diagrams seperately, we designed a templatestructure. for sequences so they have a consistent 
-  3.  <b> Project plan, RAM  <b> 
-  - not yet 
-  4.  <b> Milestone Report <b>
-   - 4.1   not yet
+    3.  <b> Project plan, RAM  <b> 
+   - 3.1 The group developed the sections for Project Plan and RAM in parallel with this report. Initially, we listed all the tasks that were completed by the group. Subsequently, we created an Excel sheet for RAM and each member filled in their respective columns with their past responsibilities. For the Project Plan, we elaborated on the RAM by adding more details and extending the timeframe. We used ProjectLibre, an application where we entered weekly tasks, their duration, and the contributors involved. This allowed us to create a Gantt Chart. The Project Plan encompasses all the completed tasks so far, as well as possible future tasks. We also have the Project Plan in PDF format.
+
+  4.1  <b> Milestone Report <b>
+   - 4.1  We barely finished the report. We wrote our  experiences during the milestone. Some parts are duplicated, and we need to design the headers again since it is a bit confusing.
+
 # 4. Evaluation of Tools and Processes
 
 ## Tools for Collaboration
