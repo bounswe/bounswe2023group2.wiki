@@ -35,83 +35,33 @@
 - Provide the links to your work and related issues in your project repository.
 - ...
 
-<details>
-<summary>Week 1</summary>
-
 | Task | Issues | Links |
 | -------- | -------- | -------- |
 | Attended to Meeting 1 | [#5](https://github.com/bounswe/bounswe2023group2/issues/5) | [Meeting #1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) |
 | Created introductory personal wiki page) | # | [personal page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F) |
 | Created research wiki page about React | # | [research page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F---Research) |
 | Created and organized labels to be used in issues | # | [Labels](https://github.com/bounswe/bounswe2023group2/labels) |
-
-</details>
-
-<details>
-<summary>Week 2</summary>
-
-| Task | Issues | Links |
-| -------- | -------- | -------- |
 | Discussed questions with team members before the meeting with project owner | - | [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) |
 | Attended to meeting with project owner (Meeting 2) | - | [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) |
 | Added several questions to be asked in Requirement Elicitation | # | [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements) |
-
-
-</details>
-
-<details>
-<summary>Week 3</summary>
-
-| Task | Type | Duration |
-| -------- | -------- | -------- |
 | Attended to Meeting 3 | # | [Meeting #3](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023) |
-
-</details>
-
-<details>
-<summary>Week 4</summary>
-
-| Task | Issues | Links |
-| -------- | -------- | -------- |
 | Attended to Meeting 4 | # | [Meeting #4](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023) |
 | Created User Actions section in Functional Requirements | # | [User Actions](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-113-user-actions) |
 | Attended to Meeting 5 | # | [Meeting #5](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235---19.03.2023) |
 | Revised and edited Resources section in System Requirements in Functional Requirements | # | [Resources](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-resources-) |
-</details>
-
-<details>
-<summary>Week 5</summary>
-
-| Task | Issues | Links |
-| -------- | -------- | -------- |
 | Attended to Meeting 6 | # | [Meeting #6](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023) |
 | Created Backup and Recovery (Consistency) section in Non-Functional Requirements | # | [Backup and Recovery (Consistency)](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#25-backup-and-recovery-consistency) |
-</details>
-
-<details>
-<summary>Week 6</summary>
-
-| Task | Issues | Links |
-| -------- | -------- | -------- |
 | Attended to Meeting 7 | # | [Meeting #7](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023) |
 | Created issue to list the Use Cases to be used and keep track of assignees in Use Case Diagrams. | [#78](https://github.com/bounswe/bounswe2023group2/issues/78) | - |
 | Created UML Use Case Diagrams for Filter and Sort | # | [Use Case Diagram: Filter and Sort](https://lucid.app/lucidchart/67d9f652-dcdf-4f1b-bc23-7fe323dac3aa/edit?beaconFlowId=9EE4B734A1B12CFA&invitationId=inv_66fa75ff-0e3d-4085-9ee1-5d04d27b3da9&page=0_0#) |
-</details>
-
-<details>
-<summary>Week 7</summary>
-
-| Task | Issues | Links |
-| -------- | -------- | -------- |
 | Attended to Meeting 8 | # | [Meeting #8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238) |
 | Edited General Use Case Diagram Concurrently with team members | # | TBA |
-| Created a template page for Individual Contribution Report | # | [Milestone 1: Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1:-Individual-Contribution-Report-Template)|
+| Created a template page for Individual Contribution Report | # | [Milestone 1: Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Contribution-Report-Template)|
 | Added UML Class Diagrams for Report and Feedback System | # | TBA |
 | Added UML Class Diagrams for Emergency Creation of Guest User | # | TBA | 
 | Added UML Sequence Diagrams for Emergency (Create, Report, Vote) | # | TBA |
 | Added UML Sequence Diagram for Authentication (Log out) | # | TBA |
 
-</details>
 
 ### Management related significant issues: 
 
