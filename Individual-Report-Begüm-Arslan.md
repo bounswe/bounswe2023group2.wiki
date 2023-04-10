@@ -17,6 +17,7 @@
 - Contributed to Functional and Non-Functional Requirements.
 - Contributed to UML Diagrams.
 - Made the project plan for Milestone 1.
+- Reviewed and give feedback on issues
 
  
 ### Main contributions: 
@@ -45,4 +46,5 @@
 
 - Milestone 1 Individual Contribution Reports: [#123](https://github.com/bounswe/bounswe2023group2/issues/123)
 
+### Additional Information
 
