@@ -1,7 +1,7 @@
 Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio)
 <details>
 <summary> Account Features</summary>
-        <a href="https://user-images.githubusercontent.com/87999176/226549917-5bb9ef77-2482-4ae4-a82f-8547e8dc4fb1.png"><img src="https://user-images.githubusercontent.com/87999176/226549917-5bb9ef77-2482-4ae4-a82f-8547e8dc4fb1.png" width=800></a>
+        <a href="https://user-images.githubusercontent.com/87999176/230977945-72ea54dc-df36-4653-9e3c-8f8fbce59cd7.png"><img src="https://user-images.githubusercontent.com/87999176/230978331-5121db90-49b3-4f5d-8571-53e2b93e71cb.png" width=800></a>
 </details>
 
 <details><summary>Account Profile </summary>
