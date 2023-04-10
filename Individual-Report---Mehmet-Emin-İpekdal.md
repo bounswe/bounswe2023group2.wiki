@@ -18,6 +18,7 @@
 - Creating Use Case Diagram for Admin role.
 - Revising Sequence Diagram for Admin role.
 - Revising Class Diagram for Admin role.
+- Creating scenario for emergency.
 - Creating individual report page for myself.
 
 ### Main contributions: 
@@ -49,9 +50,13 @@ Link: [Use Cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
 Issue: [#127](https://github.com/bounswe/bounswe2023group2/issues/127)
 Link: [Here](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Report---Mehmet-Emin-İpekdal)
 
+- Creating scenario for emergency:
+Issue: [#152](https://github.com/bounswe/bounswe2023group2/issues/152)
+Link: [Scenario 4 - Creating an Emergency](https://github.com/bounswe/bounswe2023group2/wiki/Scenerio-4----Creating-an-Emergency)
+
 ### Management related significant issues: 
 
-- [#35](https://github.com/bounswe/bounswe2023group2/issues/35), [#91](https://github.com/bounswe/bounswe2023group2/issues/91)
+- [#35](https://github.com/bounswe/bounswe2023group2/issues/35), [#91](https://github.com/bounswe/bounswe2023group2/issues/91), [#152](https://github.com/bounswe/bounswe2023group2/issues/152)
 
 ### Additional information (optional):
 
