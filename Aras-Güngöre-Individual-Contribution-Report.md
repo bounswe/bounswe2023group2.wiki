@@ -12,7 +12,6 @@
 - Contributed to [Functional](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#1-functional-requirements) and [Non-Functional Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#2-non-functional-requirements).
 - Contributed to [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups).
 - Contributed to UML Diagrams.
-- Contributed to Milestone 1 preparation.
  
 ### Main contributions: 
 
@@ -32,7 +31,8 @@
 | Created Privacy section in Non-Functional Requirements | [#71](https://github.com/bounswe/bounswe2023group2/issues/71) | [Privacy](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#22-privacy) |
 | Contributed to issue to list the Use Cases to be used | [#78](https://github.com/bounswe/bounswe2023group2/issues/78) | - |
 | Created Mockup for Filter and Sort | [#93](https://github.com/bounswe/bounswe2023group2/issues/93) | [Mockup: Filter and Sort](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio) |
-| Added UML Class Diagrams for Action | [#104](https://github.com/bounswe/bounswe2023group2/issues/104) | TBA | 
+| Added Use Case Diagram for Main Page | [#92](https://github.com/bounswe/bounswe2023group2/issues/92) | TBA |
+| Added UML Class Diagram for Action | [#104](https://github.com/bounswe/bounswe2023group2/issues/104) | TBA | 
 | Added UML Sequence Diagrams for Action (Create, Delete, Report, View, Upvote, Connect Activity) | [#147](https://github.com/bounswe/bounswe2023group2/issues/147) | TBA |
 
 ### Management related significant issues: 
