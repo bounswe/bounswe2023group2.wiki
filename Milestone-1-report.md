@@ -397,6 +397,107 @@ The benefits of the system include:
 - 2.5.4 The system should allow the users to create needs, resources, actions, and events even when the app is not connected to the internet.
 - 2.5.5 The system should integrate the local actions of users with the app's data once the user is able to connect to the internet.
 </details>
+# Scenerios
+# Scenerio 1
+## The User, Persona
+<img src="https://user-images.githubusercontent.com/53114791/230891798-a4932fc9-1027-4bb3-9e2d-d430cc3bb5e8.jpg" alt="michael-mims-fWWiaDox0BU-unsplash" width="500"> 
+
+Ayşe is a 33 years old truck driver. After the earthquake happened, she volunteered as a driver and wants to get notifications whenever a broken road event happens.
+
+## User Goals
+* Aims to subscribe to a notification topic.
+
+## Preconditions
+* Ayşe is already a role-based user in the system.
+* She has the mobile application.
+
+## Acceptance Criteria
+* 1.1.3.2.10 Authenticated users should be able to receive notifications about certain topics based on location.
+* 1.1.3.2.12 Authenticated users should be able to add and delete topics for notifications.
+* 1.1.3.2.13 Authenticated users should be able to view details or dismiss when they receive a notification.
+
+# Mockup
+## Web Mockup
+![Website wireframe - Page 1-3](https://user-images.githubusercontent.com/53114791/230901140-94903905-6ad4-483f-b066-23574177bdc5.png)
+
+
+
+# Scenario 2 Use Map
+## The User, Persona
+|User photo| Persona |
+| --- | --- |
+| <img width="200" alt="image" src="https://user-images.githubusercontent.com/64017121/230979391-eae410e2-07e9-451b-8036-e4cccd8e61a9.png"> | Egecan is a 23 years old student from Gaziantep. There wasn't any water supply in the area after the earthquake. He opened the app and used map to find a water resource. |
+
+
+## User Goals
+* Aims to find a resource on map.
+
+## Preconditions
+* Egecan is already a authenticated-user in the system.
+* He has the mobile application.
+
+## Acceptance Criteria
+* 1.1.3.1.3 Guest users (Authenticated user also can do) shall be able to view emergencies and activities about disasters, including event types, resources available, and actions taken.
+* 1.1.3.1.4 Authenticated users shall be able to filter and sort activities about emergencies, events, resources, actions, and needs based on location, date, type etc.
+* 1.2.5.2: The map shall be zoomed in and out and interactable. The annotations in the map should scale up and down accordingly.
+* 1.2.5.3: The user’s location shall appear on the map so that users are able to understand what’s happening around them
+* 1.1.3.2.13 Authenticated users should be able to view details or dismiss when they receive a notification.
+
+# Mockup
+## Mobile Mockup
+
+
+<img width ="900" src= "https://user-images.githubusercontent.com/64017121/230980638-1993150b-c9fb-4fa2-abd1-6d15cd61fe8b.png">
+
+
+
+
+# Scenario 3
+## The User, Persona
+<img src="https://user-images.githubusercontent.com/25232403/230978474-1367ba7b-cca8-4e83-9d06-5f51764eafc5.jpg" width="230" alt="Profile Photo">
+
+Kadir is volunteering at Besni Food Collection Center after the earthquake. He is managing the inputs and outputs of the collection center.
+
+## User Goals
+* Find some people who are in need of food.
+* Create an action related to sending these people food.
+* Add related resources and needs in this action.
+* Visualize and track the action.
+
+## Preconditions
+* Kadir is already an authenticated user in the system.
+
+## Acceptance Criteria
+* 1.1.3.2.2 Authenticated users shall create activities.
+* 1.1.3.2.10 Authenticated users shall be able to search activities and emergencies.
+* 1.2.5.4: The map shall show the locations that are filtered.
+
+## Web Mockup
+![image](https://user-images.githubusercontent.com/25232403/230984767-02556343-feba-4b91-8b89-c7a8a1809506.png)
+
+
+
+# Scenerio 4
+## The User, Persona
+|User photo| Persona |
+| --- | --- |
+| <img width="300" alt="Ekran Resmi 2023-04-10 23 07 04" src="https://user-images.githubusercontent.com/57192244/230988306-247560dc-088b-431d-a25d-e2bcfd0f98d0.png"> | Emin is a 25-year-old remote software developer living in Kahramanmaraş. Mehmet was caught in the earthquake at his home and stuck in the triangle of life. He immediately opened the application as a guest user and created an emergency. |
+
+## User Goals
+* Aims to create an emergency.
+
+## Preconditions
+* Emin is a guest user in the system.
+* He has the mobile application.
+
+## Acceptance Criteria
+* 1.1.3.1.1 Guest users shall be able to create only one emergency.
+
+# Mockup
+## Mobile Mockup
+
+
+![MainOperationsMockup-Create emergency drawio-2](https://user-images.githubusercontent.com/57192244/230987747-feaad666-698b-4e76-bcc1-28a002477f7a.png)
 
 ## Mockups
 
