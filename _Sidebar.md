@@ -34,6 +34,7 @@
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
 * Scenarios
   * [Scenario 1 - Notification](https://github.com/bounswe/bounswe2023group2/wiki/Scenario-1)
+  * [Scenario 2 - Map](https://github.com/bounswe/bounswe2023group2/wiki/Scenario-2---Use-Map)
 
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
