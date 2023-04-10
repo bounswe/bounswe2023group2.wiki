@@ -36,6 +36,7 @@
   * [Scenario 1 - Notification](https://github.com/bounswe/bounswe2023group2/wiki/Scenario-1)
   * [Scenario 2 - Map](https://github.com/bounswe/bounswe2023group2/wiki/Scenario-2---Use-Map)
   * [Scenario 3 - Action](https://github.com/bounswe/bounswe2023group2/wiki/Scenario-3)
+  * [Scenario 4 - Create Emergency](https://github.com/bounswe/bounswe2023group2/wiki/Scenerio-4----Creating-an-Emergency)
 
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
