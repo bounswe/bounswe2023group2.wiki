@@ -1,4 +1,4 @@
-# Scenario 2
+# Scenario 3
 ## The User, Persona
 <img src="https://user-images.githubusercontent.com/25232403/230978474-1367ba7b-cca8-4e83-9d06-5f51764eafc5.jpg" width="230" alt="Profile Photo">
 
