@@ -101,7 +101,7 @@
     * [4.2 Design and documentation tools](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#design-and-documentation-tools)
 * [5. Individual Contribution Reports](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
 * [6. Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#6-requirements)
-* [7. Software design documents in UML]()
+* [7. Software design documents in UML](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#7-software-design-documents-in-uml)
 * [8. Project plan, RAM and Communication plan]()
 
 # 1. Executive Summary
