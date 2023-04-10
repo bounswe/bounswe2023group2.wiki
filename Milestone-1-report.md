@@ -821,3 +821,6 @@ We used ProjectLibre for project plan.
 
 # Project Plan
 [DPRfinal.pdf](https://github.com/bounswe/bounswe2023group2/files/11194248/DPRfinal.pdf)
+
+# Ram (Responsibility Assignment Matrix) 
+[Ram.csv](https://docs.google.com/spreadsheets/d/1hAJKIwt60ccEuIfSrUZ7lrlrDHMV2UjS0P4Nl_z38Ys/edit#gid=0)
