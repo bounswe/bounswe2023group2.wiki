@@ -97,8 +97,9 @@ Adobe Photoshop | Adobe Illustrator
 | Attended to [Meeting #8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)| Meeting | 40 min |
 | Edited General Use Case Diagram Concurrently with team members | Documentation | 30 min |
 | Attended to Zoom Meeting on 08.04.2023 at 22:00 | Meeting | 40 min |
+| Created [Milestone 1: Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1:-Individual-Contribution-Report-Template) | Documentation | 10 min |
 | Added UML Class Diagrams for Report and Feedback System | Documentation | 30 min |
 | Added UML Class Diagrams for Emergency Creation of Guest User | Documentation | 20 min | 
-
+| Added UML Sequence Diagrams for Emergency (Create, Report, Vote | Documentation | 30 min |
 
 </details>
