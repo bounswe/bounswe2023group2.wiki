@@ -9,10 +9,8 @@
 - Created a introductory [personal page](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re) on our repository wiki.
 - Created a [research page](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re---Research) about OpenCV repository.
 - Added several questions to be asked on Requirement Elicitation.
-- Contributed to Functional and Non-Functional [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements).
-- Contributed to issue to list the Use Cases to be used.
-- Suggested the term and updated requirements with new term "activity".
-- Contributed to Mockups.
+- Contributed to [Functional](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#1-functional-requirements) and [Non-Functional Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#2-non-functional-requirements).
+- Contributed to [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups).
 - Contributed to UML Diagrams.
 - Contributed to Milestone 1 preparation.
  
