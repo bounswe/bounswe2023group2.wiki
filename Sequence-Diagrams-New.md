@@ -3,4 +3,4 @@
 
 ![Uses cases for needs - SDs for Events](https://user-images.githubusercontent.com/25232403/230994101-efd21e2e-310a-49de-bf97-9df50844e9d8.svg)
 
-![Uses cases for needs - SD for Actions](https://user-images.githubusercontent.com/25232403/230994302-9150b1cd-bba9-408c-94f9-84d1b918e8f1.svg)
+![Uses cases for needs - SD for Actions (1)](https://user-images.githubusercontent.com/25232403/230995582-a731a69a-330b-407d-8fa7-4280a79bc158.svg)
