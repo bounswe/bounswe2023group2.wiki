@@ -29,8 +29,9 @@ _Account in general:_<br>
 
 <details>
 <summary> Maps </summary>
-        <a href="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png"><img src="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png" width=250></a>
+        <a href="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png"><img src="https://user-images.githubusercontent.com/87999176/230997627-c80a16e5-b2e2-468b-893d-620b6ce4b4ec.png" width=500></a>
 </details>
+
 
 <details>
 <summary> User Actions</summary>
