@@ -27,7 +27,7 @@
 | Created Events in Activities section in Functional Requirements | [#53](https://github.com/bounswe/bounswe2023group2/issues/53) | [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) |
 | Created Actions in Activities section in Functional Requirements | [#54](https://github.com/bounswe/bounswe2023group2/issues/54) | [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) |
 | Created Needs in Activities section in Functional Requirements | [#52](https://github.com/bounswe/bounswe2023group2/issues/52) | [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) |
-| Created Annotation section in Functional Requirements | [#52](https://github.com/bounswe/bounswe2023group2/issues/52) | [Annotation](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#126-annotation-) |
+| Created Annotation section in Functional Requirements | [#59](https://github.com/bounswe/bounswe2023group2/issues/59) | [Annotation](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#126-annotation-) |
 | Created Privacy section in Non-Functional Requirements | [#71](https://github.com/bounswe/bounswe2023group2/issues/71) | [Privacy](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#22-privacy) |
 | Added Use Cases to the list | [#78](https://github.com/bounswe/bounswe2023group2/issues/78) | - |
 | Created Mockup for Filter and Sort | [#93](https://github.com/bounswe/bounswe2023group2/issues/93) | [Mockup: Filter and Sort](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio) |
