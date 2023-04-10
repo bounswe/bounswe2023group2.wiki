@@ -41,4 +41,5 @@
 - Come up with new features. You can confirm that from check the revision of the requirements again..
 
 ## Additional information
+You can check my weekly effort template from [my page](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
 - I think most of us work harder to achieve a good project. However, some of the group members didn't contribute anything, thus we were overworked. But they also finished their individual reports before us.
