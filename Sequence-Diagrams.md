@@ -1,4 +1,4 @@
-# Use Case Diagrams 
+
 ![Uses cases for needs - Sequence diagrams (1)](https://user-images.githubusercontent.com/25232403/230995295-ff31bc33-dcf5-4cd5-81b9-5ae457946989.svg)
 
 
