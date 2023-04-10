@@ -13,3 +13,9 @@ Use of a centralized repository also made possible to use hyperlinks for related
 Using **markdown** as an authoring standard, made copying text between discussions, issue evaluations, wiki pages even comments possible.
 
 Another feature of Github, which was useful for organizing team work is the use of templates. Templates for different areas of documentation (meeting notes, issue, team member pages) increased the standards and group communication.
+
+Last but not least, putting all the work on an online tool (which provides flexible and visual elements also) is a must for modern day projects.
+
+## Discord
+
+Issue tracking and Discussion features are not as flexible and quick as any realtime communication tool. But any realtime communication tool has the draw back of losing information and 
