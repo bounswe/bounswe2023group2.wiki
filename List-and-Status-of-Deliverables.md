@@ -15,7 +15,12 @@ Github repository provides us collaborative and asynchronous work area so it is 
   - 1.2 Wiki Pages: It is heart of our project. You can see the main content in the first wiki page, we have used sidebar in order to navigating between pages without any difficulties. When we try to write the same page at the same times, GitHub only keeps the one of them works. It took time to find a way to work together in the same page. Requirements, descriptions, our own profiles, to sum all the information apart from code is resides there. 
   - 1.3 Wiki/Issue Templates: We wanted to create a consistent way for our work. We have created meeting note, personal page, issue templates to avoid any wrong usages.
   - 1.4 Labels and milestones: It is good to understand concept of the issue without opening it. So we focused on labeling our issues in a meaningful way (effort, urgency, status, type...). Since the project contains many subtasks in it, we used milestones for creating due dates, and reviewing our situation in the tasks.
-  - 1.5 Discussion: We needed to decide many feature of our project, at first we tried to discuss them on discord but we always forgot our ideas while implementing. So we decided to use discussion for conflicts and further development.
+  - 1.5 Discussion: We needed to decide many feature of our project, at first we tried to discuss them on discord but we always forgot our ideas while implementing. So we decided to use discussion for conflicts and further development. It would be great if we would decided to use discussions before.
+  - 1.6: Issue Tracking: We tend to work on issues as a pair, one is reviewer and the other is assignee. But team members were not available enough to track daily the issues. So we had some delays on reviewing and closing issues.
+  
+  2. 2. Requirements
+
+
 
 
 
