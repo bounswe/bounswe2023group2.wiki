@@ -16,7 +16,8 @@ Ayşe is a 33 years old truck driver. After the earthquake happened, she volunte
 
 # Mockup
 ## Web Mockup
-<img width="256" alt="image" src="https://user-images.githubusercontent.com/53114791/230893945-5b2bc2f8-0e09-48d1-81a8-b794aeabc69b.png">
+![Website wireframe - Page 1-3](https://user-images.githubusercontent.com/53114791/230901140-94903905-6ad4-483f-b066-23574177bdc5.png)
+
 
 
 
