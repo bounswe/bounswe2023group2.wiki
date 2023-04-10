@@ -41,6 +41,12 @@ _Account in general:_<br>
 </details>
 
 <details>
+<summary> Delete</summary>
+        <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/230979721-30e608da-9b73-4edb-a2f3-bd2caecf85a5.png" height=300 ></a>
+<a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/230979783-f8a81bf6-f420-4f36-abb3-1a1a868c24ce.png" height=300 ></a>
+</details>
+
+<details>
 <summary> Filter & Sort</summary>
         <a href="https://user-images.githubusercontent.com/59939304/230743753-a0b6ef22-a352-4e75-91af-06eadcc6af7e.png"><img src="https://user-images.githubusercontent.com/59939304/230743753-a0b6ef22-a352-4e75-91af-06eadcc6af7e.png" width=900></a>
 </details>
