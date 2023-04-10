@@ -18,8 +18,6 @@ _Account in general:_<br>
 
 </details>
 
-
-
 <details>
 <summary> Main Page</summary>
 <a href="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://user-images.githubusercontent.com/87999176/230980669-df630f3a-89c5-4da8-925e-0502dbc408aa.png" width=300></a>
@@ -47,6 +45,11 @@ _Account in general:_<br>
 <details>
 <summary> Resource</summary>
         <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png" width=400></a>
+</details>
+
+<details>
+<summary> Event </summary>
+        <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/230997818-2545bd4e-e549-4102-9835-aa3b3d66e1ac.png" width=500></a>
 </details>
 
 <details>
