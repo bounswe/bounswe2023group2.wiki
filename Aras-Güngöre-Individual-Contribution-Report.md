@@ -5,28 +5,15 @@
 
 ### Responsibilities:
 
-- Attended all group meetings held face-to-face or online.
+- Attended all group meetings.
 - Created a introductory [personal page](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re) on our repository wiki.
 - Created a [research page](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re---Research) about OpenCV repository.
 - Added several questions to be asked on Requirement Elicitation.
 - Contributed to Functional and Non-Functional [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements).
-  - Created [Introduction](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#introduction) in Requirements.
-  - Created [Glossary](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-glossary) in Requirements.
-  - Created [Profile](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-121-profile-page) in Functional Requirements.
-  - Created Events subsection in [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) section in Functional Requirements.
-  - Created Actions subsection in [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) section in Functional Requirements.
-  - Created Needs subsection in [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) section in Functional Requirements.
-  - Created [Annotation](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#126-annotation-) section in Functional Requirements.
-  - Created [Privacy](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#22-privacy) section in Non-Functional Requirements.
 - Contributed to issue to list the Use Cases to be used.
 - Suggested the term and updated requirements with new term "activity".
 - Contributed to Mockups.
-  - Created mockup for Filter & Sort.
 - Contributed to UML Diagrams.
-  - Created Use Case Diagrams for Main Page use case.
-  - Edited General Use Case Diagram Concurrently with team members.
-  - Added UML Class Diagrams for Action.
-  - Added UML Sequence Diagrams for Action (Create, Delete, Report, View, Upvote, Connect Activity).
 - Contributed to Milestone 1 preparation.
  
 ### Main contributions: 
