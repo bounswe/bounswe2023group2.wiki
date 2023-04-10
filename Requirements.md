@@ -337,6 +337,11 @@ The benefits of the system include:
   - 1.2.8.5:  The system shall track the restricted users by their phone number in order to prevent new signs up.
   - 1.2.8.6:  The system shall hold the admins' logs.
 
+- <h4> 1.2.9 Account Features</h4>
+
+  - 1.2.9.1:  The system shall support remember me feature. 
+  - 1.2.9.2:  The system shall support keep me logged in feature. 
+
 </details>
 
 ## 2. Non-Functional Requirements
