@@ -31,28 +31,33 @@ BOUN - CMPE 352 - Spring 2023
 |Name| Date | Reason for Change | Version |
 |---------|---|:-------------:|----------:|
 |Requirements|March, 23 2023|Document revised after work| 1.0 |
+|Requirements|April, 10 2023|Document revised before milestone 1 report| 2.0 |
 
 <details style=><summary><h2> Glossary</summary>
 
   - **Admin:** User who has the highest level of authority and who can control the application by banning users, editing posts, etc.
-  - **Activity:** Various types of information which circulate on the application (event, action, resource, need).
-  - **Event:** Disaster related static happenings created by users (road is blocked, buildings are destroyed, power cut).
-  - **Action:** Disaster related dynamic happenings created by users (dispatch of a relief team, search for survivors).
-  - **Resource:** Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
-  - **Need/Demand:** Needs that are needed by demanders.
-  - **User:** Anyone who is using the application. Can have static types (guest, authenticated, verified) or dynamic types (volunteer, creator, confirmer, demander, provider).
-  - **Demander:** Users who need resources due to suffering damage from disasters.
-  - **Provider:** Users who can provide material resources or him/herself as human resource to demanders.
-  - **Creator:** A user that creates an activity (event, action, resource, need).
+  - **Activity:** Various types of information circulating on the application (event, action, resource, need).
+  - **Action:** Disaster-related dynamic happenings created by users (dispatch of a relief team, search for survivors).
+  - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.).
   - **Confirmer:** A user who validates an activity (event, action).
-  - **Guest user:** Anyone who is using the application without registration. A guest user can view general activities about disasters.
-  - **Authenticated user:** Anyone who is using the application with signing up and entering personal information (name, surname, phone number, etc.). An authenticated user can report an activity (events, actions, resources, needs).
-  - **Role-Based user:** Special users who have proficiency might help (headman, pharmacist, etc.).
+  - **Creator:** A user that creates an activity (event, action, resource, need).
   - **Credible user:** Users who are trusted by admin. This type of user is able to create prioritized activities.
-  - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
-  - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users. Calculated by #approvals/(#approvals+#rejections) ("#" is used for number of)
+  - **Demander:** Users who need resources due to suffering damage from disasters.
+  - **Downvote:** Registered users can downvote the action or event to affect its reliability scale. (in case if users don't agree created an action or event)
+  - **Event:** Disaster-related static happenings created by users (the road is blocked, buildings are destroyed, power cut).
+  - **Emergency:** Situations that require minimum attributes (description (included name&surname), location and type) in case there isn't enough time. It can be created by any type of user including guest users. (i.e enkaz altindayim)
+  - **Guest user:** Anyone who is using the application without registration. A guest user can view general activities about disasters.
   - **Interaction rate:** An activity sorting metric which measures how many times the activity has been viewed/shared/reacted to by other users.
+  - **Need/Demand:** Needs that are needed by demanders.
+  - **Profile:** A page containing static data related to registered users (name, surname, phone number, etc.).
+  - **Provider:** Users who can provide material resources or him/herself as human resources to demanders.
+  - **Reliability scale:** An activity sorting metric which measures the trustworthiness of the activity based on feedback from other users. Calculated by #approvals/(#approvals+#rejections) ("#" is used for number of)
+  - **Report:** Reports are for informing admin. After a registered user complains about the action or user reports go to the admin dashboard. The type of user that reports is also stored in reports to help the admin to decide whether it should be deleted or banned.
+  - **Resource:** Any type of resource provided to demanders such as material resources (food, clothing, shelter, medical supplies, vehicles, instruments, etc.) or human resources (doctors, volunteers, etc.).
+  - **Role-Based user:** Special users who have proficiency might help (headman, pharmacist, etc.).
   - **Topic:** Topics consist of activity, type and event. Any of the three can be "any". Users can subscribe to the topics for notifications
+  - **Upvote:** Registered users can upvote the action or event to affect its reliability scale. (in case if user wants to increase its reliability scare so the visibility)
+  - **User:** Anyone who is using the application. Can have static types (guest, authenticated, rol-based and credible).
 
 </details>
   
@@ -115,26 +120,25 @@ The benefits of the system include:
 * <h4> 1.1.3 User Actions</h4>
   
   * ##### 1.1.3.1 Guest User Actions:
-    * 1.1.3.1.1 Guest Users shall be able to create only one emergency. 
-    * 1.1.3.1.2 Users shall be able to see the general activity about disasters without logging in.
-    * 1.1.3.1.3 Users shall be able to view activities about disasters, including event types, resources available, and actions taken.
-    * 1.1.3.1.4 Users shall be able to filter and sort activities about events, resources, actions, and needs based on location, date, etc.
+    * 1.1.3.1.1 Guest users shall be able to create only one emergency. 
+    * 1.1.3.1.3 Guest users shall be able to view emergencies and activities about disasters, including event types, resources available, and actions taken.
+    * 1.1.3.1.4 Guest users shall be able to filter and sort activities about emergencies, events, resources, actions, and needs based on location, date, type etc.
 
   * ##### 1.1.3.2 Authenticated User Actions:
     * 1.1.3.2.1 Authenticated users shall have all functionalities that guest users have.
     * 1.1.3.2.2 Authenticated users shall create activities. 
-    * 1.1.3.2.3 Authenticated users shall be able to update, delete their current active activities.
-    * 1.1.3.2.4 Authenticated users shall verify their accounts by verifying their phone numbers.
+    * 1.1.3.2.3 Authenticated users shall be able to update and delete their current active activities.
+    * 1.1.3.2.4 Authenticated users shall verify their accounts by verifying their phone numbers or emails which are not entered.
     * 1.1.3.2.5 Authenticated users shall be able to delete their accounts.
-    * 1.1.3.2.6 Authenticated users shall be able to change their usernames and passwords.
-    * 1.1.3.2.7 Authenticated users shall be able to change their profile photos.
-    * 1.1.3.2.8 Authenticated users shall be able to confirm or reject other users' activities.
-    * 1.1.3.2.9 Authenticated users shall be able to report malicious users or activities to the admins.
-    * 1.1.3.2.10 Authenticated users should be able to receive notifications about certain topics based on location.
-    * 1.1.3.2.11 Authenticated users shall be able to search a resource, event, action, profile with related proficiency and receive results semantically related to the search
-      * 1.1.3.2.11.2 Users should be able to subscribe to a topic based on thier filter and search
-    * 1.1.3.2.12 Authenticated users should be able to add and delete topics for notifications.
-    * 1.1.3.2.13 Authenticated users should be able to view details or dismiss when they receive a notification
+    * 1.1.3.2.6 Authenticated users shall be able to edit their profiles.
+    * 1.1.3.2.7 Authenticated users shall be able to confirm or reject other users' activities.
+    * 1.1.3.2.8 Authenticated users shall be able to report malicious users or activities to the admins.
+    * 1.1.3.2.9 Authenticated users should be able to receive notifications about certain topics based on location, date, type etc.
+    * 1.1.3.2.10 Authenticated users shall be able to search activities and emergencies.
+    * 1.1.3.2.11 Authenticated users shall be able to search profiles.
+    * 1.1.3.2.12 Users should be able to subscribe to a topic based on their filter and search
+    * 1.1.3.2.13 Authenticated users should be able to add and delete topics for notifications.
+    * 1.1.3.2.14 Authenticated users should be able to view details or dismiss when they receive a notification
    
   * ##### 1.1.3.3 Role-Based User Actions: 
     * 1.1.3.3.1 Role-Based users shall have all functionalities that authenticated users have.
@@ -148,7 +152,7 @@ The benefits of the system include:
 * <h4> 1.1.4. Admin</h4>
 
   * 1.1.4.1 Admin users shall be able to create actions, such as relieving needs, sending rescue teams, etc...
-  * 1.1.4.2 Admin users shall be able to see the contact information of other users.
+  * 1.1.4.2 Admin users shall be able to search users and see the contact information of other users.
   * 1.1.4.3 Admin users shall be able to view the misinformation reports.
   * 1.1.4.4 Admin users shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event will be removed.
   * 1.1.4.5 Admin users shall be able to remove activities from the platform.
@@ -157,6 +161,7 @@ The benefits of the system include:
   * 1.1.4.8 Admin users shall be able to see and recover cancelled verification or authentication.
   * 1.1.4.9 Admin users shall be able to select or approve users as credible users.
   * 1.1.4.10 Admin users shall be able to cancel credible users' credibility.
+  * 1.1.4.11 Admin users shall be able to pin some activities at the top to increase their visibility.
 
 </details>
 <details><summary><h3>1.2 System Requirements</h3></summary> 
@@ -220,7 +225,6 @@ The benefits of the system include:
        - extra information                                                    
        - related needs  (related needs are for predefined needs and resources) (optional) 
 
-     - 1.2.3.1.1.3. Resources shall be able to be replicated by users.
    - 1.2.3.1.2. Resource Structure
      - 1.2.3.1.2.1. Resources should be organized in a structured manner to allow for easy access and management.
      - 1.2.3.1.2.2. The following predefined resources shall be included: food, clothing, accommodation, and human resources.
@@ -250,10 +254,12 @@ The benefits of the system include:
       - 1.2.3.2.1.9  Approval and Rejection number   
       - 1.2.3.2.1.10 Reliability scale  
     - 1.2.3.2.2 The following predefined event types shall be included:
-      - Road Blocked Event
-	  - Building With Live Human Collapsed Event
-	  - Building Without Live Human Collapsed Event
-	  - Building On Fire Event
+      - Road Blocked Event (Debris)
+      - With Live Human Collapsed Event (Debris)
+      - Power Cut (Infrastructure)
+      - On-Fire Event (Disaster)
+      - Building Tent City Event (help-arrived)
+
 
   - 1.2.3.3 Actions 
 
@@ -267,6 +273,8 @@ The benefits of the system include:
       - 1.2.3.3.1.7 Last confirmation time
       - 1.2.3.3.1.8 Approval and Rejection number
       - 1.2.3.3.1.9 Reliability scale
+      - 1.2.3.3.1.10 Current status
+
     - 1.2.3.3.2 Actions should be created with the following attributes:
       - 1.2.3.3.2.1 Start location
       - 1.2.3.3.2.2 End location
@@ -276,29 +284,33 @@ The benefits of the system include:
 
     - 1.2.3.4.1 Needs shall have these attributes:
       - 1.2.3.4.1.1 Type: can be food, clothes, shelter, medical assistance, heat; should be flexible
-      - 1.2.3.4.1.2 Creation time
-      - 1.2.3.4.1.3 Creator/Demander username
-      - 1.2.3.4.1.4 Location
-      - 1.2.3.4.1.5 Quantity
-      - 1.2.3.4.1.6 Urgency
-      - 1.2.3.4.1.7 Approval and Rejection number
-      - 1.2.3.4.1.8 Reliability scale
-    - 1.2.3.4.2 Needs should have these attributes:
-      - 1.2.3.4.2.1 Current status
+      - 1.2.3.4.1.2 Subtype according to type
+      - 1.2.3.4.1.3 Creation time
+      - 1.2.3.4.1.4 Creator/Demander username
+      - 1.2.3.4.1.5 Location
+      - 1.2.3.4.1.6 Quantity
+      - 1.2.3.4.1.7 Urgency
+      - 1.2.3.4.1.8 Approval and Rejection number
+      - 1.2.3.4.1.9 Reliability scale
+      - 1.2.3.4.1.10 Current status
 
-    - 1.2.3.4.3 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
-    - 1.2.3.4.4 Needs should allow users to assign themselves for providing the resource of it.(?)
-    - 1.2.3.4.5 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
+    - 1.2.3.4.2 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
+    - 1.2.3.4.3 Needs should allow users to assign themselves for providing the resource of it.(?)
+    - 1.2.3.4.4 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
 
 - <h4>1.2.4 Filter, sort </h4>
   
-  - 1.2.4.1: Events, needs, actions and resources shall be sorted based on location, reliability scale, date, emergency level etc.
+  - 1.2.4.1: The system shall sort activities based on location, reliability scale, date, emergency level etc.
+  - 1.2.4.2: The system shall sort emergencies based on location, reliability scale, date, emergency level etc.
+  - 1.2.4.3: The system shall sort users based on their roles and locations.
 
 - <h4>1.2.5 Map visualization </h4>
 
-  - 1.2.5.1 Maps shall contain some annotation on them. Annotations shall have different colours based on the emergency level. 
-  - 1.2.5.2: The map shall be zoomed in and out. The annotations in the map should scale up and down accordingly.
+  - 1.2.5.1: Maps shall contain some annotation on them. Annotations shall have different colours based on the emergency level. 
+  - 1.2.5.2: The map shall be zoomed in and out and interactable. The annotations in the map should scale up and down accordingly.
   - 1.2.5.3: The user’s location shall appear on the map so that users are able to understand what’s happening around them
+  - 1.2.5.4: The map shall show the locations that are filtered.
+
 - <h4>1.2.6 Annotation </h4>
 
   - 1.2.6.1 The system shall use the W3C Geolocation API standard for implementing location-related information.
@@ -310,15 +322,16 @@ The benefits of the system include:
 
   
   - 1.2.7.1: The system shall create in-app and push notifications.
-  - 1.2.7.2: The system should create notifications, if they click “want to be notified” button on the activity.
+  - 1.2.7.2: The system should create notifications, if users click the “want to be notified” button on the activity.
   - 1.2.7.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
-    - 1.2.7.3.1: The system should be able to add (resource | translator | any topic) to notification settings as default when user have a role.
+    - 1.2.7.3.1: The system should be able to add (resource | translator | any topic) to notification settings as default when the user has a role.
   - 1.2.7.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses. 
-    - 1.2.7.4.1: The system should be able to add event | any | (user's city) topic to notification settings as default.
+      1.2.7.4.1: The system should be able to add event | any | (user's city) topic to notification settings as default.
+
 - <h4>1.2.8 Administrations </h4>
   
   - 1.2.8.1:  The system shall collect users' reports about other users in the admin dashboard.
-  - 1.2.8.2:  The system shall collect users' reports about activities in the admin dashboard.
+  - 1.2.8.2:  The system shall collect users' reports about activities and events in the admin dashboard.
   - 1.2.8.3:  The system shall sort the reports according to the number of reports.
   - 1.2.8.4:  The system shall hold a list of restricted users and their phone numbers.
   - 1.2.8.5:  The system shall track the restricted users by their phone number in order to prevent new signs up.
