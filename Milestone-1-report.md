@@ -98,9 +98,9 @@
     * [3.4. Project plan, RAM](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#34-project-plan-ram)
     * [3.5. Milestone Report](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
 
-* [4. Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
-    * [4.1. Tools for Collaboration](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#tools-for-collaboration)
-    * [4.2. Design and documentation tools](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#design-and-documentation-tools)
+* [4. Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#4-evaluation-of-tools-and-processes)
+    * [4.1. Tools for Collaboration](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#41-tools-for-collaboration)
+    * [4.2. Design and documentation tools](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#42-design-and-documentation-tools)
 * [5. Individual Contribution Reports](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
 * [6. Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#6-requirements)
 * [7. Software design documents in UML](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#7-software-design-documents-in-uml)
