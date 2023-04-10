@@ -1,4 +1,4 @@
-# Assesments of the tools used by the team
+# Assesments for the tools we used
 
 ## Tools for Collaboration
 
@@ -36,7 +36,7 @@ Zoom was also useful to organize short quick discussions which are crucial for e
 - Disadvantages
     - Limited meeting times
 
-## Design and documantetion tools
+## Design and documentation tools
 ### Lucid charts
 
 After a short trial period on diagrams.net we decided to use lucid for our design work:
@@ -48,7 +48,7 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
     - Sequence diagrams
     - Class diagrams
 
-#### Advantages and Disadavantages of Lucid
+#### Advantages and Disadvantages of Lucid
 - Advantages
     - Real time collaboration provides real time collaboration.
     - Design templates provided are useful
