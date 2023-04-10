@@ -100,6 +100,7 @@ Adobe Photoshop | Adobe Illustrator
 | Created [Milestone 1: Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1:-Individual-Contribution-Report-Template) | Documentation | 10 min |
 | Added UML Class Diagrams for Report and Feedback System | Documentation | 30 min |
 | Added UML Class Diagrams for Emergency Creation of Guest User | Documentation | 20 min | 
-| Added UML Sequence Diagrams for Emergency (Create, Report, Vote | Documentation | 30 min |
+| Added UML Sequence Diagrams for Emergency (Create, Report, Vote) | Documentation | 30 min |
+| Added UML Sequence Diagram for Authentication (Log out) | Documentation | 20 min |
 
 </details>
