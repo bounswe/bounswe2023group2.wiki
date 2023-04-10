@@ -31,6 +31,9 @@
 * [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 * [Use cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
+* Scenerios
+  * [Scenerio 1 - Notification](https://github.com/bounswe/bounswe2023group2/wiki/Scenerio-1)
+
 ## Research
 * [Github Repository Research](https://github.com/bounswe/bounswe2023group2/wiki/Research)
 ## Rules and Management
