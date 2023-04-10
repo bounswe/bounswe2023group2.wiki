@@ -31,6 +31,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 * [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 * [Use cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
+* [Class Diagrams](https://github.com/bounswe/bounswe2023group2/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group2/wiki/Sequence-Diagrams)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
 * Scenarios
