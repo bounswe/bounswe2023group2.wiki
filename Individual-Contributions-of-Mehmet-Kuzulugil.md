@@ -5,7 +5,7 @@
 
 ### Responsibilities:
 - Handicaps:
-    - Participation to the group (and the course) was with a delay of 2 weeks. Had to catch up with the team.
+    - Participation to the group (and the course) was with a delay of 3 weeks. Had to catch up with the team.
 - Team work:
     - Effort to contribute to model the real life problem in meetings and written proposals.
     - Effort to attend group meetings
