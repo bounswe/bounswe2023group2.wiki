@@ -30,6 +30,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 * [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 * [Use cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group2/wiki/Sequence-Diagrams)
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
 * Scenerios
   * [Scenerio 1 - Notification](https://github.com/bounswe/bounswe2023group2/wiki/Scenerio-1)
