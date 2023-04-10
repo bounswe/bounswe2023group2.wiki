@@ -33,8 +33,8 @@
 | Edited General Use Case Diagram Concurrently with team members | | [Use Case Diagram](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases) |
 | Created a template page for Individual Contribution Report | [#142](https://github.com/bounswe/bounswe2023group2/issues/142) | [Milestone 1: Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Contribution-Report-Template)|
 | Created and assigned issues for the Individual Contribution Reports of each member | [#132](https://github.com/bounswe/bounswe2023group2/issues/132) | |
-| Added UML Class Diagrams for Report and Feedback System | [#106](https://github.com/bounswe/bounswe2023group2/issues/106) | [Class Diagram]() |
-| Added UML Class Diagrams for Emergency Creation of Guest User | [#139](https://github.com/bounswe/bounswe2023group2/issues/139) | [Class Diagram]() | 
+| Added UML Class Diagrams for Report and Feedback System | [#106](https://github.com/bounswe/bounswe2023group2/issues/106) | [Class Diagram](https://github.com/bounswe/bounswe2023group2/wiki/Class-Diagrams) |
+| Added UML Class Diagrams for Emergency Creation of Guest User | [#139](https://github.com/bounswe/bounswe2023group2/issues/139) | [Class Diagram](https://github.com/bounswe/bounswe2023group2/wiki/Class-Diagrams) | 
 | Added UML Sequence Diagrams for Emergency (Create, Report, Vote) | [#149](https://github.com/bounswe/bounswe2023group2/issues/149) | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group2/wiki/Sequence-Diagrams) |
 | Added UML Sequence Diagrams for Authentication (Log out) | [#148](https://github.com/bounswe/bounswe2023group2/issues/148) | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group2/wiki/Sequence-Diagrams) |
 
