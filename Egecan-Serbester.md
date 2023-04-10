@@ -88,7 +88,12 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 | -------- | -------- | -------- | -------- |
 | Attended to Meeting | Meeting | 40 min | [#1]() |
 | Attended to Meeting | Meeting | 40 min | [#2]() |
-| Create and Edit Use Cases | Documentation | 9 hr | [#3] |
+| Create and Edit Use Cases | Documentation | 13 hr | [#3] |
+| Create and Class Diagrams| Documentation | 3 hr | [#4] |
+| Review Requirements| Documentation | 2 hr | [#5] |
+| Create Mock-ups and user scenerios| Documentation | 2 hr | [#6] |
+| Create Sequence Diagrams| Documentation | 30 min | [#7] |
+| Create Individual Contribution Report| Documentation | 90 min | [#8] |
 
 </details>
 
