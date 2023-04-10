@@ -23,6 +23,6 @@ Overall description of my contributions to the project until the Milestone #1:
 - Preparation of Individual Contribution Report. [ [Issue #116](https://github.com/bounswe/bounswe2023group2/issues/116) ]
 
 ## Management Related Significant Issues
-- Milestone 1 Report [ [Issue #109] (https://github.com/bounswe/bounswe2023group2/issues/109) ]
+- Milestone 1 Report [ [Issue #109](https://github.com/bounswe/bounswe2023group2/issues/109) ]
 
 ## Additional Information
