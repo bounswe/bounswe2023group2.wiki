@@ -5,23 +5,21 @@
 
 ### Responsibilities:
 
-- Attended all group meetings.
-- Created an introductory personal wiki page.
-- Created a research wiki page about React repository.
-- Created and organized labels.
+- Created an introductory [personal wiki page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F).
+- Created a [research wiki page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F---Research) about React repository.
+- Created and organized [labels](https://github.com/bounswe/bounswe2023group2/labels).
 - Contributed to questions to be asked on Requirement Elicitation.
-- Contributed to Functional and Non-Functional Requirements.
+- Contributed to Functional and Non-Functional [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements).
 - Created issue to list the Use Cases to be used and keep track of assignees in Use Case Diagrams.
 - Contributed to UML Diagrams.
 - Contributed to Milestone 1 preparation.
-- Reviewed and invalidated some duplicate or invalid issues.
  
 ### Main contributions: 
 
 | Task | Issues | Links |
 | -------- | -------- | -------- |
 | Attended to Meetings | | [Meeting 1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)), [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)), [Meeting 3](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%233---13.03.2023), [Meeting 4](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%234---16.03.2023), [Meeting 5](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%235---19.03.2023), [Meeting 6](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%236---23.03.2023), [Meeting 7](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023), [Meeting 8](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)  |
-| Contributed to Discussions | [#95](https://github.com/bounswe/bounswe2023group2/discussions/95) [#96](https://github.com/bounswe/bounswe2023group2/discussions/96) | |
+| Contributed to Discussions | [#95](https://github.com/bounswe/bounswe2023group2/discussions/95) [#96](https://github.com/bounswe/bounswe2023group2/discussions/96) [#56](https://github.com/bounswe/bounswe2023group2/discussions/56) | |
 | Created introductory personal wiki page | [#5](https://github.com/bounswe/bounswe2023group2/issues/5) | [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F) |
 | Created research wiki page about React | [#2](https://github.com/bounswe/bounswe2023group2/issues/2) | [Ramazan Burak Sarıtaş - Research](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F---Research) |
 | Created and organized labels to be used in issues | [#4](https://github.com/bounswe/bounswe2023group2/issues/4) | [Labels](https://github.com/bounswe/bounswe2023group2/labels) |
@@ -49,5 +47,4 @@
 
 ### Additional information (optional):
 
-- Further relevant information related to my contributions
-- To be added...
+- Attended all group meetings held so far.
