@@ -21,8 +21,8 @@
 | Created introductory personal wiki page | [#5](https://github.com/bounswe/bounswe2023group2/issues/5) | [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re) |
 | Created research wiki page about OpenCV | [#2](https://github.com/bounswe/bounswe2023group2/issues/2) | [Aras Güngöre - Research](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re---Research) |
 | Added several questions to be asked in Requirement Elicitation | [#15](https://github.com/bounswe/bounswe2023group2/issues/15) | [Questions for Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Questions-for-Requirements) |
-| Created Glossary section in Functional Requirements | [#58](https://github.com/bounswe/bounswe2023group2/issues/58) | [Glossary](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-glossary) |
-| Created Introduction section in Functional Requirements | [#37](https://github.com/bounswe/bounswe2023group2/issues/37) | [Introduction](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#introduction) |
+| Created Glossary section in Requirements | [#58](https://github.com/bounswe/bounswe2023group2/issues/58) | [Glossary](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-glossary) |
+| Created Introduction section in Requirements | [#37](https://github.com/bounswe/bounswe2023group2/issues/37) | [Introduction](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#introduction) |
 | Created Profile section in Functional Requirements | [#33](https://github.com/bounswe/bounswe2023group2/issues/33) | [Profile](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#-121-profile-page) |
 | Created Events in Activities section in Functional Requirements | [#53](https://github.com/bounswe/bounswe2023group2/issues/53) | [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) |
 | Created Actions in Activities section in Functional Requirements | [#54](https://github.com/bounswe/bounswe2023group2/issues/54) | [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) |
