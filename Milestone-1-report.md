@@ -499,7 +499,7 @@ Kadir is volunteering at Besni Food Collection Center after the earthquake. He i
 
 ![MainOperationsMockup-Create emergency drawio-2](https://user-images.githubusercontent.com/57192244/230987747-feaad666-698b-4e76-bcc1-28a002477f7a.png)
 
-## Mockups
+## Other Mockups
 
 - Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio) and [lucidchart](https://lucid.app/lucidchart/12dfcb9b-df14-4b9f-a228-58b117165a21/edit?invitationId=inv_8a88f82c-9cd0-46dc-a8e0-b570787cd833&page=N9JN61VLqkYY#) 
 
