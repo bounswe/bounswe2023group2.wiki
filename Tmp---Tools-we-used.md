@@ -45,3 +45,16 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
 - Disadvantages
     - Direct integration with github repositories are missing
     - Limitations exist for free education package.
+
+### Zoom for video conferences and online meetings
+Being a tool widely used for online meetings, zoom provided us the facility to recruit team members to meetings which were not possible for them to join face to face.
+Zoom was also useful to organize short quick discussions which are crucial for efficient collaboratin.
+#### Advantages and Disadvantages of Zoom
+- Advantages
+    - Having a well developed engine, Zoom well optimizes the simultaneous talks by many members at the same time.
+    - Sharing user screen, documents, links (via chat feature) is useful
+- Disadvantages
+    - Limited meeting times
+
+### ProjectLibre
+:-)
