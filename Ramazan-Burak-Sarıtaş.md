@@ -98,6 +98,7 @@ Adobe Photoshop | Adobe Illustrator
 | Attended to Zoom Meeting on 08.04.2023 at 22:00 | Meeting | 40 min |
 | Added UML Class Diagrams for Report and Feedback System | Documentation | 30 min |
 | Added UML Class Diagrams for Emergency Creation of Guest User | Documentation | 20 min |
+| Reviewed and tracked the Use Case Diagram list contributors in the [issue](https://github.com/bounswe/bounswe2023group2/issues/78) #78 | 10 min | 
 
 
 </details>
