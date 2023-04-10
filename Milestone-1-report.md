@@ -105,7 +105,8 @@
 * [6. Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#6-requirements)
 * [7. Software design documents in UML](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#7-software-design-documents-in-uml)
 * [8. Project plan, RAM and Communication plan](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#8-project-plan-ram-and-communication-plan)
-
+    * [8.1. Project Plan](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#81-project-plan)
+    * [8.2. Ram (Responsibility Assignment Matrix)](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#82-ram-responsibility-assignment-matrix)
 # 1. Executive Summary
 
 Our project team has been diligently working on a complex task since the initial meeting. We have utilized various communication channels, including:
