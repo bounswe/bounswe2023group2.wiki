@@ -5,7 +5,7 @@
 | 2. Requirements | Delivered | 18.03.2023 | 21.03.2023 |
 | 3. Software design documents in UML | Delivered | 10.04.2023 | 10.04.2023 |
 | 4. Project plan, RAM | Delivered | 10.04.2023 | 10.04.2023 |
-| 4. Milestone Report | Delivered | 10.04.2023 | 10.04.2023 |
+| 5. Milestone Report | Delivered | 10.04.2023 | 10.04.2023 |
 
 ### Evaluation of the status of deliverables ###
 
@@ -18,7 +18,19 @@ Github repository provides us collaborative and asynchronous work area so it is 
   - 1.5 Discussion: We needed to decide many feature of our project, at first we tried to discuss them on discord but we always forgot our ideas while implementing. So we decided to use discussion for conflicts and further development. It would be great if we would decided to use discussions before.
   - 1.6: Issue Tracking: We tend to work on issues as a pair, one is reviewer and the other is assignee. But team members were not available enough to track daily the issues. So we had some delays on reviewing and closing issues.
   
-  2. 2. Requirements
+  2. <b> Requirements <b> 
+  - 2.1 We initially created the questions to the customer, after this meeting we had a long meeting notes in notion application. After requirements, we split the tasks between team members. we had some interviews at the same time with the people who had experiences in disaster , as victims or as volunteers. We completed our first draft, but it has ceration conflicts since we wrote the parts seperately. While merging them, we resolve the conflicts and found out some missing features. So we revise the requirements couple of times. We have reliazed lots of different aspects of our project that we need to specify in the requirements while doing use cases. To conclude, we are eager to define the project clearly and comprehensively to obtain a good result.
+
+  3.  <b> Software design documents in UML <b> 
+  - 3.1 Deciding tool:  we first used diagrams.net but it is not a useful tool for collaborative work. We seaarched for other tools and found lucidchart. Lucidchart has simpler usage and faster designing tools. Moreover, team members can be able to work simultaneously in the application.
+  - 3.2 Use Case Diagram: We first designed use case diagrams, since we cannot work on other diagrams without completing that one. Use case diagram reveal a big problem in our app structure, first we resolved the  problem and revise the requirements and continue on diagram. While writing use cases, we decided to change the view for better understanding. We used arrow colors and colorful backgrounds to better visualizing the user scope. We decided to list the use cases and then assign them between ourselves. But since use cases are not seperate completely, we work on the same document.  
+  - 3.3 Class Diagram: We separate the class diagram related issues according to distribution in use case diagrams. Each one of  us is more knowledgeable than others so we want to keep it that way. Class diagram helped us to define entities types and enumerations.
+  - 3.4 Sequence Diagram: We decided that everyone should also do the sequence of the use cases they wrote. We define some services since we will use the functions created there. While everyone worked on sequence diagrams seperately, we designed a templatestructure. for sequences so they have a consistent 
+  3.  <b> Project plan, RAM  <b> 
+  - not yet 
+  4.  <b> Milestone Report <b>
+   - 4.1   not yet
+
 
 
 
