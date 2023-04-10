@@ -665,21 +665,17 @@ Links for use cases are under [use-case label](https://lucid.app/lucidchart/12df
 
 # Table of Contents
 
-<details>
-<summary>1. Executive Summary</summary>
-</details>
-<details>
-<summary>2. List and Status of Deliverables</summary>
-</details>
-<details>
-<summary>3. Evaluation of Deliverable Status and Impact on Project Plan</summary>
-</details>
-<details>
-<summary>4. Evaluation of Tools and Processes</summary>
-</details>
-<details>
-<summary>5. Individual Contribution Reports</summary>
-</details>
+* [1. Executive Summary](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#1-executive-summary)
+* [2. List and Status of Deliverables](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#2-list-and-status-of-deliverables)
+* [3. Evaluation of Deliverable Status and Impact on Project Plan](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
+    * [3.1 Project Repository]()
+    * [3.2 Requirements]()
+    * [3.3 Software design documents in UML]()
+    * [3.4 Milestone Report]()
+* [4. Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
+    * [4.1 Tools for Collaboration](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#tools-for-collaboration)
+    * [4.2 Design and documentation tools](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#design-and-documentation-tools)
+* [5. Individual Contribution Reports](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
 
 # 1. Executive Summary
 
