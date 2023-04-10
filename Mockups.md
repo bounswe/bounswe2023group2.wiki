@@ -39,6 +39,11 @@ _Account in general:_<br>
 </details>
 
 <details>
+<summary> Admin </summary>
+        <a href="https://user-images.githubusercontent.com/87999176/226551204-fb9b39d7-3257-48f2-a221-95228f611a95.png"><img src="https://user-images.githubusercontent.com/87999176/230984562-c9d17b37-11cb-4357-9181-7efca0cd0c4d.png" width=500></a>
+</details>
+
+<details>
 <summary> Resource</summary>
         <a href="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png"><img src="https://user-images.githubusercontent.com/87999176/226550365-af2a1a25-0f68-43af-a6b0-8f79f99d2d3a.png" width=400></a>
 </details>
