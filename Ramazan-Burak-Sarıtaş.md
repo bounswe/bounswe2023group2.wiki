@@ -86,6 +86,7 @@ Adobe Photoshop | Adobe Illustrator
 | Attended to [Meeting #7](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023)| Meeting | 90 min |
 | Created issue to list the Use Cases to be used in Use Case Diagrams | - | 5 min |
 | Created UML Use Case Diagrams for [Filter and Sort](https://lucid.app/lucidchart/67d9f652-dcdf-4f1b-bc23-7fe323dac3aa/edit?beaconFlowId=9EE4B734A1B12CFA&invitationId=inv_66fa75ff-0e3d-4085-9ee1-5d04d27b3da9&page=0_0#) | Documentation | 90 min |
+| Reviewed and tracked the Use Case Diagram list contributors in the [issue](https://github.com/bounswe/bounswe2023group2/issues/78) #78 | Documentation | 10 min |
 </details>
 
 <details>
@@ -97,8 +98,7 @@ Adobe Photoshop | Adobe Illustrator
 | Edited General Use Case Diagram Concurrently with team members | Documentation | 30 min |
 | Attended to Zoom Meeting on 08.04.2023 at 22:00 | Meeting | 40 min |
 | Added UML Class Diagrams for Report and Feedback System | Documentation | 30 min |
-| Added UML Class Diagrams for Emergency Creation of Guest User | Documentation | 20 min |
-| Reviewed and tracked the Use Case Diagram list contributors in the [issue](https://github.com/bounswe/bounswe2023group2/issues/78) #78 | 10 min | 
+| Added UML Class Diagrams for Emergency Creation of Guest User | Documentation | 20 min | 
 
 
 </details>
