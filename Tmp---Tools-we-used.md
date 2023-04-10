@@ -36,3 +36,11 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
     - Use case diagram
     - Sequence diagrams
     - Class diagrams
+### Advantages and Disadavantages of Lucid
+- Advantages
+    - Real time collaboration provides real time collaboration.
+    - Design templates provided are useful
+    - Training supports with videos are useful
+- Disadvantages
+    - Direct integration with github repositories are missing
+    - Limitations exist for free education package.
