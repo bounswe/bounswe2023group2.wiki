@@ -16,17 +16,17 @@ Another feature of Github, which was useful for organizing team work is the use 
 
 Last but not least, putting all the work on an online tool (which provides flexible and visual elements also) is a must for modern day projects.
 
-## Discord
+### Discord
 
 Issue tracking and Discussion features are not as flexible and quick as any realtime communication tool. But any realtime communication tool has the draw back of introducing information loss and distraction.
 Without neglecting this, we made use of discord and whatsapp for fast communication on details.
 Discord was also the tool for quick communication with our instructors.
 
-## Whatsapp
+### Whatsapp
 
 Mainly used for meeting confirmations and other daily human interactions.
 
-## Lucid charts
+### Lucid charts
 
 After a short trial period on diagrams.net we decided to use lucid for our design work:
 
@@ -36,7 +36,8 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
     - Use case diagram
     - Sequence diagrams
     - Class diagrams
-### Advantages and Disadavantages of Lucid
+
+#### Advantages and Disadavantages of Lucid
 - Advantages
     - Real time collaboration provides real time collaboration.
     - Design templates provided are useful
