@@ -796,7 +796,15 @@ After a short trial period on diagrams.net we decided to use lucid for our desig
     - Limitations exist for free education package.
 
 ### ProjectLibre
-:-)
+
+We used ProjectLibre for project plan.
+- Advantages
+  - Visualization: Gantt charts provide a visual representation of project tasks, timelines, assignees.
+  - Time management: It can be used to manage time.
+- Disadvantages
+  - Complexity: Gantt charts can be complex to create and maintain, especially for large and complex projects. This can be time-consuming and require significant effort.
+  - Limited flexibility: Gantt charts are best suited for projects with well-defined tasks and timelines. They may not be suitable for projects that are more flexible and require frequent changes to the plan.
+  - Windows dependency: The software was not usable by some of us.
 
 # 5. Individual Contribution Reports
 - [Ömer Şahin Albayram - Individual Contribution Report](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Report---Ömer-Şahin-Albayram)
