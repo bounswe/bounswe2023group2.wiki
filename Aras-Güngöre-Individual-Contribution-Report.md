@@ -31,10 +31,6 @@
  
 ### Main contributions: 
 
-- Overall description of my contributions to the project until Milestone. 
-- Provide the links to your work and related issues in your project repository.
-- ...
-
 | Task | Issues | Links |
 | -------- | -------- | -------- |
 | Attended to Meeting 1 | - | [Meeting #1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) |
