@@ -557,7 +557,7 @@ _Account in general:_<br>
 - Filter & Sort \
         <a href="https://user-images.githubusercontent.com/59939304/230743753-a0b6ef22-a352-4e75-91af-06eadcc6af7e.png"><img src="https://user-images.githubusercontent.com/59939304/230743753-a0b6ef22-a352-4e75-91af-06eadcc6af7e.png" width=900></a>
 
-# Use Case Diagrams 
+# Sequence Diagrams
 ![Uses cases for needs - Sequence diagrams (1)](https://user-images.githubusercontent.com/25232403/230995295-ff31bc33-dcf5-4cd5-81b9-5ae457946989.svg)
 
 
