@@ -47,7 +47,7 @@ Link: [Use Cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
 
 - Creating individual report page:
 Issue: [#127](https://github.com/bounswe/bounswe2023group2/issues/127)
-Link: [Here](.)
+Link: [Here](https://github.com/bounswe/bounswe2023group2/wiki/Individual-Report---Mehmet-Emin-İpekdal)
 
 ### Management related significant issues: 
 
