@@ -38,8 +38,8 @@
 | Task | Issues | Links |
 | -------- | -------- | -------- |
 | Attended to Meeting 1 | [#5](https://github.com/bounswe/bounswe2023group2/issues/5) | [Meeting #1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023)) |
-| Created introductory personal wiki page) | # | [personal page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F) |
-| Created research wiki page about React | # | [research page](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F---Research) |
+| Created introductory personal wiki page | # | [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F) |
+| Created research wiki page about React | # | [Ramazan Burak Sarıtaş - Research](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F---Research) |
 | Created and organized labels to be used in issues | # | [Labels](https://github.com/bounswe/bounswe2023group2/labels) |
 | Discussed questions with team members before the meeting with project owner | - | [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) |
 | Attended to meeting with project owner (Meeting 2) | - | [Meeting with project owner](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023)) |
