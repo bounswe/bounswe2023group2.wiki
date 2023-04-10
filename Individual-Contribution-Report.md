@@ -1,6 +1,6 @@
 ### Member:
 
-- Name: Ramazan Burak Sarıtaş
+- Name: Begüm Arslan
 - Group: A2
 
 ### Responsibilities:
