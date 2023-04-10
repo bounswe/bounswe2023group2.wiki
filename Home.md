@@ -21,6 +21,7 @@ We will create a platform that will help to communicate between different source
 ### [Requirements](https://github.com/bounswe/bounswe2023group2/wiki/Requirements)
 ### [Mockups](https://github.com/bounswe/bounswe2023group2/wiki/Mockups)
 ### [Use cases](https://github.com/bounswe/bounswe2023group2/wiki/Use-Cases)
+### [Sequence Diagrams](https://github.com/bounswe/bounswe2023group2/wiki/Sequence-Diagrams)
 
 ## Rules and Management :pushpin:
 ### [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
