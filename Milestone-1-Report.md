@@ -1,5 +1,6 @@
 # CMPE352 Group 2 - Disaster Response Platform
 
+ We are students who are taking the CMPE352 [FUNDAMENTALS OF SOFTWARE ENGINEERING](https://moodle.boun.edu.tr/course/view.php?id=59392). We are <b> Group 2 <b>. Our aim is to create a disaster response  platform that will help to communicate between different sources to respond disasters. While most applications aim to point the area needing to help, by using our app; users will also see actions that are being taken, so that resource allocation will be efficiently done.
 
 ## Contributors
 <table style="table-layout: fixed; width: 100%;">
@@ -103,13 +104,28 @@
 <summary>5. Individual Contribution Reports</summary>
 </details>
 
-
 # 1. Executive Summary
 
-# 2. List and Status of Deliverables
+Our project team has been diligently working on a complex task since the initial meeting. We have utilized various communication channels, including:
+* Weekly face-to-face meetings
+* Urgent online meetings
+* Our Discord channel
+* WhatsApp for quick communication
+* GitHub discussions
+* Issue comments
 
-# 3. Evaluation of Deliverable Status and Impact on Project Plan
-### List and Status of Deliverables ###
+The contentious points of the project have required constant discussion and goal updating.
+
+Upon receiving the task guidelines, we engaged in a series of questions with the project owner to gain a clear understanding of the core idea. However, as we progressed with the development, we found it necessary to continue discussions to finalize the finer details.
+
+To ensure the project's success, we met with experts who have firsthand experience in managing helping organizations in disastrous environments. These meetings proved to be invaluable in directing our goals.
+
+Our team drafted requirements, mockups, scenarios, use case diagrams, class diagrams, and sequence diagrams to better communicate with the project owner. We used milestones to track our progress.
+
+Throughout the project's development, we continuously checked, corrected, and fine-tuned our work to achieve perfection. However, no major changes were made to the project's plans.
+
+Currently, we have finalized our requirements, mockups, scenarios, use case diagrams, class diagrams, and sequence diagrams, with the possibility of fine-tuning them further in the future.
+# 2. List and Status of Deliverables
 |Deliverable Name | Delivery Status | Due Date | Delivery Date | 
 | --- | --- | --- | --- |
 | 1. Project Repository | Delivered | 04.03.2023 | 04.03.2023 |
@@ -118,7 +134,7 @@
 | 4. Project plan, RAM | Delivered | 10.04.2023 | 10.04.2023 |
 | 5. Milestone Report | Delivered | 10.04.2023 | 10.04.2023 |
 
-### Evaluation of the status of deliverables ###
+# 3. Evaluation of Deliverable Status and Impact on Project Plan
 
   1. <b> Project Repository <b>
 Github repository provides us collaborative and asynchronous work area so it is a good tool to use in group work. We have used the repository created by our assistants. Our repository is named bounswe2023group2 , and we are group of 12 people who are taking CMPE352 class. We have used many features of GitHub.
