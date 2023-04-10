@@ -1,4 +1,5 @@
 # Welcome to Group 2
+* [Milestone Report 1](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
 ## Meetings
 * [Meeting Notes #1 - 02/03/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting--1-(02.03.2023))
 * [Meeting Notes #2 - 09/03/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-2-(09.03.2023))
