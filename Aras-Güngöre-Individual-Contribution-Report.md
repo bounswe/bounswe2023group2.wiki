@@ -29,7 +29,7 @@
 | Created Needs in Activities section in Functional Requirements | [#52](https://github.com/bounswe/bounswe2023group2/issues/52) | [Activities](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#123-activities-) |
 | Created Annotation section in Functional Requirements | [#52](https://github.com/bounswe/bounswe2023group2/issues/52) | [Annotation](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#126-annotation-) |
 | Created Privacy section in Non-Functional Requirements | [#71](https://github.com/bounswe/bounswe2023group2/issues/71) | [Privacy](https://github.com/bounswe/bounswe2023group2/wiki/Requirements#22-privacy) |
-| Contributed to issue to list the Use Cases to be used | [#78](https://github.com/bounswe/bounswe2023group2/issues/78) | - |
+| Added Use Cases to the list | [#78](https://github.com/bounswe/bounswe2023group2/issues/78) | - |
 | Created Mockup for Filter and Sort | [#93](https://github.com/bounswe/bounswe2023group2/issues/93) | [Mockup: Filter and Sort](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio) |
 | Added Use Case Diagram for Main Page | [#92](https://github.com/bounswe/bounswe2023group2/issues/92) | [Use Case: Main Page](https://lucid.app/lucidchart/12dfcb9b-df14-4b9f-a228-58b117165a21/edit?invitationId=inv_8a88f82c-9cd0-46dc-a8e0-b570787cd833&page=0_0#) |
 | Added UML Class Diagram for Action | [#104](https://github.com/bounswe/bounswe2023group2/issues/104) | [Class Diagram: Action](https://lucid.app/lucidchart/12dfcb9b-df14-4b9f-a228-58b117165a21/edit?invitationId=inv_8a88f82c-9cd0-46dc-a8e0-b570787cd833&page=8g-MqJXAl9Ll#) | 
