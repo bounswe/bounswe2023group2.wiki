@@ -1,4 +1,4 @@
-Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio)
+Mockups reside in [app.diagrams.net](https://app.diagrams.net/?src=about#Hbounswe%2Fbounswe2023group2%2Fmain%2Fmockups%2FMainOperationsMockup.drawio) and [lucidchart](https://lucid.app/lucidchart/12dfcb9b-df14-4b9f-a228-58b117165a21/edit?invitationId=inv_8a88f82c-9cd0-46dc-a8e0-b570787cd833&page=N9JN61VLqkYY#) 
 <details>
 <summary> Account Features</summary>
         <a href="https://user-images.githubusercontent.com/87999176/230977945-72ea54dc-df36-4653-9e3c-8f8fbce59cd7.png"><img src="https://user-images.githubusercontent.com/87999176/230978331-5121db90-49b3-4f5d-8571-53e2b93e71cb.png" width=800></a>
