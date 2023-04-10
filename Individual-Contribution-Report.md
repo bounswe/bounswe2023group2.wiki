@@ -45,7 +45,3 @@
 - Milestone 1 Individual Contribution Reports: [#123](https://github.com/bounswe/bounswe2023group2/issues/123)
 
 
-### Additional information (optional):
-
-- Further relevant information related to my contributions
-- To be added...
