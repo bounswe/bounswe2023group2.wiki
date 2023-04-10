@@ -859,8 +859,8 @@ Links for use cases are under [use-case label](https://lucid.app/lucidchart/12df
 
 # 8. Project plan, RAM and Communication plan
 
-## Project Plan
+## 8.1. Project Plan
 [DPRfinal.pdf](https://github.com/bounswe/bounswe2023group2/files/11194248/DPRfinal.pdf)
 
-## Ram (Responsibility Assignment Matrix) 
+## 8.2. Ram (Responsibility Assignment Matrix) 
 [Ram.csv](https://docs.google.com/spreadsheets/d/1hAJKIwt60ccEuIfSrUZ7lrlrDHMV2UjS0P4Nl_z38Ys/edit#gid=0)
