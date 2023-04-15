@@ -97,5 +97,14 @@ I have interested in driving 🚗🚗, cooking 🍳 , diving  and nearly all tea
 
 </details>
 
+<details>
+<summary>Week 7</summary>
+
+| Task | Type | Duration | Links |
+| -------- | -------- | -------- | -------- |
+| Attended to Meeting | Meeting | 40 min | [#1](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%239) |
+| Editing meeting notes and Create Issues and Discussions regarding them | Documentation | 80 min | [#2](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%239) |
+</details>
+
 
 
