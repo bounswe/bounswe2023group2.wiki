@@ -44,9 +44,17 @@
 5. We decide to keep RAM (Responsibility Assignment Matrix) for each week. In this way not only its data will be more accurate but also it will promote us to contribute more to this project. 
 6. Each group member should also keep a weekly effort template to follow their weekly contributions more easily.
 7. Some of us have developed or edited something on the project without opening an issue because of their goodwill. From now on, each team member should go on with issues to follow and show their contributions easily both for RAM and DPR on milestone reports.
+8. We decided note takers of meetings should also open issues about decisions on these meetings. They can open issues when editing the meeting notes.
+#### 9. We decided to meet on Tuesday evening to talk about what we have learned and decide which tools we will use on Milestone 2 and who develops which API (they should be useful for our project you can pick them from use-cases or requirements).
 
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
-| Open Discussion About Frameworks |[#1](https://github.com/bounswe/bounswe2023group2/issues/156) | Şahin | 18/04 @ 17.00|
+| LEARNING TOOLS WE WILL USE |  | @EVERYONE | 18/04 @ 17.00|
+| DECIDE WHICH FUNCTION YOU WILL DEVELOP WITH APIs | [#1](https://github.com/bounswe/bounswe2023group2/issues/162) | @EVERYONE | 18/04 @ 17.00|
+| Open Discussion About Frameworks |[#2](https://github.com/bounswe/bounswe2023group2/issues/156) | Şahin | 18/04 @ 17.00|
+| Open Discussion About Tools |[#3](https://github.com/bounswe/bounswe2023group2/issues/160) | Egecan | 18/04 @ 17.00|
+| Open Project |[#4](https://github.com/bounswe/bounswe2023group2/issues/161) | Begüm | 18/04 @ 17.00|
+
+
 
