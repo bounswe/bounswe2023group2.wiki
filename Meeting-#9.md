@@ -22,7 +22,7 @@
 ## Agenda
 1. Reading the milestone 2
 2. Open discussion for tools we will use
-3. 
+3. Weekly RAM
 
 
 ## Meeting Notes (Numbering is done according to the agenda)
