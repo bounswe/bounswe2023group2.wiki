@@ -22,6 +22,7 @@
 ## Agenda
 1. Deciding the backend language and framework
 2. Deciding frontend framework
+3. Discussing APIs
 
 
 
