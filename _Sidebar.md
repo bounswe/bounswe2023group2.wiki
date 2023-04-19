@@ -13,7 +13,7 @@
 * [Meeting Notes #7 - 30/03/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%237-30.03.2023)
 * [Meeting Notes #8 - 06/04/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)
 * [Meeting Notes #9 -15/04/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%239) 
-* [Meeting Notes #10 -19.04.2023](https://github.com/bounswe/bounswe2023group2/wiki)
+* [Meeting Notes #10 -19.04.2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%2310)
 
 </details>
 
