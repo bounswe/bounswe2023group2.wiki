@@ -534,12 +534,41 @@ My biggest challenge was the server crashes. Whenever you miss a requirement or 
   * #### Challenges
 ### 2.8. Mehmet Kuzulugil
   * #### Links to important issues
+      
   * #### The name, route, description of utilized third party URIs
+       - [Twitter API](https://developer.twitter.com/en/docs/twitter-api)
+       - [The route to create tweets is utilized:](https://developer.twitter.com/en/docs/twitter-api/tweets/manage-tweets/api-reference/post-tweets)
+`
+https://api.twitter.com/2/tweets
+`
+       - Posting tweet texts and chaining tweets (using the reply-to parameter) was possible
+
   * #### The name, route, description of the created API functions
+       - Root for route is `/on-twitter`
+       - Functions are: 
+           - `/on-twitter/alive GET`
+Shows that the API is alive and available
+           - `/on-twitter/check GET`
+Checks for the database connection etc. Returns OK or Failed.
+           - `/on-twitter/getPublishedTweets/{eventId} GET`
+Returns the urls of the published tweets about the event described by the eventId
+           - `/on-twitter/publishTweets/{eventId} POST`
+Publish the event summary messages in a tweet chain.
+
   * #### Description of unit tests. You can include code fragments to illustrate.
+
   * #### Sample calls
+`http://localhost:8000/on-twitter/getPublishedTweets/100124`
+
+`http://localhost:8000/on-twitter/publishTweets/100124`
+
   * #### Any other significant work related to this release
+      - Used a nosql database for the first time. It was a short experience, an introduction so to say.
+      - Twitter API has its own problems and troubles. "Free" features are not well defined. My intentions to make use of it in smart ways failed. I had a plan to use the Twitter Spaces (audio chat with transcripting facilitise) as a means of communication with speech to text option. [There is a python project for this by the way](https://github.com/adwisatya/TwitterSpaces2Text)
+
   * #### Challenges
+     - Twitter API itself was a challenge
+
 ### 2.9. Merve Gürbüz
   * #### Links to important issues
   * #### The name, route, description of utilized third party URIs
