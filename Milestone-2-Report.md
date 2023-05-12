@@ -562,7 +562,7 @@ I implemented unit test that returns error from server.
          ]
 
   * #### Sample calls
-    * Request to /aqdata:
+    * Request:
       ```python
        axios.get('http://127.0.0.1:8000/location/')
 
@@ -578,7 +578,7 @@ I implemented unit test that returns error from server.
        ]
 
 
-     * Filter & Sort request to /resources:
+     * Request:
        ```python
         axios.post("/location/insert",json={"items": [{'x_coord': 38.64261790634527, 'y_coord': 37.27661132812501}]})
 
@@ -596,6 +596,13 @@ I implemented unit test that returns error from server.
   * #### Any other significant work related to this release
   * #### Challenges
     * Frontend: Creating map is very crucial for my API. I chose leaflet for it, however it was very challenging. I had to close the server rendering in order to render it on the browser. 
+
+
+   
+
+
+
+
 
 
    
