@@ -372,8 +372,11 @@ I implemented a tweet processor that recognizes address from a given sentence or
 http://ec2-13-49-231-144.eu-north-1.compute.amazonaws.com/word/word. This is the endpoint function I created. This endpoint functions calls hugging face endpoint deprem-ner endpoint 
   * #### Description of unit tests. You can include code fragments to illustrate.
 I implemented unit tests that one checks the behavior of my endpoint in case of missing required fields.
+
 I implemented unit test that simulates the successful behavior.
+
 I implemented unit test that returns error from server.
+
 ### 2.7. Mehmet Emin İpekdal
   * #### Links to important issues
   * #### The name, route, description of utilized third party URIs
