@@ -227,7 +227,31 @@ class TimezoneTests(unittest.TestCase):
       * POST request
         parent:  It contains the Firebase project id
         data has the message with topic, title and body and headers include an authorization token.
-        The api can be used for sending notifications to topic and a client token         
+        The api can be used for sending notifications to topic and a client token
+  * #### The name, route, description of the created API functions
+    * create_subscription
+      * Route: /notifications/subscriptions
+      * Description: This function uses firebase API to subscribe a client to a topic using 
+   client token. Also the subscription is added to database.
+    * unsubscription
+      * Route: /notifications/unsubscribe
+      * Description: This function uses firebase API to unsubscribe a client from a topic using client token. Also the subscription is added to database.
+    * get_subscriptions
+      * Route: /notifications/subscriptions
+      * Description: This function return a list of subscriptions from database.
+    * get_client_info
+      * Route: /notifications/subscriptions/{device_token}
+      * Description: This function return a list of subscriptions of a single client using Instance ID API using device token.
+    * send_notif
+      * Route: /notifications/send_notification_to_one
+      * Description: This function sends a single notification to a device token.
+    * create_event
+      * Route: /notifications/send_notification
+      * Description: This function sends notifications to devices that are subscribed to a 
+     topic.
+    * get_notif
+      * Route: /notifications/send_notification
+      * Description: This function gets notifications that were sent.         
 
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
