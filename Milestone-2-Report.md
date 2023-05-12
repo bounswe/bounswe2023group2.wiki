@@ -283,14 +283,37 @@ I have written 8 tests for the functions that checks if the calls are successful
   * #### Sample calls
   * #### Any other significant work related to this release
   * #### Challenges
-### 2.4. Egecan Serbester
-  * #### Links to important issues
-  * #### The name, route, description of utilized third party URIs
-  * #### The name, route, description of the created API functions
-  * #### Description of unit tests. You can include code fragments to illustrate.
-  * #### Sample calls
-  * #### Any other significant work related to this release
-  * #### Challenges
+### 2.4 Egecan Serbester
+   * #### Links to Important Issues
+    Opening Discussions for Web Service, APIs, Git Actions
+    Note taking in Meeting 9
+    Issue numbers #160, #162, #180
+   * #### The name, route, description of utilized third party URIs
+   Twilio API
+   I post Twilio API twice once for sending SMS to proper phone number (I checked them if it contains +90 for Turkey and has a length 11 like 0532 123 45 67. However because sending an SMS needs verified outgoing taller numbers I also post another method which adds the number to verified outgoing caller numbers. I also post another method, which adds the number to verified outgoing caller numbers. But because my Twilio account is on trial ı couldn't post for them. Here is the response from Twilio:
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/0a87ca63-e2ba-42ea-ba0d-aedc6defff6a">
+<div> </div>
+Therefore to send an SMS I need to add the number to my account manually. It works for my number here is the example:
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/0823e5bf-1f5f-40c2-97a4-6ca71e25bc38">
+<div> </div>
+    #### The name, route, and description of the created API functions
+<div> </div>
+        I create two route posts, and one route gets.
+         On the register page I post exist, pw_not_ok, phone_nut_turkey, and registered
+         I checked if the username already exists in the database, return exists true and if it is true user couldn't register the system.
+        I also check password credentials if it doesn't contain at least 8 characters and the phone number isn't suitable for Turkey user who couldn't register on the system as well.
+        In the login page, I use the post method to check user credentials from the database, if they are okay user can go dummy home page by clicking login.
+       In the dummy home page, I use the get method with the query parameter of the username which is logged in, it goes to an endpoint with the username.
+    #### Description of unit tests
+<div> </div>
+    #### Sample calls
+<div> </div>
+    #### Challenges
+<div> </div>
+We are use MongoDB which we have already decided 3 weeks ago, however some of our friends use Postgre therefore we get error because of this. They say they can handle it which they didn’t. Because of that we are trying to resolve it. I hope we can resolve it, if we can’t to run our code we need to comment out some postgre methods
+
+
 ### 2.5. Halil İbrahim Gürbüz
   * #### Links to important issues
   * #### The name, route, description of utilized third party URIs
