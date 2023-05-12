@@ -313,6 +313,20 @@ I have written 8 tests for the functions that checks if the calls are successful
 `curl --location 'http://127.0.0.1:8000/notifications/subscriptions/dWioFI4G4wdgwQRRuMY1qF:APA91bHToyqltrHEAAErTkEmiIzIYfiXI1lRj8JVSF02hzF4ivGsFJP6jrc2gYJocZBs6sWTfj625rTThKMqQmZH05KZxZdoJ-U0idZFdAmocrkOJrWznMNKYpfjBHyqaYqn2Qq5mik4' \
 --header 'Content-Type: application/json'`
 <img width="162" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/22313a28-3d92-422a-a6e6-c6a398e8c463">
+`const notificationData = {
+            body: event.target.topic.value+" Need in Istanbul",
+            topic: event.target.topic.value,
+            title: "New activity in your subscribed topic: Need-"+ event.target.topic.value
+        };
+        const response = await axios.post(`${process.env.NEXT_PUBLIC_BACKEND_URL}/notifications/send_notification`, JSON.stringify(notificationData), {
+          headers: {
+            'content-type': 'application/json'
+          }
+        });`
+`assert response.json() == {
+        "notification": "test_topic",
+        "message": "Notification is sended"
+    }`
 
   * #### Challenges
    I have had a hard time with Firebase Cloud Messaging API configuration. Also I never had an experience with either APIs, next.js, FastAPI. All were new to me. I got many helps from Merve Gürbüz.
