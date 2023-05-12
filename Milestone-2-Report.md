@@ -96,6 +96,20 @@ We designed this practice app to learn working as a group on github for future r
     * [2.11. Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#211-ramazan-burak-sar%C4%B1ta%C5%9F)
 
 # 1. Executive Summary
+We used FastAPI for the backend and next.js for the front end for our practice app. The API's are picked considering future use. We succesfully deployed our docker on AWS.
+* URL of practice app code and the tag
+* Any information we may need to test your application
+* Instructions for building the application with docker.
+– API URL (the URL should take us to a documented API)
+* Links to meeting notes related to practice app
+* Lessons learned: evaluation of tools and processes utilized to manage the team project.
+  * Visual Studio Code
+  * Github
+  * FastAPI
+    The easiness with documenting API's were notable.
+  * MongoDB and PostgreSQL
+    This was a challenge we faced as a group. We decided on using both after carefull consideration. 
+
 # 2. Member Contributions
 ### 2.1. Aras Güngöre
   * #### Links to important issues
