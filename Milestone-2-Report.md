@@ -330,6 +330,7 @@ GET subsrictions http://127.0.0.1:8000/docs#/notifications/get_client_info_notif
 - https://www.uuidtools.com/api/generate/v4: This API generates a UUID version 4 and returns it. There are other options available but this particular route is the one that I used.
 
 #### The Name, Route, and Description of The Created API Functions
+I used `/addel` for all my endpoints. Following routes adds to `/addel`
 - `/add/resource`: POST with json body: Add resource to the database
 - `/add/need`: POST with json body: Add need to the database
 - `/add/event`: POST with json body: Add event to the database
