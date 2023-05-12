@@ -78,20 +78,20 @@ We designed this practice app to learn working as a group on github for future r
   </tr>
 </table>
 
-* [1. Executive Summary](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#1-executive-summary)
+* [1. Executive Summary](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#1-executive-summary)
 
-* [2. Member Contributions](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#3-evaluation-of-deliverable-status-and-impact-on-project-plan)
-    * [2.1. Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-report#31-project-repository)
-    * [2.2. Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#32-requirements)
-    * [2.3. Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#33-software-design-documents-in-uml)
-    * [2.4. Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#34-project-plan-ram)
-    * [2.5. Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#34-project-plan-ram)
-    * [2.6. Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
-    * [2.7. Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
-    * [2.8. Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
-    * [2.9. Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
-    * [2.10. Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
-    * [2.11. Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report#35-milestone-report)
+* [2. Member Contributions](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#2-member-contributions)
+    * [2.1. Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#21-aras-g%C3%BCng%C3%B6re)
+    * [2.2. Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#22-beg%C3%BCm-arslan)
+    * [2.3. Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#23-cahid-enes-kele%C5%9F)
+    * [2.4. Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#24-egecan-serbester)
+    * [2.5. Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#25-halil-i%CC%87brahim-g%C3%BCrb%C3%BCz)
+    * [2.6. Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#26-hasan-bing%C3%B6lbali)
+    * [2.7. Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#27-mehmet-emin-i%CC%87pekdal)
+    * [2.8. Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#28-mehmet-kuzulugil)
+    * [2.9. Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#29-merve-g%C3%BCrb%C3%BCz)
+    * [2.10. Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#210-%C3%B6mer-%C5%9Fahin-albayram)
+    * [2.11. Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#211-ramazan-burak-sar%C4%B1ta%C5%9F)
 
 # 1. Executive Summary
 # 2. Member Contributions
