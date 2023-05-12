@@ -357,18 +357,25 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
   * #### Challenges
 ### 2.6. Hasan Bingölbali
   * #### Links to important issues
+[Implementing CI/CD](https://github.com/bounswe/bounswe2023group2/issues/170) 
+
+[Deploying postgres](https://github.com/bounswe/bounswe2023group2/issues/223)
   * #### The name, route, description of utilized third party URIs
+I implemented a tweet processor that recognizes address from a given sentence or paragraph
+<img width="1302" alt="Screenshot 2023-05-12 at 23 37 11" src="https://github.com/bounswe/bounswe2023group2/assets/74209102/4b76d0b3-5919-4076-bcd3-272c0abd10e4">
   * #### The name, route, description of the created API functions
+http://ec2-13-49-231-144.eu-north-1.compute.amazonaws.com/word/word. This is the endpoint function I created. This endpoint functions calls hugging face endpoint deprem-ner endpoint 
   * #### Description of unit tests. You can include code fragments to illustrate.
-  * #### Sample calls
-  * #### Any other significant work related to this release
-  * #### Challenges
+I implemented unit tests that one checks the behavior of my endpoint in case of missing required fields.
+I implemented unit test that simulates the successful behavior.
+I implemented unit test that returns error from server.
 ### 2.7. Mehmet Emin İpekdal
   * #### Links to important issues
   * #### The name, route, description of utilized third party URIs
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
+
   * #### Any other significant work related to this release
   * #### Challenges
 ### 2.8. Mehmet Kuzulugil
