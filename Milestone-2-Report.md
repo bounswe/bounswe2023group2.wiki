@@ -230,9 +230,93 @@ We used FastAPI for the backend and next.js for the front end for our practice a
 ### 2.11. Ramazan Burak Sarıtaş
   * #### Links to important issues
   * #### The name, route, description of utilized third party URIs
+    * Name: OpenAQ
+    * Route: https://api.openaq.org/v2/latest?limit=10&page=1&offset=0
+    * Description: The OpenAQ API provides air quality data from various locations around the world. The API is used to fetch the latest measurements, which are then filtered and sorted as per user request.
   * #### The name, route, description of the created API functions
+    * get_measurements
+      * Route: /aqdata
+      * Description: This function uses the OpenAQ API to fetch the latest air quality measurements. It also handles filtering and sorting of these measurements based on the parameters provided.
+    * filter_and_sort_resources_mongo
+      * Route: /resources
+      * Description: This function retrieves resources from the MongoDB collection 'Resources'. It allows filtering and sorting of these resources based on the parameters provided.
+    * create_resource
+      * Route: /resources
+      * Description: This function creates a new resource in the MongoDB 'Resources' collection.
+    * delete_resource
+      * Route: /resources/{resource_id}
+      * Description: This function deletes a specific resource in the MongoDB 'Resources' collection.
+    * clear_resources
+      * Route: /resources/clear
+      * Description: This function deletes all resources in the MongoDB 'Resources' collection.
   * #### Description of unit tests. You can include code fragments to illustrate.
+    * Tests similar to the following were made during the implementation:
+      * ```python
+         def test_get_measurements_success():
+          response = client.get("/aqdata")
+          assert response.status_code == 200
+
+         def test_get_measurements_fail():
+          response = client.get("/aqdata", params={"country": "nonexistent"})
+          assert response.status_code == 404
   * #### Sample calls
+    * Request to /aqdata:
+      ```python
+       curl -X GET "http://localhost:8000/aqdata?country=TR&city=Denizli&sort=desc"
+      
+    * Response:
+        ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+        [
+         {
+           "country": "TR",
+           "city": "Denizli",
+           "measurement": "pm25",
+           "lastUpdated": "2023-04-12T10:30:00Z"
+         },
+         ...
+        ]
+
+     * Filter & Sort request to /resources:
+       ```python
+        curl -X GET "http://localhost:8000/resources?type=book&sort_by=upvotes"
+
+     * Response:
+       ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+         [
+          {
+           "id": "1",
+           "type": "book", # filtered type
+           "location": "Location1",
+           "notes": "Notes1",
+           "updated_at": "2023-04-12T10:30:00Z",
+           "is_active": true,
+           "upvotes": 10,  # sorted field
+           "downvotes": 2,
+           "creator_id": "Creator1",
+           "creation_date": "2023-04-12T10:30:00Z",
+           "condition": "Good",
+           "quantity": 5
+          }, {
+           "id": "3",
+           "type": "book", # filtered type
+           "location": "Location1",
+           "notes": "Notes1",
+           "updated_at": "2023-04-12T10:30:00Z",
+           "is_active": true,
+           "upvotes": 16, # sorted field
+           "downvotes": 2,
+           "creator_id": "Creator7",
+           "creation_date": "2023-04-10T10:30:00Z",
+           "condition": "Good",
+           "quantity": 4
+          }
+          ...
+         ]
+
   * #### Any other significant work related to this release
   * #### Challenges
 
