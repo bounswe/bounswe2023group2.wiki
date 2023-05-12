@@ -473,6 +473,15 @@ Therefore to send an SMS I need to add the number to my account manually. It wor
 <div> </div>
     #### Sample calls
 <div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/d2024126-959e-48e0-8b59-4c36ccf83553">
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/81dd75b5-4413-4663-a08a-a0b6982110dc">
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/c5e188ea-0a79-4d19-8f54-ddae0dcd0a1c">
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/5d13b6c6-b64e-4c7c-a1ab-496dd62fdfde">
+<div> </div>
+<div> </div>
     #### Challenges
 <div> </div>
 We are use MongoDB which we have already decided 3 weeks ago, however some of our friends use Postgre therefore we get error because of this. They say they can handle it which they didn’t. Because of that we are trying to resolve it. I hope we can resolve it, if we can’t to run our code we need to comment out some postgre methods
