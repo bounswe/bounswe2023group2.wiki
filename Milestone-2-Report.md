@@ -498,6 +498,7 @@ I implemented unit test that returns error from server.
   * #### Sample calls
 
 <img width="829" alt="Screenshot 2023-05-12 at 23 46 20" src="https://github.com/bounswe/bounswe2023group2/assets/74209102/88853a97-6802-4037-b7c7-aa0ec92ae53b">
+
   * #### Any other significant work related to this release
   * #### Challenges
 
