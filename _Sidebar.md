@@ -1,5 +1,7 @@
 # Welcome to Group 2
 :pushpin: [Milestone Report 1](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
+:pushpin: [Milestone Report 2](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report)
+
 
 <details>
 <summary>:date: Meetings</summary>
