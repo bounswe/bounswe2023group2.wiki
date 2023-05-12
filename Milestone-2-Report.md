@@ -95,9 +95,16 @@ We designed this practice app to learn working as a group on github for future r
 
 # 1. Executive Summary
 # 2. Member Contributions
-## 2.1. Aras Güngöre
-## 2.1. Aras Güngöre
-## 2.1. Aras Güngöre
-## 2.1. Aras Güngöre
+### 2.1. Aras Güngöre
+### 2.2. Begüm Arslan
+### 2.3. Cahid Enes Keleş
+### 2.4. Egecan Serbester
+### 2.5. Halil İbrahim Gürbüz
+### 2.6. Hasan Bingölbali
+### 2.7. Mehmet Emin İpekdal
+### 2.8. Mehmet Kuzulugil
+### 2.9. Merve Gürbüz
+### 2.10. Ömer Şahin Albayram
+### 2.11. Ramazan Burak Sarıtaş
 
 
