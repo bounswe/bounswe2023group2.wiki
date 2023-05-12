@@ -96,15 +96,92 @@ We designed this practice app to learn working as a group on github for future r
 # 1. Executive Summary
 # 2. Member Contributions
 ### 2.1. Aras Güngöre
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.2. Begüm Arslan
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.3. Cahid Enes Keleş
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.4. Egecan Serbester
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.5. Halil İbrahim Gürbüz
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.6. Hasan Bingölbali
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.7. Mehmet Emin İpekdal
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.8. Mehmet Kuzulugil
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.9. Merve Gürbüz
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.10. Ömer Şahin Albayram
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 ### 2.11. Ramazan Burak Sarıtaş
+  * #### Links to important issues
+  * #### The name, route, description of utilized third party URIs
+  * #### The name, route, description of the created API functions
+  * #### Description of unit tests. You can include code fragments to illustrate.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 
 
