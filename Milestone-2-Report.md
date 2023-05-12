@@ -109,7 +109,7 @@ We used FastAPI for the backend and next.js for the front end for our practice a
     The easiness with documenting API's were notable.
   * MongoDB and PostgreSQL
     This was a challenge we faced as a group. We decided on using both after careful consideration to test them for our purposes. 
-
+``
 
 # 2. Member Contributions
 ### 2.1. Aras Güngöre
@@ -253,8 +253,10 @@ class TimezoneTests(unittest.TestCase):
       * Route: /notifications/send_notification
       * Description: This function gets notifications that were sent.         
 
-  * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
+I have written 8 tests for the functions that checks if the calls are successfull:
+<img width="517" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/ab921969-3695-4281-ab78-b99a0f784768">
+
   * #### Sample calls
   * #### Any other significant work related to this release
   * #### Challenges
