@@ -113,13 +113,20 @@ We used FastAPI for the backend and next.js for the front end for our practice a
 
 # 2. Member Contributions
 ### 2.1. Aras Güngöre
-  * #### Links to important issues
+  #### Links to important issues
+    Issues related to research and documentation: ##162
+           related to practice App: #175 #194
   * #### The name, route, description of utilized third party URIs
+      - TimeZoneDB API
+      - endpoint: http://api.timezonedb.com/v2.1/get-time-zone?key=API_KEY
+      - POST request
+         - Description:
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
   * #### Any other significant work related to this release
   * #### Challenges
+      - Difference in payload between client-side and server-side caused Unprocessable Entity problem which took me a while to find the source of it.
 ### 2.2. Begüm Arslan
   * #### Links to important issues
     Issues related to research and documentation: #164 #162 #160 #199 #195
