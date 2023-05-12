@@ -129,6 +129,21 @@ We used FastAPI for the backend and next.js for the front end for our practice a
              - lng: Longitude of a city. Required if lookup by position method.
              - city: The name of a city. Use asterisk (*) for wildcard search. Required if lookup by city method.
   * #### The name, route, description of the created API functions
+    - get_timezone
+      - Route: /timezone/get_timezone
+      - Description: Convert latitude and longitude data to timezone and date.
+    - list_timezones
+      - Route: /tz_conversion/list_timezones
+      - Description: Retrieve a list of all available timezones from the Timezone DB API.
+    - convert_time
+      - Route: /tz_conversion/convert_time
+      - Description: Convert a given time from one timezone to another.
+    - saved_conversions
+      - Route: /tz_conversion/saved_conversions
+      - Description: Retrieve a list of saved time conversions from the MongoDB database.
+    - delete_conversion
+      - Route: /tz_conversion/delete_conversion
+      - Delete a saved time conversion from the MongoDB database.
   * #### Description of unit tests. You can include code fragments to illustrate.
 ```
 class TimezoneTests(unittest.TestCase):
