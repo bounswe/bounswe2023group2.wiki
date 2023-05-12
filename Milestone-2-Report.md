@@ -355,13 +355,80 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
   * #### Any other significant work related to this release
   * #### Challenges
 ### 2.10. Ömer Şahin Albayram
-  * #### Links to important issues
-  * #### The name, route, description of utilized third party URIs
+  
+* #### Links to important issues
+    * [#225](https://github.com/bounswe/bounswe2023group2/issues/225), [#188](https://github.com/bounswe/bounswe2023group2/issues/188), [#226](https://github.com/bounswe/bounswe2023group2/issues/226)
+ 
   * #### The name, route, description of the created API functions
+    * get_coord
+      * Route: /location
+      * Description: This function collects coordinate values from MongoDB collection and responses it.
+    * insert_coord
+      * Route: /location/insert
+      * Description: This function retrieves new markers and adds it to MongoDB.
+
   * #### Description of unit tests. You can include code fragments to illustrate.
+    * Tests similar to the following were made during the implementation:
+      * ```python
+        def test_locations_fetch():
+        response = client.get("/location/")
+        assert response.status_code == 200
+        assert response.json() == [
+           {'username': 'ali', 'x_coord': 37.08328368718349, 'y_coord': 36.83810055490806},
+           {'username': 'kemal', 'x_coord': 38.934396015417725, 'y_coord': 38.32618261611021},
+           {'username': 'ayşe', 'x_coord': 39.915131681651594, 'y_coord': 37.35510170315383}
+            ]
+
+
+        def test_locations_insert():
+        response = client.post("/location/insert",json={"items": [{'x_coord': 38.64261790634527, 'y_coord': 37.27661132812501}]})
+        assert response.status_code == 200
+        assert response.json() == [
+            {'x_coord': '38.64261790634527', 'y_coord': '37.27661132812501'}
+         ]
+
   * #### Sample calls
+    * Request to /aqdata:
+      ```python
+       axios.get('http://127.0.0.1:8000/location/')
+
+      
+    * Response:
+        ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+        [
+       {'username': 'ali', 'x_coord': 37.08328368718349, 'y_coord': 36.83810055490806},
+       {'username': 'kemal', 'x_coord': 38.934396015417725, 'y_coord': 38.32618261611021},
+       {'username': 'ayşe', 'x_coord': 39.915131681651594, 'y_coord': 37.35510170315383}
+       ]
+
+
+     * Filter & Sort request to /resources:
+       ```python
+        axios.post("/location/insert",json={"items": [{'x_coord': 38.64261790634527, 'y_coord': 37.27661132812501}]})
+
+
+     * Response:
+       ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+       [
+       {'x_coord': '38.64261790634527', 'y_coord': '37.27661132812501'}
+       ]
+
+         
+
   * #### Any other significant work related to this release
   * #### Challenges
+    * Frontend: Creating map is very crucial for my API. I chose leaflet for it, however it was very challenging. I had to close the server rendering in order to render it on the browser. 
+
+
+   
+
+
+
+
 ### 2.11. Ramazan Burak Sarıtaş
   * #### Links to important issues
     * [#208](https://github.com/bounswe/bounswe2023group2/issues/208), [#210](https://github.com/bounswe/bounswe2023group2/issues/210), [#220](https://github.com/bounswe/bounswe2023group2/issues/220)
