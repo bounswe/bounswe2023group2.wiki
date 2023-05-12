@@ -146,7 +146,7 @@ We used FastAPI for the backend and next.js for the front end for our practice a
       - Delete a saved time conversion from the MongoDB database.
   * #### Description of unit tests. You can include code fragments to illustrate.
 I have written 5 unit tests, one for each API function.
-```
+```python
 class TimezoneTests(unittest.TestCase):
     def test_get_timezone(self):
         r = requests.post(f'http://0.0.0.0:8000{api_prefix}/timezone/get_timezone', json={
@@ -205,7 +205,7 @@ class TimezoneTests(unittest.TestCase):
         assert response.status_code == expected_status_code
 ```
   * #### Sample calls
-```
+```python
 import requests
 
 uri = 'http://127.0.0.1:8000'
@@ -225,7 +225,7 @@ Headers: {'date': 'Fri, 12 May 2023 20:37:25 GMT', 'server': 'uvicorn', 'content
 Status Code: 200
 Json: {'timezone': 'America/Anchorage', 'date': '2023-05-12 12:37:23'}
 ```
-```
+```python
 # GET Request Example
 response = requests.get(uri + '/tz_conversion/list_timezones')
 
