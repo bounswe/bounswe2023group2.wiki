@@ -115,7 +115,7 @@ We used FastAPI for the backend and next.js for the front end for our practice a
 ### 2.1. Aras Güngöre
   * #### Links to important issues
       - Issues related to research and documentation: ##162
-      - Issues related to practice App: #175 #194
+      - Issues related to practice App: #175 #194 #227
   * #### The name, route, description of utilized third party URIs
       - TimeZoneDB API
       - endpoint: http://api.timezonedb.com/v2.1/get-time-zone?key=API_KEY
