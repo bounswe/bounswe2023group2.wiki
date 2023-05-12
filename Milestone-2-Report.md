@@ -504,6 +504,29 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
+```python
+# Request
+?reporter=John%20Doe&activity=NEED352&reason=Spam&details=same%20need%20sent%20over%20and%20over
+
+# Response
+{
+  "_status_code": 202,
+  "_body": "",
+  "_headers": {
+    "Server": "nginx",
+    "Date": "Fri, 12 May 2023 22:18:56 GMT",
+    "Content-Length": "0",
+    "Connection": "close",
+    "X-Message-Id": "f_EHbqtoQ9qOny9heZX8sQ",
+    "Access-Control-Allow-Origin": "https://sendgrid.api-docs.io",
+    "Access-Control-Allow-Methods": "POST",
+    "Access-Control-Allow-Headers": "Authorization, Content-Type, On-behalf-of, x-sg-elas-acl",
+    "Access-Control-Max-Age": "600",
+    "X-No-CORS-Reason": "https://sendgrid.com/docs/Classroom/Basics/API/cors.html",
+    "Strict-Transport-Security": "max-age=600; includeSubDomains"
+  }
+}
+```
   * #### Any other significant work related to this release
   * #### Challenges
 	- I wasted a lot of time looking for an unused api suitable for the project. I tried Wikidata and GoogleMaps apis but I couldn't get the result I wanted.
