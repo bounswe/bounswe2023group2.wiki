@@ -113,9 +113,9 @@ We used FastAPI for the backend and next.js for the front end for our practice a
 
 # 2. Member Contributions
 ### 2.1. Aras Güngöre
-  #### Links to important issues
-    Issues related to research and documentation: ##162
-           related to practice App: #175 #194
+  * #### Links to important issues
+      - Issues related to research and documentation: ##162
+      - Issues related to practice App: #175 #194
   * #### The name, route, description of utilized third party URIs
       - TimeZoneDB API
       - endpoint: http://api.timezonedb.com/v2.1/get-time-zone?key=API_KEY
@@ -130,6 +130,64 @@ We used FastAPI for the backend and next.js for the front end for our practice a
              - city: The name of a city. Use asterisk (*) for wildcard search. Required if lookup by city method.
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
+```
+class TimezoneTests(unittest.TestCase):
+    def test_get_timezone(self):
+        r = requests.post(f'http://0.0.0.0:8000{api_prefix}/timezone/get_timezone', json={
+            "latitude": "122",
+            "longitude": "232",
+        })
+        self.assertEqual(r.status_code, 200)
+
+    @pytest.mark.parametrize(
+        "expected_status_code",
+        [(200)],
+    )
+    def test_list_timezones(expected_status_code):
+        client = TestClient(app)
+        response = client.get("/tz_conversion/list_timezones")
+        assert response.status_code == expected_status_code
+
+
+    @pytest.mark.parametrize(
+        "time, from_tz, to_tz, expected_status_code",
+        [
+            ("2023-05-12 15:00:00", "America/New_York", "Europe/London", 200),
+            ("2023-05-12 15:00:00", "Invalid timezone", "Europe/London", 400),
+            ("2023-05-12 15:00:00", "America/New_York", "Invalid timezone", 400),
+            ("2023-05-12T15:00:00", "America/New_York", "Europe/London", 400),
+        ],
+    )
+    def test_convert_time(time, from_tz, to_tz, expected_status_code):
+        client = TestClient(app)
+        response = client.post(
+            "/tz_conversion/convert_time", json={"time": time, "from_tz": from_tz, "to_tz": to_tz}
+        )
+        assert response.status_code == expected_status_code
+
+
+    @pytest.mark.parametrize(
+        "expected_status_code",
+        [(200)],
+    )
+    def test_get_saved_conversions(expected_status_code):
+        client = TestClient(app)
+        response = client.get("/tz_conversion/saved_conversions")
+        assert response.status_code == expected_status_code
+
+
+    @pytest.mark.parametrize(
+        "conversion_name, expected_status_code",
+        [
+            ("Invalid name", 404),
+        ],
+    )
+    def test_delete_conversion(conversion_name, expected_status_code):
+        client = TestClient(app)
+        response = client.post("/tz_conversion/delete_conversion",
+                            json={"conversion_name": conversion_name})
+        assert response.status_code == expected_status_code
+```
   * #### Sample calls
   * #### Any other significant work related to this release
   * #### Challenges
