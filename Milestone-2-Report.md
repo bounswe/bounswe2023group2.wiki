@@ -325,5 +325,9 @@ We used FastAPI for the backend and next.js for the front end for our practice a
 
   * #### Any other significant work related to this release
   * #### Challenges
+    * Connecting to Server: One of the initial challenges was to establish a connection to the server. This process involved understanding how to configure the server correctly and working with different settings and configurations. It was a new experience for me and took a considerable amount of time and effort.
+    * API Implementation: The implementation of the API backend was another significant challenge. Understanding how to correctly use FastAPI, work with MongoDB, and manipulate data according to the requirements was not straightforward for me personally.
+Despite these challenges, with the collaborative effort and support from my team members, especially Egecan and Merve, I was able to overcome them. Their guidance was instrumental in understanding the concepts and executing the tasks effectively.
+    * Frontend: Unfortunately, due to time constraints and the complexity of the tasks, I was unable to complete the frontend for this release. This is an area I aim to focus on and improve in future projects.
 
 
