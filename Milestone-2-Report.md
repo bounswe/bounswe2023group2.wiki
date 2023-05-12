@@ -155,8 +155,7 @@ We used FastAPI for the backend and next.js for the front end for our practice a
       * POST request
         parent:  It contains the Firebase project id
         data has the message with topic, title and body and headers include an authorization token.
-        The api can be used for 
-         
+        The api can be used for sending notifications to topic and a client token         
 
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
