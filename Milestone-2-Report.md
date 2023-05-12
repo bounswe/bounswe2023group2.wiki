@@ -78,6 +78,8 @@ We designed this practice app to learn working as a group on github for future r
   </tr>
 </table>
 
+# Table of Contents
+
 * [1. Executive Summary](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#1-executive-summary)
 
 * [2. Member Contributions](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report#2-member-contributions)
