@@ -145,6 +145,7 @@ We used FastAPI for the backend and next.js for the front end for our practice a
       - Route: /tz_conversion/delete_conversion
       - Delete a saved time conversion from the MongoDB database.
   * #### Description of unit tests. You can include code fragments to illustrate.
+I have written 5 unit tests, one for each API function.
 ```
 class TimezoneTests(unittest.TestCase):
     def test_get_timezone(self):
@@ -239,7 +240,7 @@ Json: ['Africa/Abidjan', 'Africa/Accra', 'Africa/Addis_Ababa', 'Africa/Algiers',
 ```
   * #### Any other significant work related to this release
   ![Screenshot_1](https://github.com/bounswe/bounswe2023group2/assets/59939304/3da73276-89bd-4618-84f6-0019c119f61b)
-     I have created a frontend web app so when I enter a location in latitude and longitude, it displays the current time and time zone along with its respective location on the map.
+     I have developed a web app so when I enter a location in latitude and longitude, it displays the current time and time zone along with its respective location on the map.
   * #### Challenges
       - I initially wanted to use Google Maps Directions API for getting directions to a disaster area, however it was too difficult to implement so I switched to a more simple TimeZoneDB API.
       - Difference in payload between client-side and server-side caused Unprocessable Entity problem which took me a while to find the source of it.
