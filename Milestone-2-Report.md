@@ -314,6 +314,8 @@ I have written 8 tests for the functions that checks if the calls are successful
 --header 'Content-Type: application/json'`
 <img width="162" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/22313a28-3d92-422a-a6e6-c6a398e8c463">
 
+  * #### Challenges
+   I have had a hard time with Firebase Cloud Messaging API configuration. Also I never had an experience with either APIs, next.js, FastAPI. All were new to me. I got many helps from Merve Gürbüz.
   * #### Any other significant work related to this release
   * #### Challenges
 ### 2.3 Cahid Enes Keleş
