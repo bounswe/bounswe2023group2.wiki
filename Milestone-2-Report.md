@@ -503,7 +503,9 @@ I implemented unit test that returns error from server.
 <img width="829" alt="Screenshot 2023-05-12 at 23 46 20" src="https://github.com/bounswe/bounswe2023group2/assets/74209102/88853a97-6802-4037-b7c7-aa0ec92ae53b">
 
   * #### Any other significant work related to this release
+I really worked hard to install our fastapi server to aws. However, I also made the code modular for my teammates to work comfortably on their local pc. I also set-up ci/cd for immediate deployment and it worked without problem.
   * #### Challenges
+My biggest challenge was the server crashes. Whenever you miss a requirement or change the credentials of db connection the system would not respond. We couldn't communicate well through the end of semester and lack of communication ended up with some argue. However our end server functions well and I learned a lot about docker. Especially to debug-logging and managing overall server and security management.
 
 ### 2.7. Mehmet Emin İpekdal
   * #### Links to important issues
