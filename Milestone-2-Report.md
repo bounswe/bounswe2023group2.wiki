@@ -312,6 +312,8 @@ I have written 8 tests for the functions that checks if the calls are successful
   * #### Sample calls
 `curl --location 'http://127.0.0.1:8000/notifications/subscriptions/dWioFI4G4wdgwQRRuMY1qF:APA91bHToyqltrHEAAErTkEmiIzIYfiXI1lRj8JVSF02hzF4ivGsFJP6jrc2gYJocZBs6sWTfj625rTThKMqQmZH05KZxZdoJ-U0idZFdAmocrkOJrWznMNKYpfjBHyqaYqn2Qq5mik4' \
 --header 'Content-Type: application/json'`
+<img width="162" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/22313a28-3d92-422a-a6e6-c6a398e8c463">
+
   * #### Any other significant work related to this release
   * #### Challenges
 ### 2.3 Cahid Enes Keleş
