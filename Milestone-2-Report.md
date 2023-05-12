@@ -527,6 +527,10 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
   }
 }
 ```
+
+![Screenshot 2023-05-13 at 01 19 15](https://github.com/bounswe/bounswe2023group2/assets/12631296/6f9bf9ef-52f9-4007-95ce-d0c75bcce16a)
+
+
   * #### Any other significant work related to this release
 	- I tried to add the generated report to the database as well as sending an e-mail, but I could not solve the problem.
   * #### Challenges
