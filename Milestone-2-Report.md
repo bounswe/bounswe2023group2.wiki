@@ -242,7 +242,7 @@ We used FastAPI for the backend and next.js for the front end for our practice a
   * #### Challenges
 ### 2.11. Ramazan Burak Sarıtaş
   * #### Links to important issues
-    * #208, #210, #220
+    * [#208](https://github.com/bounswe/bounswe2023group2/issues/208), [#210](https://github.com/bounswe/bounswe2023group2/issues/210), [#220](https://github.com/bounswe/bounswe2023group2/issues/220)
   * #### The name, route, description of utilized third party URIs
     * Name: OpenAQ
     * Route: https://api.openaq.org/v2/latest?limit=10&page=1&offset=0
