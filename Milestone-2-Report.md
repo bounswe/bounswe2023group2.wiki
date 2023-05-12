@@ -376,6 +376,9 @@ I implemented unit tests that one checks the behavior of my endpoint in case of 
 I implemented unit test that simulates the successful behavior.
 
 I implemented unit test that returns error from server.
+  * #### Sample calls
+  * #### Any other significant work related to this release
+  * #### Challenges
 
 ### 2.7. Mehmet Emin İpekdal
   * #### Links to important issues
