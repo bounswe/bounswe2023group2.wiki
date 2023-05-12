@@ -528,6 +528,7 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 }
 ```
   * #### Any other significant work related to this release
+	- I tried to add the generated report to the database as well as sending an e-mail, but I could not solve the problem.
   * #### Challenges
 	- I wasted a lot of time looking for an unused api suitable for the project. I tried Wikidata and GoogleMaps apis but I couldn't get the result I wanted.
 	- Since I lost a lot of time in choosing the api, there is not enough time left for the backend and frontend part. Honestly, this part was more difficult than I thought. I had a hard time in the project as I have not used NextJS and MongoDb before.
