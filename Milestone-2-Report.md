@@ -120,7 +120,14 @@ We used FastAPI for the backend and next.js for the front end for our practice a
       - TimeZoneDB API
       - endpoint: http://api.timezonedb.com/v2.1/get-time-zone?key=API_KEY
       - POST request
-         - Description:
+         - Description: Get local time of a city by its name, time zone, latitude & longtiude, or IP address.
+           - Parameters:
+             - key: Your unique API key you get after register your account.
+             - by: The method of lookup
+             - zone: A time zone abbreviation or time zone name. Required if lookup by zone method.
+             - lat: Latitude of a city. Required if lookup by position method.
+             - lng: Longitude of a city. Required if lookup by position method.
+             - city: The name of a city. Use asterisk (*) for wildcard search. Required if lookup by city method.
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
