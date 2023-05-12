@@ -108,7 +108,8 @@ We used FastAPI for the backend and next.js for the front end for our practice a
   * FastAPI
     The easiness with documenting API's were notable.
   * MongoDB and PostgreSQL
-    This was a challenge we faced as a group. We decided on using both after carefull consideration. 
+    This was a challenge we faced as a group. We decided on using both after careful consideration to test them for our purposes. 
+
 
 # 2. Member Contributions
 ### 2.1. Aras Güngöre
@@ -121,7 +122,42 @@ We used FastAPI for the backend and next.js for the front end for our practice a
   * #### Challenges
 ### 2.2. Begüm Arslan
   * #### Links to important issues
+    Issues related to research and documentation: #164 #162 #160 #199 #195
+           related to practice App:  #213 #197 #190 #187 #181 #171 
   * #### The name, route, description of utilized third party URIs
+      * Instance ID API
+      * endpoint: https://iid.googleapis.com/iid/info/IID_TOKEN
+      * GET request
+         * Description:
+            * Authorization: key=YOUR_API_KEY. Set this parameter in the header.
+            *[optional] boolean details: set this query parameter to true to get FCM or 
+             GCM topic subscription information (if any) associated with this token. 
+            When not specified, defaults to false.
+            On success the call returns HTTP status 200 and a JSON object containing:
+             * application - package name associated with the token.
+             * authorizedEntity - projectId authorized to send to the token.
+             * applicationVersion - version of the application.
+             * appSigner - sha1 fingerprint for the signature applied to the package. 
+             * Indicates which party signed the app; for example,Play Store.
+             * platform - returns ANDROID, IOS, or CHROME to indicate the device 
+              platform to which the token belongs.
+             If the details flag is set:
+             * rel - relations associated with the token. For example, a list of topic 
+             subscriptions.
+           I used the API for retriveving topics subscribed for client tokens to show 
+            it on notifications page.
+      * endpoint: https://iid.googleapis.com/iid/v1/IID_TOKEN/rel/topics/TOPIC_NAME
+      * POST request
+         Works similarly for subscribing a topic. I used the functions for the usage of 
+      this API: `messaging.subscribe_to_topic(subscription.token, subscription.topic)`
+      * Firebase Cloud Messaging API
+      * Endpoint https://fcm.googleapis.com/v1/{parent=projects/*}/messages:send
+      * POST request
+        parent:  It contains the Firebase project id
+        data has the message with topic, title and body and headers include an authorization token.
+        The api can be used for 
+         
+
   * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
