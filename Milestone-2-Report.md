@@ -488,13 +488,27 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 
 
 ### 2.5. Halil İbrahim Gürbüz
+
   * #### Links to important issues
+	- Issue [#162](https://github.com/bounswe/bounswe2023group2/issues/162)
+	- Issue [#216](https://github.com/bounswe/bounswe2023group2/issues/216)
   * #### The name, route, description of utilized third party URIs
+	- Name: SendGrid API
+	- Route: https://api.sendgrid.com/v3/mail/send
+	- Description: SendGrid's web API allows our customers to pull information about their email program without having to actually log on to SendGrid.com. 
+
   * #### The name, route, description of the created API functions
+	- Name: EmailReport
+	- Route: /emailreport
+	- Description: This function collects data from report form and sends an email about the report to the admin 
+
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
   * #### Any other significant work related to this release
   * #### Challenges
+	- I wasted a lot of time looking for an unused api suitable for the project. I tried Wikidata and GoogleMaps apis but I couldn't get the result I wanted.
+	- Since I lost a lot of time in choosing the api, there is not enough time left for the backend and frontend part. Honestly, this part was more difficult than I thought. I had a hard time in the project as I have not used NextJS and MongoDb before.
+	- My teammates, especially Egecan and Merve, helped me when I got stuck. Even though I couldn't finish it on time, I learned a lot of new things.
 ### 2.6. Hasan Bingölbali
   * #### Links to important issues
 [Implementing CI/CD](https://github.com/bounswe/bounswe2023group2/issues/170) 
