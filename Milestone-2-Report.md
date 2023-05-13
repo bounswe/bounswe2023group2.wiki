@@ -374,9 +374,10 @@ I have written 8 tests for the functions that checks if the calls are successful
         content-type: application/json
         ['Driver', 'Food']
   * #### Challenges
-   I have had a hard time with Firebase Cloud Messaging API configuration. Also I never had an experience with either APIs, next.js, FastAPI. All were new to me. I got many helps from Merve Gürbüz.
+   I have had a hard time with Firebase Cloud Messaging API configuration. I had to find a way to get Bearer token that expires in a short time. I used many secret keys and tokens, which caused some trouble to my group members:) Also I never had an experience with APIs, FastAPI and next.js. For all of those things I got many help from Merve Gürbüz. Also Firebase needs HTTPS connection for sending notification and others, I used ngrok for test purposes. I also had a hard time with git, but I feel more confident at resolving merge conflicts now. The most stressfull part was about database choice, it was decided to use NoSQL on the meeting but later on we decided on using both because it was asked. But on the implementation side it caused problems. I think it should be a good lesson that we should always follow the meetings, And if you are not confident about something and wont take responsibility, please trust other's opinion.
   * #### Any other significant work related to this release
-  * #### Challenges
+  I tried to find APIs and resources for others to learn. Mainly focused on my individual work due to lack of knowledge. 
+
 ### 2.3 Cahid Enes Keleş
 #### Links to Important Issues and Wikis
 - Issue [#165](https://github.com/bounswe/bounswe2023group2/issues/165)
