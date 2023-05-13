@@ -310,11 +310,69 @@ I have written 8 tests for the functions that checks if the calls are successful
 <img width="517" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/ab921969-3695-4281-ab78-b99a0f784768">
 
   * #### Sample calls
-`curl --location 'http://127.0.0.1:8000/notifications/subscriptions/dWioFI4G4wdgwQRRuMY1qF:APA91bHToyqltrHEAAErTkEmiIzIYfiXI1lRj8JVSF02hzF4ivGsFJP6jrc2gYJocZBs6sWTfj625rTThKMqQmZH05KZxZdoJ-U0idZFdAmocrkOJrWznMNKYpfjBHyqaYqn2Qq5mik4' \
---header 'Content-Type: application/json'`
-<img width="162" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/22313a28-3d92-422a-a6e6-c6a398e8c463">
-GET subsrictions http://127.0.0.1:8000/docs#/notifications/get_client_info_notifications_subscriptions__device_token__get
+    * Request:
+      ```python
+       axios.post(`${process.env.NEXT_PUBLIC_BACKEND_URL}/notifications/send_notification`, JSON.stringify(notificationData), {
+          headers: {
+            'content-type': 'application/json'
+          }
+        });
 
+      
+    * Response:
+        ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+        [
+            {notification: 'Driver Need in Istanbul', message: 'Notification is sended'}
+        ]
+    * Request:
+      ```python
+       axios.post(`${process.env.NEXT_PUBLIC_BACKEND_URL}/notifications/subscriptions`, JSON.stringify(subscriptionData), {
+        headers: {
+          'content-type': 'application/json'
+        }
+        });
+
+      
+    * Response:
+        ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+        [
+          {success_count: 1, message: 'Tokens were subscribed successfully'}
+         ]
+    * Request:
+      ```python
+       axios.post(`${process.env.NEXT_PUBLIC_BACKEND_URL}/notifications/unsubscribe`, JSON.stringify(subscriptionData), {
+
+          headers: {
+            'content-type': 'application/json'
+          }
+        });
+
+      
+    * Response:
+        ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+        [ 
+          {success_count: 1, message: 'Tokens were unsubscribed successfully'}
+        ]  
+    * Request:
+      ```python
+      axios.get(`${process.env.NEXT_PUBLIC_BACKEND_URL}/notifications/subscriptions/${token}`, {
+      headers: {
+        'content-type': 'application/json'
+      }
+      });
+
+      
+    * Response:
+        ```python
+        HTTP/1.1 200 OK
+        content-type: application/json
+        ['Driver', 'Food']
   * #### Challenges
    I have had a hard time with Firebase Cloud Messaging API configuration. Also I never had an experience with either APIs, next.js, FastAPI. All were new to me. I got many helps from Merve Gürbüz.
   * #### Any other significant work related to this release
