@@ -272,14 +272,14 @@ Json: ['Africa/Abidjan', 'Africa/Accra', 'Africa/Addis_Ababa', 'Africa/Algiers',
             it on notifications page.
       * endpoint: https://iid.googleapis.com/iid/v1/IID_TOKEN/rel/topics/TOPIC_NAME
       * POST request
-         Works similarly for subscribing a topic. I used the functions for the usage of 
+         * Works similarly for subscribing a topic. I used the functions for the usage of 
       this API: `messaging.subscribe_to_topic(subscription.token, subscription.topic)`
       * Firebase Cloud Messaging API
       * Endpoint https://fcm.googleapis.com/v1/{parent=projects/*}/messages:send
       * POST request
-        parent:  It contains the Firebase project id
-        data has the message with topic, title and body and headers include an authorization token.
-        The api can be used for sending notifications to topic and a client token
+        * parent:  It contains the Firebase project id
+        * data has the message with topic, title and body and headers include an authorization token.
+        * The api can be used for sending notifications to topic and a client token
   * #### The name, route, description of the created API functions
     * create_subscription
       * Route: /notifications/subscriptions
