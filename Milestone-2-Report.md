@@ -557,41 +557,84 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 	- Description: SendGrid's web API allows our customers to pull information about their email program without having to actually log on to SendGrid.com. 
 
   * #### The name, route, description of the created API functions
-	- Name: EmailReport
+
+	Name: emailreport / POST
 	- Route: /emailreport
-	- Description: This function collects data from report form and sends an email about the report to the admin 
+	- Description: This function collects data from report form and sends an email about the report to the admin.
+
+	Name: add_admin / POST (*)
+	- Route: /emailreport/add_admin
+	- Description: This function adds an admin with given email address to the database.
+
+	Name: get_admin / GET (*)
+	- Route: /emailreport/get_admin
+	- Description: This function retrieve the admin's user information from the database.
 
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
 ```python
+- emailreport
+
 # Request
-?reporter=John%20Doe&activity=NEED352&reason=Spam&details=same%20need%20sent%20over%20and%20over
+/emailreport
+{
+  "reporter": "John Doe",
+  "activity": "NEED352",
+  "reason": "Spam",
+  "details": "Same need sent over and over"
+}
 
 # Response
 {
-  "_status_code": 202,
-  "_body": "",
-  "_headers": {
-    "Server": "nginx",
-    "Date": "Fri, 12 May 2023 22:18:56 GMT",
-    "Content-Length": "0",
-    "Connection": "close",
-    "X-Message-Id": "f_EHbqtoQ9qOny9heZX8sQ",
-    "Access-Control-Allow-Origin": "https://sendgrid.api-docs.io",
-    "Access-Control-Allow-Methods": "POST",
-    "Access-Control-Allow-Headers": "Authorization, Content-Type, On-behalf-of, x-sg-elas-acl",
-    "Access-Control-Max-Age": "600",
-    "X-No-CORS-Reason": "https://sendgrid.com/docs/Classroom/Basics/API/cors.html",
-    "Strict-Transport-Security": "max-age=600; includeSubDomains"
-  }
+  "reporter": "John Doe",
+  "activity": "NEED352",
+  "reason": "Spam",
+  "details": "Same need sent over and over"
 }
 ```
 
-![Screenshot 2023-05-13 at 01 19 15](https://github.com/bounswe/bounswe2023group2/assets/12631296/6f9bf9ef-52f9-4007-95ce-d0c75bcce16a)
 
+```python
+- add_admin (*)
+
+# Request
+/emailreport/add_admin
+{
+  "email": "john@doe.com"
+}
+
+# Response
+{
+  "username": "admin4report",
+  "first_name": "admin",
+  "last_name": "istrator",
+  "email": "john@doe.com",
+  "phone_number": "+905554443322"
+}
+```
+
+```python
+- get_admin (*)
+
+# Request
+/emailreport/get_admin
+
+# Response
+{
+  "username": "admin4report",
+  "first_name": "admin",
+  "last_name": "istrator",
+  "email": "john@doe.com",
+  "phone_number": "+905554443322"
+}
+```
+
+![email_report_ui_ss](https://github.com/bounswe/bounswe2023group2/assets/12631296/064531de-7826-49bd-a9ce-a47f31e8851c)
+![email_report_ss](https://github.com/bounswe/bounswe2023group2/assets/12631296/f69eb9f3-7fa4-4392-88df-e08854cf6e53)
 
   * #### Any other significant work related to this release
 	- I tried to add the generated report to the database as well as sending an e-mail, but I could not solve the problem.
+	- (*) I added these parts later.
   * #### Challenges
 	- I wasted a lot of time looking for an unused api suitable for the project. I tried Wikidata and GoogleMaps apis but I couldn't get the result I wanted.
 	- Since I lost a lot of time in choosing the api, there is not enough time left for the backend and frontend part. Honestly, this part was more difficult than I thought. I had a hard time in the project as I have not used NextJS and MongoDb before.
