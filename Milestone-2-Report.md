@@ -717,18 +717,35 @@ Publish the event summary messages in a tweet chain.
      - (adding example unit tests )[https://github.com/bounswe/bounswe2023group2/issues/212]
      - (adding readmes and creating base project)[https://github.com/bounswe/bounswe2023group2/issues/191]
   * #### The name, route, description of utilized third party URIs
-     * /news GET
+  * News API 
+    * endpoint: https://newsapi.org/v2/everything?
+    * GET request
+       * Description:
+          * Authorization: key=YOUR_API_KEY. Set this parameter in the header.
+          * Query Parameters: I have used q, sortBy and language query parameters and send them to my external API to retrieve data according to request
+      This API help me to get hotline news from many sources by just one API.
+
+  * #### The name, route, description of the created API functions
+    * /news GET
       * Route: /news/?subject={}&language={}&sortBy={}
       * Description: This function fetches the data from newsAPI
     * /news/create  POST
       * Route: /news/create
       * Description: This function inserts the data on MongoDB .
 
-  * #### The name, route, description of the created API functions
   * #### Description of unit tests. You can include code fragments to illustrate.
+  
   * #### Sample calls
+    - curl GET https://practice-app.online/api/news/?subject=erdogan&sortBy=relevance&language=en
+      - If OK:
+        - {"message": "This is news", "payload": news.json()} 
+      - IF NOTOK:
+        -  {"message": "Error occurred", statusCode:500} 
+    - curl -d '{"title":"Some great things", "description":"lorem ipsum dolor sit amed", "subject":"BOUN", "language":"tr", "URL":"https://cmpe.boun.edu.tr"}' -H 'Content-Type: application/json' https://practice-app.online/api/news/create
   * #### Any other significant work related to this release
+    * I was  experienced on frontend, backend and devops earlier, so I took responsibility on creating basic structure of practice and write readmes for both of them.I helped my team members as far as I can. I wrote the sample API endpoints for others to see an example. I implemented MONGODB connection and schemas under the folder database. Some people from team did not follow the decisions we made in meetings, and when we warn them about they just ignored it. It created many conflicts not just in the server but also in our own local environments. I had to write all dockerfiles and docker-compose file again. Begum's external API firebase doesnot accept http requests so I bought a domain and configure the DNS settings in Cloudflare. I dockerized NGINX as a proxy due to CORS problem.
   * #### Challenges
+    * Finding an external API that is both free and related to our project was a bit challenging. I prioritize to write samples for my team mates so I generally did my own work late. We had decided to use Next.js and fastAPI for like a month ago but some decided to do whatever they like. So it took lots of my time to solve this problem. Moreover One of my teammate was so rude that he did not even accept the wrong that he made and continue doing that again again. He asked for everyone to change their APIs since he cannot help in deployment. So I had to start again and write the dockerfiles. I learnt how to use Cloudflare, NGINX and configure proxies.
 ### 2.10. Ömer Şahin Albayram
   
 * #### Links to important issues
