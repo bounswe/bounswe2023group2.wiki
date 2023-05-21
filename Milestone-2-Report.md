@@ -712,10 +712,10 @@ Publish the event summary messages in a tweet chain.
 
 ### 2.9. Merve Gürbüz
   * #### Links to important issues
-     - (adding API endpoints)[https://github.com/bounswe/bounswe2023group2/issues/247]
-     - (deploying databases)[https://github.com/bounswe/bounswe2023group2/issues/233]
-     - (adding example unit tests )[https://github.com/bounswe/bounswe2023group2/issues/212]
-     - (adding readmes and creating base project)[https://github.com/bounswe/bounswe2023group2/issues/191]
+     - [adding API endpoints](https://github.com/bounswe/bounswe2023group2/issues/247)
+     - [deploying databases](https://github.com/bounswe/bounswe2023group2/issues/233)
+     - [adding example unit tests ](https://github.com/bounswe/bounswe2023group2/issues/212)
+     - [adding readmes and creating base project](https://github.com/bounswe/bounswe2023group2/issues/191)
   * #### The name, route, description of utilized third party URIs
   * News API 
     * endpoint: https://newsapi.org/v2/everything?
