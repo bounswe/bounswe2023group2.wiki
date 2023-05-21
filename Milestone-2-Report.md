@@ -570,19 +570,26 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 	- Route: /emailreport/get_admin
 	- Description: This function retrieve the admin's user information from the database.
 
+	Name: drop_admin_table / DELETE (*)
+	- Route: /emailreport/drop_admin_table
+	- Description: This function drops admin table from the database.
+
   * #### Description of unit tests. You can include code fragments to illustrate.
   * #### Sample calls
 ```python
 - emailreport
 
 # Request
-/emailreport
-{
+curl -X 'POST' \
+  'http://localhost:8000/emailreport/' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
   "reporter": "John Doe",
   "activity": "NEED352",
   "reason": "Spam",
   "details": "Same need sent over and over"
-}
+}'
 
 # Response
 {
@@ -599,9 +606,27 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 
 # Request
 /emailreport/add_admin
-{
+curl -X 'POST' \
+  'http://localhost:8000/emailreport/add_admin' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
   "email": "john@doe.com"
+}'
+
+# Response
+{
+  "message": "Admin added successfully"
 }
+```
+
+```python
+- get_admin (*)
+
+# Request
+curl -X 'GET' \
+  'http://localhost:8000/emailreport/get_admin' \
+  -H 'accept: application/json'
 
 # Response
 {
@@ -613,19 +638,18 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 }
 ```
 
+
 ```python
-- get_admin (*)
+- drop_admin_table (*)
 
 # Request
-/emailreport/get_admin
+curl -X 'DELETE' \
+  'http://localhost:8000/emailreport/drop_admin_table' \
+  -H 'accept: application/json'
 
 # Response
 {
-  "username": "admin4report",
-  "first_name": "admin",
-  "last_name": "istrator",
-  "email": "john@doe.com",
-  "phone_number": "+905554443322"
+  "message": "Admin table dropped successfully"
 }
 ```
 
