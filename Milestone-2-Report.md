@@ -560,19 +560,19 @@ We are use MongoDB which we have already decided 3 weeks ago, however some of ou
 
 	Name: emailreport / POST
 	- Route: /emailreport
-	- Description: This function collects data from report form and sends an email about the report to the admin.
+	- Description: This function collects data from report form and sends an email about the report to the admin. In addition, it adds the report to the database.
 
 	Name: add_admin / POST (*)
 	- Route: /emailreport/add_admin
-	- Description: This function adds an admin with given email address to the database.
+	- Description: This function adds an admin with given email address to the database. This email address is required to submit a report.
 
 	Name: get_admin / GET (*)
 	- Route: /emailreport/get_admin
-	- Description: This function retrieve the admin's user information from the database.
+	- Description: This function retrieve the admin's user information from the database. Reports are sent to this email address read from the database.
 
 	Name: drop_admin_table / DELETE (*)
 	- Route: /emailreport/drop_admin_table
-	- Description: This function drops admin table from the database.
+	- Description: This function drops admin table from the database. This function is useful if accidentally or more than one admin has been added.
 
   * #### Description of unit tests. You can include code fragments to illustrate. (*)
 
@@ -734,7 +734,7 @@ curl -X 'DELETE' \
 ![email_report_ss](https://github.com/bounswe/bounswe2023group2/assets/12631296/f69eb9f3-7fa4-4392-88df-e08854cf6e53)
 
   * #### Any other significant work related to this release
-	- I tried to add the generated report to the database as well as sending an e-mail, but I could not solve the problem.
+	- I tried to add the generated report to the database as well as sending an e-mail, finally solved the problem.
 	- (*) I added these parts later.
   * #### Challenges
 	- I wasted a lot of time looking for an unused api suitable for the project. I tried Wikidata and GoogleMaps apis but I couldn't get the result I wanted.
