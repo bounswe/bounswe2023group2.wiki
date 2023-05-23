@@ -98,9 +98,12 @@ We designed this practice app to learn working as a group on github for future r
 # 1. Executive Summary
 We used FastAPI for the backend and next.js for the front end for our practice app. The API's are picked considering future use. We succesfully deployed our docker on AWS.
 * URL of practice app code and the tag
+https://practice-app.online/notifications : Appended late by instructor's permission due to https.
 * Any information we may need to test your application
+Check the README for server and client
 * Instructions for building the application with docker.
 – API URL (the URL should take us to a documented API)
+https://practice-app.online/api/docs 
 * Links to meeting notes related to practice app
 * Lessons learned: evaluation of tools and processes utilized to manage the team project.
   * Visual Studio Code
@@ -245,6 +248,7 @@ Json: ['Africa/Abidjan', 'Africa/Accra', 'Africa/Addis_Ababa', 'Africa/Algiers',
       - I initially wanted to use Google Maps Directions API for getting directions to a disaster area, however it was too difficult to implement so I switched to a more simple TimeZoneDB API.
       - Difference in payload between client-side and server-side caused Unprocessable Entity problem which took me a while to find the source of it.
 ### 2.2. Begüm Arslan
+  https://practice-app.online/notifications
   * #### Links to important issues
     Issues related to research and documentation: #164 #162 #160 #199 #195
            related to practice App:  #213 #197 #190 #187 #181 #171 
