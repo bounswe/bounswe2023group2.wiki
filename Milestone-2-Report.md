@@ -808,6 +808,10 @@ Publish the event summary messages in a tweet chain.
 
 `http://localhost:8000/on-twitter/publishTweets/100124`
 
+After two different calls to publishTweets API function:
+![image](https://github.com/bounswe/bounswe2023group2/assets/46297916/2cd6f2f6-977f-4898-8a92-ca7fe72ed8fd)
+(The twitter account is hidden for it will not be appropriate to publish tweets of disaster to public! (One can follow though.)[https://twitter.com/MehmetK_BOUN])
+
   * #### Any other significant work related to this release
       - Used a nosql database for the first time. It was a short experience, an introduction so to say.
       - Twitter API has its own problems and troubles. "Free" features are not well defined. My intentions to make use of it in smart ways failed. I had a plan to use the Twitter Spaces (audio chat with transcripting facilitise) as a means of communication with speech to text option. [There is a python project for this by the way](https://github.com/adwisatya/TwitterSpaces2Text)
