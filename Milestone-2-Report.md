@@ -510,44 +510,119 @@ As database, I used PostgreSQL.
 #### Challanges I Met
 There were a lot of new things to learn in a short time, that was very very challenging.
 I initially tried to use MongoDB for database. I worked very hard and melted down 5 hours just struggling and I was failed. This was very depressing for me. But I recovered tomorrow, and used PostgreSQL (with the suggestions of my teammates: it is better if we could use the advantages of different types of databases).
-### 2.4 Egecan Serbester
-   * #### Links to Important Issues
-    Opening Discussions for Web Service, APIs, Git Actions
-    Note taking in Meeting 9
-    Issue numbers #160, #162, #180
-   * #### The name, route, description of utilized third party URIs
-   Twilio API
-   I post Twilio API twice once for sending SMS to proper phone number (I checked them if it contains +90 for Turkey and has a length 11 like 0532 123 45 67. However because sending an SMS needs verified outgoing taller numbers I also post another method which adds the number to verified outgoing caller numbers. I also post another method, which adds the number to verified outgoing caller numbers. But because my Twilio account is on trial ı couldn't post for them. Here is the response from Twilio:
-<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/0a87ca63-e2ba-42ea-ba0d-aedc6defff6a">
+
+## 2.4 Egecan Serbester
+   
+#### Links to Important Issues
+- Opening Discussions for [Web Service](https://github.com/bounswe/bounswe2023group2/discussions/158), [APIs](https://github.com/bounswe/bounswe2023group2/discussions/157), [Git Actions](https://github.com/bounswe/bounswe2023group2/discussions/159)
+- Note-taking in [Meeting 9](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%239)
+- [Practice App Registration with SMS implementation](https://github.com/bounswe/bounswe2023group2/issues/180)
+- [Milestone 2 Tools Discussion](https://github.com/bounswe/bounswe2023group2/issues/160)
+- [Pick which Functionality to Develop on Milestone 2](https://github.com/bounswe/bounswe2023group2/issues/162)
+
+### The name, route, and description of utilized third-party URIs (sample calls are included)
+#### Twilio API
+
+I post Twilio API twice once for sending SMS to the proper phone number. I checked them if it contains +90 for Turkey and has a length of 11 like 0532 123 45 67. 
+
+Here is the sendMessage method's code where I sent a POST method to Twilio.
+
 <div> </div>
-Therefore to send an SMS I need to add the number to my account manually. It works for my number here is the example:
+<div> </div>
+<img width="800" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/c2e9928e-92de-4d83-9fac-4ee02c49864f">
+<div> </div>
+<div> </div>
+
+Here is the result of calling this function:
+
+<div> </div>
 <div> </div>
 <img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/0823e5bf-1f5f-40c2-97a4-6ca71e25bc38">
 <div> </div>
-    #### The name, route, and description of the created API functions
 <div> </div>
-        I create two route posts, and one route gets.
-         On the register page I post exist, pw_not_ok, phone_nut_turkey, and registered
-         I checked if the username already exists in the database, return exists true and if it is true user couldn't register the system.
-        I also check password credentials if it doesn't contain at least 8 characters and the phone number isn't suitable for Turkey user who couldn't register on the system as well.
-        In the login page, I use the post method to check user credentials from the database, if they are okay user can go dummy home page by clicking login.
-       In the dummy home page, I use the get method with the query parameter of the username which is logged in, it goes to an endpoint with the username.
-    #### Description of unit tests
-<div> </div>
-    #### Sample calls
-<div> </div>
-<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/d2024126-959e-48e0-8b59-4c36ccf83553">
-<div> </div>
-<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/81dd75b5-4413-4663-a08a-a0b6982110dc">
-<div> </div>
-<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/c5e188ea-0a79-4d19-8f54-ddae0dcd0a1c">
-<div> </div>
-<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/5d13b6c6-b64e-4c7c-a1ab-496dd62fdfde">
+
+However, because sending an SMS needs verified outgoing taller numbers I also post another method that adds the number to verified outgoing caller numbers. I also wrote a function to handle this. Here is the code for that:
+
 <div> </div>
 <div> </div>
-    #### Challenges
+<img width="750" alt="Screenshot 2023-05-29 at 06 32 38" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/f362d8d6-fc1f-4207-8802-f80068373e5c">
 <div> </div>
-We are use MongoDB which we have already decided 3 weeks ago, however some of our friends use Postgre therefore we get error because of this. They say they can handle it which they didn’t. Because of that we are trying to resolve it. I hope we can resolve it, if we can’t to run our code we need to comment out some postgre methods
+<div> </div>
+
+However, because my Twilio account is on trial I couldn't post for them. Here is the response from Twilio:
+
+<div> </div>
+<div> </div>
+<img width="750" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/0a87ca63-e2ba-42ea-ba0d-aedc6defff6a">
+<div> </div>
+<div> </div>
+
+
+### The name, route, and description of the created API functions (sample calls are included)
+
+On the register page I post to my created API exist, pw_not_ok, phone_nut_turkey, and registered attributes in JSON format. 
+
+In the 'exist' object I checked if the username already exists in the database, if it returns true user can not register the system because usernames must be unique.
+<div> </div>
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/ae8374ff-be48-4744-8ecf-fde73215b9ba">
+<div> </div>
+<div> </div>
+
+In the 'pw_not_ok', I checked if password credentials contain at least 8 characters, if it doesn't contain at least 8 characters user couldn't register.
+<div> </div>
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/6e11edc7-1b0b-48e9-a616-050f71e204c6">
+<div> </div>
+<div> </div>
+
+In the 'phone_nut_turkey', I checked if the phone number isn't suitable for Turkey, if it doesn't start with 05 and doesn't contain 11 characters user couldn't register to the system.
+<div> </div>
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/94d8e935-4c00-47bc-ac6f-4c1e4b8716c8"><div> </div>
+<div> </div>
+
+If a user can successfully register to the system, it first saved its credentials to the Mongo database. After that, it calls a send message method which I connected to Twilio API and sent the message and the number to be received as an SMS which I explained above.
+
+Here is the code for my register page, where the router is APIRouter() of FastAPI which is a created API.
+
+<div> </div>
+<div> </div>
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/220124f3-5966-405b-86f5-4c8bf2c79a63">
+<div> </div>
+<div> </div>
+
+In the login page, I use the post method to check user credentials from the database, if they are okay user can go dummy home page by clicking login. Here is the code:
+
+<div> </div>
+<div> </div>
+<img width="600" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/19c42dce-6358-4e78-a7b2-5747116845f4">
+<div> </div>
+<div> </div>
+
+Here is the example when the credentials are not OK for login:
+
+<div> </div>
+<div> </div>
+<img width="300" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/6c84eebf-c859-4989-8131-ae297bf78e6e">
+<div> </div>
+<div> </div>
+
+In the dummy home page, I used the get method with the query parameter of the username that is logged in, it goes to an endpoint with the username.
+
+Here is the result:
+<div> </div>
+<div> </div>
+<img width="468" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/87999176/24c263b3-217f-4e3e-a9eb-04507bc64c4c">
+<div> </div>
+<div> </div>
+
+### Challenges
+<div> </div>
+Four of us (team members) were together for 2 days to contribute to this project. On the deadline night, coffee was spilled into my computer by mistake. I couldn't write the report smoothly that night because I had no time. My plan was to write this report the morning after that night. However, my computer couldn't run the morning after that night, because my mainboard was oxidized. Therefore I couldn't write this report on time. I'm very sorry for this.
+
+Another challenge for us (especially Merve):
+We were using MongoDB which we have already decided on 3 weeks ago, however some of our friends used Postgre. Therefore we got an error too much. They said they would handle those errors although, they couldn't. After they couldn't handle errors especially Merve tried so hard to fix them in the last hours of subjection.
 
 
 ### 2.5. Halil İbrahim Gürbüz
