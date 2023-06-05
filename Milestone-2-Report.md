@@ -877,7 +877,12 @@ Returns the urls of the published tweets about the event described by the eventI
 Publish the event summary messages in a tweet chain.
 
   * #### Description of unit tests. You can include code fragments to illustrate.
-
+     - Only a sample: The unit test to check the availability of the ssystem
+    ```def test_alive(self):
+        response = self.client.get("/on-twitter/alive")
+        assert response.status_code == 200
+        assert response.json() == {'Alive': 'Yes'}
+```
   * #### Sample calls
 `http://localhost:8000/on-twitter/getPublishedTweets/100124`
 
