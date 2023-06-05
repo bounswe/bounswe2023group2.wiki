@@ -898,6 +898,9 @@ After two different calls to publishTweets API function:
   * #### Any other significant work related to this release
       - Used a nosql database for the first time. It was a short experience, an introduction so to say.
       - Twitter API has its own problems and troubles. "Free" features are not well defined. My intentions to make use of it in smart ways failed. I had a plan to use the Twitter Spaces (audio chat with transcripting facilitise) as a means of communication with speech to text option. [There is a python project for this by the way](https://github.com/adwisatya/TwitterSpaces2Text)
+      - For the UI staging of the API my choice was to learn and implemen next.js. It took time and was not so easy. Together with CMPE321 course project became a good opportunity though. Sample screen:
+![image](https://github.com/bounswe/bounswe2023group2/assets/46297916/275f69da-8471-49f6-9f6a-9061304d07b1)
+
 
   * #### Challenges
      - Twitter API itself was a challenge
