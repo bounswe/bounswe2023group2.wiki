@@ -1,4 +1,6 @@
 # Welcome to Group 2
+
+## CMPE352
 :pushpin: [Milestone Report 1](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
 
 :pushpin: [Milestone Report 2](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-2-Report)
@@ -100,14 +102,11 @@
 
 </details>
 
-<details>
-<summary>:pencil: CMPE 451</summary>
+## CMPE451
 
 <details>
 <summary>:pencil: Lab Reports</summary>
 
 * [Lab 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report)
-
-</details>
 
 </details>
