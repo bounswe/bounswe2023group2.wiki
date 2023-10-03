@@ -6,9 +6,17 @@
 
 ## Progress Summary
 
+**Our objective for the following week** is to review the requirements and organize them in the appropriate format; then accordingly updating the use-case, class, and sequence diagrams. We will also define the technologies to be used by the Mobile, Back-end, and Front-end teams. Additionally, we will update the Wiki pages and issues. Moreover, we will evaluate the feedback received to minimize the mistakes made by the team in the previous semester.
+
 ## What was planned for the week? How did it go?
 
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
+| -------- | ----- | -------- | --- | --- | --- | --- |
+
 ## Completed tasks that were not planned for the week
+
+| Description  | Issue | Assignee | Due | PR |
+| -------- | ----- | -------- | --- | --- |
 
 ## Planned vs. Actual
 
