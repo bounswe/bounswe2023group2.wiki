@@ -1,4 +1,4 @@
-# Welcome to Group 2
+# Group 2 Disaster Response Platform
 
 ## CMPE352
 :pushpin: [Milestone Report 1](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
@@ -110,3 +110,21 @@
 * [Lab 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report)
 
 </details>
+
+<details>
+<summary>:busts_in_silhouette: Team Members</summary>
+
+* [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
+* [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
+* [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
+* [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
+* [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
+* [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+* [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
+* [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+* [Buse Tolunay](#)
+* [Aziza](#)
+* [Can Bora](#)
+
+</details>
+
