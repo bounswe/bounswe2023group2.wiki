@@ -96,4 +96,18 @@
 
 * [Meeting with Enes](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-with-Enes)
 
+
+
+</details>
+
+<details>
+<summary>:pencil: CMPE 451</summary>
+
+<details>
+<summary>:pencil: Lab Reports</summary>
+
+* [Lab 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report)
+
+</details>
+
 </details>
