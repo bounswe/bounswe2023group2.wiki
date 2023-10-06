@@ -1,11 +1,11 @@
 # About Me
 
-<img align="left" src="![IMG_3469](https://github.com/bounswe/bounswe2023group2/assets/60221908/32e90045-e2cf-4612-9554-fd740ddd56d7)"  width="320" height="400">
+<img align="left" src="![IMG_3469](https://github.com/bounswe/bounswe2023group2/assets/60221908/de32199c-9c74-4d9e-a72b-c235bda8eb8f)"  width="320" height="400">
 
 
 My name is Aziza Mankenova, I am a senior student from Kazakhstan majoring in computer engineering at Boğaziçi University.
 
-In my free time, I enjoy dancing, singing, swimming, and playing volleyball, and tennis. 
+In my free time, I enjoy dancing, singing, swimming, and playing tennis. 
 
 
 ## Tools
