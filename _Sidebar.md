@@ -115,16 +115,16 @@
 <summary>:busts_in_silhouette: Team Members</summary>
 
 * [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
-* [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
-* [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
-* [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
 * [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
-* [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+* [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
 * [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
+* [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+* [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
+* [Aziza Mankenova](https://github.com/bounswe/bounswe2023group2/wiki/Aziza-Mankenova)
 * [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
-* [Buse Tolunay](#)
-* [Aziza](#)
-* [Can Bora](#)
+* [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
+* [Buse Tolunay](https://github.com/bounswe/bounswe2023group2/wiki/Buse-Tolunay)
+* [Can Bora Uğur](https://github.com/bounswe/bounswe2023group2/wiki/Can-Bora-Uğur)
 
 </details>
 
