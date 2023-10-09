@@ -103,7 +103,7 @@
 </details>
 
 ## CMPE451
-
+ :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan)
 <details>
 <summary>:pencil: Lab Reports</summary>
 
