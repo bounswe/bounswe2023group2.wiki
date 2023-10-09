@@ -106,16 +106,7 @@ The benefits of the system include:
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
 
 * <h4> 1.1.2 Profile</h4>
-
-  * 1.1.2.1 Authenticated User Profile:
-    * 1.1.2.1.1 Authenticated users shall be able to edit their profile info.
-    * 1.1.2.1.2 If users have not added their phone number or email address to their profile, they shall be able to do so.
-    * 1.1.2.1.3 Authenticated users shall be able to choose a role after adding a valid phone number.
-    * 1.1.2.1.4 Authenticated users shall be able to select who can see their contact information. 
-
-  * 1.1.2.2 Role-Based User Profile:
-    * 1.1.2.2.1 Role-Based Users shall be able to add information about their proficiency and how they can help.
-
+Intentionally left blank for historical reasons.
 
 * <h4> 1.1.3 User Actions</h4>
   
@@ -139,11 +130,18 @@ The benefits of the system include:
     * 1.1.3.2.12 Users should be able to subscribe to a topic based on their filter and search
     * 1.1.3.2.13 Authenticated users should be able to add and delete topics for notifications.
     * 1.1.3.2.14 Authenticated users should be able to view details or dismiss when they receive a notification
+    * 1.1.3.2.15 Authenticated users shall be able to edit their profile info.
+    * 1.1.3.2.16 If users have not added their phone number or email address to their profile, they shall be able to do so.
+    * 1.1.3.2.17 Authenticated users shall be able to choose a role after adding a valid phone number.
+    * 1.1.3.2.18 Authenticated users shall be able to select who can see their contact information. 
+
    
   * ##### 1.1.3.3 Role-Based User Actions: 
     * 1.1.3.3.1 Role-Based users shall have all functionalities that authenticated users have.
     * 1.1.3.3.2 Role-Based users shall be able to search for activities that are related to their proficiency. 
     * 1.1.3.3.3 Role-Based users shall be able to contact people who state their needs are related to Role-Based user proficiency. 
+    * 1.1.3.3.4 Role-Based Users shall be able to add information about their proficiency and how they can help.
+
 
   * ##### 1.1.3.4 Credible User Actions:
     * 1.1.3.4.1 Credible users shall have all functionalities that role-based users have.
