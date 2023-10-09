@@ -10,5 +10,6 @@
 - Lab meetings are the most important one. The project progress will be decided there. It is encouraged to volunteer to keep notes from this meeting. But if there is no volunteer Begum Arslan will be responsible for choosing the note taker.
 - Please do not use WhatsApp for development and project requirements-related discussions. Since it is not helpful in documenting, Important announcements and decisions can be missed.
 - Each sub-team has a discord channel that can be used for in-team communication.
+- You can always write your feedbacks to the this form [evaluation form](https://forms.gle/DDDaYooDwVJXq2D6A)
 
 Thanks in advance 🚀.
