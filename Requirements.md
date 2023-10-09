@@ -127,7 +127,7 @@ Intentionally left blank for historical reasons.
     * 1.1.3.2.9 Authenticated users should be able to receive notifications about certain topics based on location, date, type etc.
     * 1.1.3.2.10 Authenticated users shall be able to search activities and emergencies.
     * 1.1.3.2.11 Authenticated users shall be able to search profiles.
-    * 1.1.3.2.12 Users should be able to subscribe to a topic based on their filter and search
+    * 1.1.3.2.12 Users should be able to subscribe to topics using filter and search on topics.
     * 1.1.3.2.13 Authenticated users should be able to add and delete topics for notifications.
     * 1.1.3.2.14 Authenticated users should be able to view details or dismiss when they receive a notification
     * 1.1.3.2.15 Authenticated users shall be able to edit their profile info.
