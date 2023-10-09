@@ -1,10 +1,11 @@
 ## Weekly Effort
+Starting on October 2nd 2023, contributed to DaRP of Group 2
 <details>
 <summary>Week 1</summary>
 
 | Task | Type | Duration |
 | -------- | -------- | -------- |
-| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 3 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 2, Column 3 |
+| 1st Meeting in Lab| Meeting/Lab hour | 1.5 h |
+| Reviewing former work | Documentation | 0.5 h |
 
 </details>
