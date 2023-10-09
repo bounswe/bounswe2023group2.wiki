@@ -260,7 +260,7 @@ Intentionally left blank for historical reasons.
       - Power Cut (Infrastructure)
       - On-Fire Event (Disaster)
       - Building Tent City Event (help-arrived)
-   - 1.2.3.2.3  An activity sorting metric which measures how many times the event has been viewed/shared/reacted to by other users (_interaction rate_) shall be calculated.
+    - 1.2.3.2.3  An activity sorting metric which measures how many times the event has been viewed/shared/reacted to by other users (_interaction rate_) shall be calculated.
 
 
   - 1.2.3.3 Actions 
