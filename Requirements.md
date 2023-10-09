@@ -112,8 +112,8 @@ Intentionally left blank for historical reasons.
   
   * ##### 1.1.3.1 Guest User Actions:
     * 1.1.3.1.1 Guest users shall be able to create only one emergency. 
-    * 1.1.3.1.3 Guest users shall be able to view emergencies and activities about disasters, including event types, resources available, and actions taken.
-    * 1.1.3.1.4 Guest users shall be able to filter and sort activities about emergencies, events, resources, actions, and needs based on location, date, type etc.
+    * 1.1.3.1.2 Guest users shall be able to view emergencies and activities about disasters, including event types, resources available, and actions taken.
+    * 1.1.3.1.3 Guest users shall be able to filter and sort activities about emergencies, events, resources, actions, and needs based on location, date, type etc.
 
   * ##### 1.1.3.2 Authenticated User Actions:
     * 1.1.3.2.1 Authenticated users shall have all functionalities that guest users have.
@@ -328,10 +328,10 @@ Intentionally left blank for historical reasons.
   
   - 1.2.7.1: The system shall create in-app and push notifications.
   - 1.2.7.2: The system should create notifications, if users click the “want to be notified” button on the activity.
-  - 1.2.7.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. *
+  - 1.2.7.3: The system should create notifications if users' profession might be implying that they can be a resource to a certain need. 
     - 1.2.7.3.1: The system should be able to add (resource | translator | any topic) to notification settings as default when the user has a role.
   - 1.2.7.4: The system should create notifications if an event takes place near users' addresses when they provide their addresses. 
-      1.2.7.4.1: The system should be able to add event | any | (user's city) topic to notification settings as default.
+     - 1.2.7.4.1: The system should be able to add event | any | (user's city) topic to notification settings as default.
 
 - <h4>1.2.8 Administrations </h4>
   
