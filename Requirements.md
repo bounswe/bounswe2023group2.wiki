@@ -226,19 +226,19 @@ Intentionally left blank for historical reasons.
        - related needs  (related needs are for predefined needs and resources) (optional) 
 
     - 1.2.3.1.2 Resource Structure
-     - 1.2.3.1.2.1 Resources should be organized in a structured manner to allow for easy access and management.
-     - 1.2.3.1.2.2 The following predefined resources shall be included: food, clothing, accommodation, and human resources.
-       - 1.2.3.1.2.1 Subtypes of food shall include:
-         - Non-perishable items such as pasta, rice, canned goods, and other relevant items.
-         - Baby food and similar items for infants and young children.
-         - Dietary-specific items such as gluten-free, vegetarian, and other relevant items for individuals with specific dietary needs.
-       - 1.2.3.1.2.2 Subtypes of human resources shall include:
-         - Medical professionals such as doctors, nurses and pharmacists.
-         - Emergency responders such as firefighters and police officers.
-         - Support staff such as drivers, translators and other relevant roles necessary for disaster response.
-       - 1.2.3.1.2.3 Subtypes of clothes shall include:
-         - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
-         - Underwear clothing which is necessary for personal hygiene.
+      - 1.2.3.1.2.1 Resources should be organized in a structured manner to allow for easy access and management.
+      - 1.2.3.1.2.2 The following predefined resources shall be included: food, clothing, accommodation, and human resources.
+        - 1.2.3.1.2.1 Subtypes of food shall include:
+          - Non-perishable items such as pasta, rice, canned goods, and other relevant items.
+          - Baby food and similar items for infants and young children.
+          - Dietary-specific items such as gluten-free, vegetarian, and other relevant items for individuals with specific dietary needs.
+        - 1.2.3.1.2.2 Subtypes of human resources shall include:
+          - Medical professionals such as doctors, nurses and pharmacists.
+          - Emergency responders such as firefighters and police officers.
+          - Support staff such as drivers, translators and other relevant roles necessary for disaster response.
+        - 1.2.3.1.2.3 Subtypes of clothes shall include:
+          - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
+          - Underwear clothing which is necessary for personal hygiene.
    - 1.2.3.1.3  An activity sorting metric which measures how many times the resource has been viewed/shared/reacted to by other users (_interaction rate_) shall be calculated.
 
   - 1.2.3.2 Events
