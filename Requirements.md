@@ -239,6 +239,7 @@ Intentionally left blank for historical reasons.
        - 1.2.3.1.2.3. Subtypes of clothes shall include:
          - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
          - Underwear clothing which is necessary for personal hygiene.
+   - 1.2.3.1.3  An activity sorting metric which measures how many times the resource has been viewed/shared/reacted to by other users.
 
   - 1.2.3.2 Events
 
@@ -259,6 +260,7 @@ Intentionally left blank for historical reasons.
       - Power Cut (Infrastructure)
       - On-Fire Event (Disaster)
       - Building Tent City Event (help-arrived)
+   - 1.2.3.2.3  An activity sorting metric which measures how many times the event has been viewed/shared/reacted to by other users.
 
 
   - 1.2.3.3 Actions 
@@ -278,6 +280,7 @@ Intentionally left blank for historical reasons.
     - 1.2.3.3.2 Actions should be created with the following attributes:
       - 1.2.3.3.2.1 Start location
       - 1.2.3.3.2.2 End location
+    - 1.2.3.3.3  An activity sorting metric which measures how many times the action has been viewed/shared/reacted to by other users.
 
   
   - 1.2.3.4 Needs
@@ -297,6 +300,8 @@ Intentionally left blank for historical reasons.
     - 1.2.3.4.2 Needs should be flexible enough to accommodate changing needs and priorities over time, as the disaster situation evolves.
     - 1.2.3.4.3 Needs should allow users to assign themselves for providing the resource of it.(?)
     - 1.2.3.4.4 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
+    - 1.2.3.4.5  An activity sorting metric which measures how many times the need has been viewed/shared/reacted to by other users.
+
 
 - <h4>1.2.4 Filter, sort </h4>
   
