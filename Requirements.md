@@ -128,7 +128,7 @@ The benefits of the system include:
     * 1.1.3.2.1 Authenticated users shall have all functionalities that guest users have.
     * 1.1.3.2.2 Authenticated users shall create activities. 
     * 1.1.3.2.3 Authenticated users shall be able to update and delete their current active activities.
-    * 1.1.3.2.4 Authenticated users shall verify their accounts by verifying their phone numbers or emails which are not entered.
+    * 1.1.3.2.4 Authenticated users shall verify their accounts by verifying their phone numbers or emails unless already verified by system admins.
     * 1.1.3.2.5 Authenticated users shall be able to delete their accounts.
     * 1.1.3.2.6 Authenticated users shall be able to edit their profiles.
     * 1.1.3.2.7 Authenticated users shall be able to confirm or reject other users' activities.
