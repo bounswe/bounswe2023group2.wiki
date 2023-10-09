@@ -302,6 +302,8 @@ Intentionally left blank for historical reasons.
     - 1.2.3.4.4 Status of needs should be in a timely update and demanders shall receive status notifications for each update.
     - 1.2.3.4.5  An activity sorting metric which measures how many times the need has been viewed/shared/reacted to by other users (_interaction rate_) shall be calculated.
 
+  - 1.2.3.5 Locations which were previously added should be able to be selected when creating an activity.
+
 
 - <h4>1.2.4 Filter, sort </h4>
   
