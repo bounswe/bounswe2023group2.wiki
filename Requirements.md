@@ -73,7 +73,7 @@ The proposed disaster response system is a software application that enables eff
 
 The objectives of the system include:
 1. Facilitating the efficient allocation and distribution of resources, such as food, clothing, shelter, and medical supplies.
-2. Providing real-time location tracking and mapping to optimize aid delivery to affected areas.
+2. Providing real-time quantity tracking and mapping to optimize aid delivery to affected areas.
 3. Streamlining communication between relief teams, local authorities, and affected individuals.
 4. Supporting both predefined and generic events and actions to ensure that all types of aid requests and needs are addressed.
 
