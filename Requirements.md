@@ -220,12 +220,12 @@ Intentionally left blank for historical reasons.
         - reliability scale  
      
       - 1.2.3.1.1.2 A resource should have attributes:
-       - different resources should have additional attributes if needed                         
-       - available at certain times                  
-       - extra information                                                    
-       - related needs  (related needs are for predefined needs and resources) (optional) 
+        - different resources should have additional attributes if needed                         
+        - available at certain times                  
+        - extra information                                                    
+        - related needs  (related needs are for predefined needs and resources) (optional) 
 
-    - 1.2.3.1.2 Resource Structure
+  - 1.2.3.1.2 Resource Structure
       - 1.2.3.1.2.1 Resources should be organized in a structured manner to allow for easy access and management.
       - 1.2.3.1.2.2 The following predefined resources shall be included: food, clothing, accommodation, and human resources.
         - 1.2.3.1.2.1 Subtypes of food shall include:
@@ -239,7 +239,7 @@ Intentionally left blank for historical reasons.
         - 1.2.3.1.2.3 Subtypes of clothes shall include:
           - Seasonal clothing which is appropriate for the weather conditions: coats, hats, sweaters, gloves and shoes.
           - Underwear clothing which is necessary for personal hygiene.
-   - 1.2.3.1.3  An activity sorting metric which measures how many times the resource has been viewed/shared/reacted to by other users (_interaction rate_) shall be calculated.
+  - 1.2.3.1.3  An activity sorting metric which measures how many times the resource has been viewed/shared/reacted to by other users (_interaction rate_) shall be calculated.
 
   - 1.2.3.2 Events
 
