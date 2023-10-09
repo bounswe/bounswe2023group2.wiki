@@ -134,6 +134,8 @@ Intentionally left blank for historical reasons.
     * 1.1.3.2.16 If users have not added their phone number or email address to their profile, they shall be able to do so.
     * 1.1.3.2.17 Authenticated users shall be able to choose a role after adding a valid phone number.
     * 1.1.3.2.18 Authenticated users shall be able to select who can see their contact information. 
+    * 1.1.3.2.19 Authenticated users shall be able to upvote an action or event to upgrade its reliability scale.
+
 
    
   * ##### 1.1.3.3 Role-Based User Actions: 
