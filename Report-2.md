@@ -59,7 +59,7 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Work on Design and coding standards and some templates  - Start 	                                      									 |                                                                 | 				  | 		   |                    |
 | API convention - data structure, error handling, response codes  	                                      									 |                                                                 | 				  | 		   |                    |
 | Initial Database - installation and design setup	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
+| Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested.	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 
 ## Risks
