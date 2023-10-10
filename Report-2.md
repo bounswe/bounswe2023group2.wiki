@@ -50,7 +50,6 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
-| Preparing the project plan 	                                      									 |                                                                 | 				  | 		   |                    |
 | CI/CD backbone/draft will be prepared	                                      									 |                                                                 | 				  | 		   |                    |
 | A wiki document for members about the usage and local implementation of CI/CD will be prepared 	                                      									 |                                                                 | 				  | 		   |                    |
 | Self training of technologies for back-end  	                                      									 |                                                                 | 				  | 		   |                    |
@@ -60,6 +59,9 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | API convention - data structure, error handling, response codes  	                                      									 |                                                                 | 				  | 		   |                    |
 | Initial Database - installation and design setup	                                      									 |                                                                 | 				  | 		   |                    |
 | Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested.	                                      									 |                                                                 | 				  | 		   |                    |
+| Contributing the project plan - back-end perspective 	                                      									 |                                                                 | 				  | 		   |                    |
+| Contributing the project plan - front-end perspective 	                                      									 |                                                                 | 				  | 		   |                    |
+| Contributing the project plan - mobile perspective 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 
 ## Risks
