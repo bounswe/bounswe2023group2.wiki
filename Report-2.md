@@ -48,7 +48,7 @@ The technology decisions are made and reviewed in a meeting.
 
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
+| Preparing the project plan 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
