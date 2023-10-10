@@ -59,7 +59,7 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | API convention - data structure, error handling, response codes  	                                      									 |                                                                 | 				  | 		   |                    |
 | Initial Database - installation and design setup	                                      									 |                                                                 | 				  | 		   |                    |
 | Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested.	                                      									 |                                                                 | 				  | 		   |                    |
-| Contributing the project plan - back-end perspective 	                                      									 |                                                                 | 				  | 		   |                    |
+| Contributing the project plan - back-end perspective 	                                      									 | Back-end team                                                                | 				  | 		   |                    |
 | Contributing the project plan - front-end perspective 	                                      									 |                                                                 | 				  | 		   |                    |
 | Contributing the project plan - mobile perspective 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
