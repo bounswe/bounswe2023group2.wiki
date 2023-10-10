@@ -7,9 +7,9 @@
 ## Progress Summary
 The requirements are reviewed and updated. Some inconsistencies and missing points from previous work which were noticed by the new members are corrected. 
 
-New members created their personal pages. Both sidebar and home page of wiki are updated.
+New members created their personal pages. Both the sidebar and home page of wiki are updated.
 
-Lastly the team decided on subgroups as backend, frontend and mobile. 
+Lastly, the team decided on subgroups as backend, frontend and mobile. 
 
 The technology decisions are made and reviewed in a meeting.
 
@@ -51,24 +51,22 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
-| CI/CD backbone/draft will be prepared |  | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h |
-| A wiki document for members about the usage and local implementation of CI/CD will be prepared | | Merve, Begüm, Mehmet |17.10.2023 | 1 h |
-| Self training of technologies for back-end |   | Back-end team | 17.10.2023 | 3 h |
-| Self training of technologies for mobile | | Front-end team | 17.10.2023 | 3 h |
-| Self training of technologies for front-end |  | Mobile team	| 17.10.2023 | 3 h |
-| Work on Design and coding standards and some templates  - Start | | All subteams | 17.10.2023 | 3 h |
-| API convention - data structure, error handling, response codes |  | Back-end team| 17.10.2023 | 3 h |
-| Initial Database - installation and design setup |   | Merve, Aziza | 17.10.2023 | 3 h |
-| Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested. |  | Mehmet K. | 17.10.2023 | 3 h |
-| Contributing the project plan - back-end perspective |  | Back-end team | 17.10.2023 | 3 h |
-| Contributing the project plan - front-end perspective |   | Front-end team | 17.10.2023 | 3 h |
-| Contributing the project plan - mobile perspective  |   | Mobile team | 17.10.2023 | 3 h |
-| Navigation tree - page structure for mobile |   | Mobile team | 17.10.2023 | 3 h |
-| Navigation tree - page structure for web |   | Front-end team | 17.10.2023 | 3 h |
+| CI/CD backbone/draft will be prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h |
+| A wiki document for members about the usage and local implementation of CI/CD will be prepared | [#285](https://github.com/bounswe/bounswe2023group2/issues/285) | Merve, Begüm, Mehmet |17.10.2023 | 1 h |
+| Self training of technologies for back-end |  [#286](https://github.com/bounswe/bounswe2023group2/issues/286) | Back-end team | 17.10.2023 | 3 h |
+| Self training of technologies for mobile | [#287](https://github.com/bounswe/bounswe2023group2/issues/287) | Front-end team | 17.10.2023 | 3 h |
+| Self training of technologies for front-end | [#288](https://github.com/bounswe/bounswe2023group2/issues/288)  | Mobile team	| 17.10.2023 | 3 h |
 | Create empty Android Studio project | [#289](https://github.com/bounswe/bounswe2023group2/issues/289) | Mobile team | 17.10.2023 | 1 h |
-| Create Navigation Structure for Mobile Application | [#291](https://github.com/bounswe/bounswe2023group2/issues/291) | Mobile team | 17.10.2023 | 4 h |
-| Create Network Utility Class for mobile | [#293](https://github.com/bounswe/bounswe2023group2/issues/293) | Mobile team | 17.10.2023 | 5 h |
+| API convention - data structure, error handling, response codes | [#290](https://github.com/bounswe/bounswe2023group2/issues/290) | Back-end team| 17.10.2023 | 3 h |
+| Create Navigation Structure for Mobile Application | [#291](https://github.com/bounswe/bounswe2023group2/issues/291) | Egecan | 17.10.2023 | 4 h |
+| Initial Database - installation and design setup | [#292](https://github.com/bounswe/bounswe2023group2/issues/292) | Merve, Aziza | 17.10.2023 | 3 h |
+| Create Network Utility Class for mobile | [#293](https://github.com/bounswe/bounswe2023group2/issues/293) | Hasan | 17.10.2023 | 5 h |
+| Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested. | [#295](https://github.com/bounswe/bounswe2023group2/issues/295) | Mehmet K. | 17.10.2023 | 3 h |
 | Fill Relevant Pages for Mobile Application | [#296](https://github.com/bounswe/bounswe2023group2/issues/296) | Mobile team | 17.10.2023 | 3 h |
+| Contributing the project plan - back-end perspective | [#297](https://github.com/bounswe/bounswe2023group2/issues/297) | Back-end team | 12.10.2023 | 2 h |
+| Contributing the project plan - front-end perspective | [#298](https://github.com/bounswe/bounswe2023group2/issues/298)  | Front-end team | 12.10.2023 | 2 h |
+| Contributing the project plan - mobile perspective | [#299](https://github.com/bounswe/bounswe2023group2/issues/299)  | Mobile team | 12.10.2023 | 2 h |
+| Navigation tree - page structure for web | [#300](https://github.com/bounswe/bounswe2023group2/issues/300) | Front-end team | 17.10.2023 | 3 h |
 
 ## Risks
 
