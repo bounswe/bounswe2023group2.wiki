@@ -62,20 +62,16 @@ The technology decisions are made and reviewed in a meeting.
 
 ## Risks
 
-- Updates on requirements may be too much, therefore time for updating the use-case, class diagrams and sequence diagrams will be over
-- Extended user roles (e.g., facilitator, responder) may require additional fields that we did not consider in the initial design. We will address these issues as they arise.
-- Participants who select a team can not have enough knowledge, they can spend much time learning technologies.
-  ...
 
 ## Participants
 
-- Egecan Serbester (Writer)
+- Egecan Serbester 
 - Begüm Arslan (Reviewer)
 - Merve Gürbüz
 - Cahid Enes Keleş
 - Aziza
 - Buse Tolunay
-- Mehmet Kuzulugil
+- Mehmet Kuzulugil (Writer)
 - Ramazan Burak Sarıtaş
 - Halil İbrahim Gürbüz
 - Can Bora
