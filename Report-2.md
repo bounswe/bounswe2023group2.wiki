@@ -60,9 +60,8 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Initial Database - installation and design setup |   | Merve, Aziza | 17.10.2023 | 3 h |
 | Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested. |  | Mehmet K. | 17.10.2023 | 3 h |
 | Contributing the project plan - back-end perspective |  | Back-end team | 17.10.2023 | 3 h |
-| Contributing the project plan - front-end perspective 	                                      									 |                                                                 | Front-end team				  | 		   |                    |
-| Contributing the project plan - mobile perspective 	                                      									 |                                                                 | Mobile team				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
+| Contributing the project plan - front-end perspective |   | Front-end team | 17.10.2023 | 3 h |
+| Contributing the project plan - mobile perspective  |   | Mobile team | 17.10.2023 | 3 h |
 
 ## Risks
 
