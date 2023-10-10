@@ -9,7 +9,7 @@
 **
 ## What was planned for the week? How did it go?
 
-| Description | Issue | Assignee | Due | PR  | Estimated Duration | Actual Duration |
+| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | ... |
 | ----------- | ----- | -------- | --- | --- | ------------------ | --------------- |
 | Revise issues on not closed past                                           | [#260](https://github.com/bounswe/bounswe2023group2/issues/260) | Merve & Begüm    | 06.10.2023 | 15 min             | 15 min   |
 | Create personal pages for newbies                                          | [#262](https://github.com/bounswe/bounswe2023group2/issues/262) | Aziza, Buse, Can | 09.10.2023 | 1 hr               |
