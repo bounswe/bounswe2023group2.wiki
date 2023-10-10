@@ -50,7 +50,7 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
-| CI/CD backbone/draft will be prepared	                                      									 |                                                                 | Merve (assisted by: Begüm, Mehmet)				  | 		   | 17.10.2023                   | 3 h
+| CI/CD backbone/draft will be prepared |  | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h |
 | A wiki document for members about the usage and local implementation of CI/CD will be prepared 	                                      									 |                                                                 | Merve, Begüm, Mehmet				  | 		   |                    |
 | Self training of technologies for back-end  	                                      									 |                                                                 | Back-end team				  | 		   |                    |
 | Self training of technologies for mobile	                                      									 |                                                                 | Front-end team				  | 		   |                    |
