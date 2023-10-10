@@ -5,8 +5,15 @@
 **Date:** 10.10.2023
 
 ## Progress Summary
+The requirements are reviewed and updated. Some inconsistencies and missing points from previous work which were noticed by the new members are corrected. 
 
-**
+New members created their personal pages. Both sidebar and home page of wiki are updated.
+
+Lastly the team decided on subgroups as backend, frontend and mobile. 
+
+The technology decisions are made and reviewed in a meeting.
+
+
 ## What was planned for the week? How did it go?
 
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | ... |
