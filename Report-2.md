@@ -51,13 +51,13 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
 | Preparing the project plan 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
-| 	                                      									 |                                                                 | 				  | 		   |                    |
+| CI/CD backbone/draft will be prepared	                                      									 |                                                                 | 				  | 		   |                    |
+| A wiki document for members about the usage and local implementation of CI/CD will be prepared 	                                      									 |                                                                 | 				  | 		   |                    |
+| Self training of technologies for back-end  	                                      									 |                                                                 | 				  | 		   |                    |
+| Self training of technologies for mobile	                                      									 |                                                                 | 				  | 		   |                    |
+| Self training of technologies for front-end 	                                      									 |                                                                 | 				  | 		   |                    |
+| Work on Design and coding standards and some templates  - Start 	                                      									 |                                                                 | 				  | 		   |                    |
+|  	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
