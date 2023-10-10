@@ -36,6 +36,7 @@ We will create a platform that will help to communicate between different source
 ### [Meeting Template](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Template)
 ### [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
 ### [Weekly Effort Template](https://github.com/bounswe/bounswe2023group2/wiki/Weekly-Effort-Template)
+### [Lab Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Lab-Report-Template)
 
 
 
