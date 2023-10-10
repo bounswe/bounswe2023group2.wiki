@@ -62,8 +62,8 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Contributing the project plan - back-end perspective |  | Back-end team | 17.10.2023 | 3 h |
 | Contributing the project plan - front-end perspective |   | Front-end team | 17.10.2023 | 3 h |
 | Contributing the project plan - mobile perspective  |   | Mobile team | 17.10.2023 | 3 h |
-| Navigation tree - page structure |   | Mobile team | 17.10.2023 | 3 h |
-| Navigation tree - page structure |   | Front-end team | 17.10.2023 | 3 h |
+| Navigation tree - page structure for mobile |   | Mobile team | 17.10.2023 | 3 h |
+| Navigation tree - page structure for web |   | Front-end team | 17.10.2023 | 3 h |
 
 ## Risks
 
