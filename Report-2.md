@@ -44,6 +44,8 @@ The technology decisions are made and reviewed in a meeting.
 
 ## Planned vs. Actual
 
+S
+
 ## Your plans for the next week
 
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
