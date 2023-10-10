@@ -7,22 +7,27 @@ March, 27 2023
 **Prepared by:**<br>
 Group 2
 
-**Members**<br>
+**Team Members - CMPE451**<br>
 - [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
-- [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
-- [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
-- [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
-- [Ersel Çanakçili](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
-- [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
-- [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
-- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
-- [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/Ömer-Şahin-Albayram)
 - [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
-- [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
+- [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
 - [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+- [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
+- [Aziza Mankenova](https://github.com/bounswe/bounswe2023group2/wiki/Aziza-Mankenova)
+- [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+- [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
+- [Buse Tolunay](https://github.com/bounswe/bounswe2023group2/wiki/Buse-Tolunay)
+- [Can Bora Uğur](https://github.com/bounswe/bounswe2023group2/wiki/Can-Bora-Uğur)
+
+**Former Members - CMPE352**<br>
+- [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
+- [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
+- [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
+- [Ersel Çanakçili](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı)
 
 **Prepared for**<br>
-BOUN - CMPE 352 - Spring 2023
+BOUN - CMPE 352/451 - Spring/Fall 2023
 
 ## Table of Contents
 
@@ -32,6 +37,7 @@ BOUN - CMPE 352 - Spring 2023
 |---------|---|:-------------:|----------:|
 |Requirements|March, 23 2023|Document revised after work| 1.0 |
 |Requirements|April, 10 2023|Document revised before milestone 1 report| 2.0 |
+|Requirements|October, 9 2023|Document revised in the first week of CMPE451| 3.0 |
 
 <details style=><summary><h2> Glossary</summary>
 
