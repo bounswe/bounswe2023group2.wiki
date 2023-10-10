@@ -51,15 +51,15 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
 | CI/CD backbone/draft will be prepared |  | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h |
-| A wiki document for members about the usage and local implementation of CI/CD will be prepared 	                                      									 |                                                                 | Merve, Begüm, Mehmet				  | 		   |                    |
-| Self training of technologies for back-end  	                                      									 |                                                                 | Back-end team				  | 		   |                    |
-| Self training of technologies for mobile	                                      									 |                                                                 | Front-end team				  | 		   |                    |
-| Self training of technologies for front-end 	                                      									 |                                                                 | Mobile team				  | 		   |                    |
-| Work on Design and coding standards and some templates  - Start 	                                      									 |                                                                 | All subteams				  | 		   |                    |
-| API convention - data structure, error handling, response codes  	                                      									 |                                                                 | Back-end team 				  | 		   |                    |
-| Initial Database - installation and design setup	                                      									 |                                                                 | Merve, Aziza				  | 		   |                    |
-| Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested.	                                      									 |                                                                 | Mehmet K.				  | 		   |                    |
-| Contributing the project plan - back-end perspective 	                                      									 |                                                                 | Back-end team 				  | 		   |                    |
+| A wiki document for members about the usage and local implementation of CI/CD will be prepared | | Merve, Begüm, Mehmet |17.10.2023 | 1 h |
+| Self training of technologies for back-end |   | Back-end team | 17.10.2023 | 3 h |
+| Self training of technologies for mobile | | Front-end team | 17.10.2023 | 3 h |
+| Self training of technologies for front-end |  | Mobile team	| 17.10.2023 | 3 h |
+| Work on Design and coding standards and some templates  - Start | | All subteams | 17.10.2023 | 3 h |
+| API convention - data structure, error handling, response codes |  | Back-end team| 17.10.2023 | 3 h |
+| Initial Database - installation and design setup |   | Merve, Aziza | 17.10.2023 | 3 h |
+| Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested. |  | Mehmet K. | 17.10.2023 | 3 h |
+| Contributing the project plan - back-end perspective |  | Back-end team | 17.10.2023 | 3 h |
 | Contributing the project plan - front-end perspective 	                                      									 |                                                                 | Front-end team				  | 		   |                    |
 | Contributing the project plan - mobile perspective 	                                      									 |                                                                 | Mobile team				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
