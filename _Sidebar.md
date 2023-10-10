@@ -90,6 +90,7 @@
 * [Meeting Template](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Template)
 * [Weekly Effort Template](https://github.com/bounswe/bounswe2023group2/wiki/Weekly-Effort-Template)
 * [Milestone 1 Individual Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1:-Individual-Contribution-Report-Template)
+* [Lab Report Template](https://github.com/bounswe/bounswe2023group2/wiki/Lab-Report-Template)
 
 </details>
 
