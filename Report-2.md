@@ -21,6 +21,7 @@ The technology decisions are made and reviewed in a meeting.
 | Revise issues on not closed past                                           | [#260](https://github.com/bounswe/bounswe2023group2/issues/260) | Merve & Begüm    | 06.10.2023 | 15 min             | 15 min   |
 | Create personal pages for newbies                                          | [#262](https://github.com/bounswe/bounswe2023group2/issues/262) | Aziza, Buse, Can | 09.10.2023 | 1 hr               | 15 min
 | Presentation to newbies                                                    |  | Team             | 03.10.2023 | 30 min             | 30 min   |
+| Newcomers reading the requirements and giving feedback                     | [#263](https://github.com/bounswe/bounswe2023group2/issues/263) | Aziza, Buse, Can             | 03.10.2023 | 30 min             | 2 hr   |
 | Re-verify the requirements                                                 | [#264](https://github.com/bounswe/bounswe2023group2/issues/264) | Team             | 07.10.2023 | 3 hr               | 3 hr     |
 | Update the class diagram w.r.t. the changes in the requirements            | [#265](https://github.com/bounswe/bounswe2023group2/issues/265) | Begüm, Mehmet, Aziza, Egecan  | 09.10.2023 | 1.5 hr             | 2 hr     |
 | Update the use case diagram w.r.t. the changes in the requirements         | [#266](https://github.com/bounswe/bounswe2023group2/issues/266) | Burak, Can bora  | 09.10.2023 | 1.5 hr             | 1 hr     |
@@ -79,4 +80,4 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 - Mehmet Kuzulugil (Writer)
 - Ramazan Burak Sarıtaş
 - Halil İbrahim Gürbüz
-- Can Bora
+- Can Bora Uğur
