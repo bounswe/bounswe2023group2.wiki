@@ -1,3 +1,4 @@
-Links for use cases are under [use-case label](https://lucid.app/lucidchart/12dfcb9b-df14-4b9f-a228-58b117165a21/edit?viewport_loc=-8219%2C-4837%2C18024%2C8908%2C0_0&invitationId=inv_8a88f82c-9cd0-46dc-a8e0-b570787cd833)
+Links for use cases are under [use-case label](https://lucid.app/lucidchart/4155dbe6-5f07-4815-8a5c-24824b2430eb/edit?invitationId=inv_02382a02-762b-4f57-b82d-1f06b005f688&page=0_0#)
 
-<a href="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://user-images.githubusercontent.com/87999176/231006953-f27cc199-5767-47a5-905c-9907d92bb5dd.jpeg"></a>
+<a href="https://user-images.githubusercontent.com/87999176/226552367-fde34fa9-f606-4b8f-89ff-a2969c09a8b1.png"><img src="https://github.com/bounswe/bounswe2023group2/assets/87999176/e28cf169-8d08-4400-a7dc-9543e5ef1279"></a>
+
