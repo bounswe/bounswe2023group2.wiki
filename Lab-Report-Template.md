@@ -1,6 +1,7 @@
 # Project Development Weekly Progress Report
 
 **Team Name:** Disaster Response Platform (DaRP) 
+
 **Date:** 03.10.2023
 
 ## Progress Summary
