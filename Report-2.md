@@ -50,8 +50,8 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 
 | Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
 | -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
-| CI/CD backbone/draft will be prepared	                                      									 |                                                                 | 				  | 		   |                    |
-| A wiki document for members about the usage and local implementation of CI/CD will be prepared 	                                      									 |                                                                 | 				  | 		   |                    |
+| CI/CD backbone/draft will be prepared	                                      									 |                                                                 | Merve (assisted by: Begüm, Mehmet)				  | 		   |                    |
+| A wiki document for members about the usage and local implementation of CI/CD will be prepared 	                                      									 |                                                                 | Merve, Begüm, Mehmet				  | 		   |                    |
 | Self training of technologies for back-end  	                                      									 |                                                                 | Back-end team				  | 		   |                    |
 | Self training of technologies for mobile	                                      									 |                                                                 | Front-end team				  | 		   |                    |
 | Self training of technologies for front-end 	                                      									 |                                                                 | Mobile team				  | 		   |                    |
