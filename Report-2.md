@@ -12,17 +12,17 @@
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | ... |
 | ----------- | ----- | -------- | --- | --- | ------------------ | --------------- |
 | Revise issues on not closed past                                           | [#260](https://github.com/bounswe/bounswe2023group2/issues/260) | Merve & Begüm    | 06.10.2023 | 15 min             | 15 min   |
-| Create personal pages for newbies                                          | [#262](https://github.com/bounswe/bounswe2023group2/issues/262) | Aziza, Buse, Can | 09.10.2023 | 1 hr               |
-| Presentation to newbies                                                    | [#263](https://github.com/bounswe/bounswe2023group2/issues/263) | Team             | 03.10.2023 | 30 min             | 30 min   |
+| Create personal pages for newbies                                          | [#262](https://github.com/bounswe/bounswe2023group2/issues/262) | Aziza, Buse, Can | 09.10.2023 | 1 hr               | 15 min
+| Presentation to newbies                                                    |  | Team             | 03.10.2023 | 30 min             | 30 min   |
 | Re-verify the requirements                                                 | [#264](https://github.com/bounswe/bounswe2023group2/issues/264) | Team             | 07.10.2023 | 3 hr               | 3 hr     |
 | Update the class diagram w.r.t. the changes in the requirements            | [#265](https://github.com/bounswe/bounswe2023group2/issues/265) | Begüm, Mehmet, Aziza, Egecan  | 09.10.2023 | 1.5 hr             | 2 hr     |
 | Update the use case diagram w.r.t. the changes in the requirements         | [#266](https://github.com/bounswe/bounswe2023group2/issues/266) | Burak, Can bora  | 09.10.2023 | 1.5 hr             | 1 hr     |
-| Update the sequence diagram w.r.t. the changes in the requirements         | [#267](https://github.com/bounswe/bounswe2023group2/issues/267) | Halil, Cahid     | 09.10.2023 | 1.5 hr             | 
+| Update the sequence diagram w.r.t. the changes in the requirements         | [#267](https://github.com/bounswe/bounswe2023group2/issues/267) | Halil, Cahid     | 09.10.2023 | 1.5 hr             | 1.5 hr
 | Creating a communication plan                                              | [#268](https://github.com/bounswe/bounswe2023group2/issues/268) | Merve            | 08.10.2023 | 1 hr               | 30 min   |
 | Select a sub-team                                                          | [#269](https://github.com/bounswe/bounswe2023group2/issues/269) | Team             | 06.10.2023 | 15 min             | 1 hr     |
 | Decide on what technologies are going to be used for the front-end         | [#270](https://github.com/bounswe/bounswe2023group2/issues/270) | Front-Team       | 08.10.2023 | 30 min             | 30 min   |
 | Decide on what technologies are going to be used for the back-end          | [#271](https://github.com/bounswe/bounswe2023group2/issues/271) | Back-Team        | 08.10.2023 | 30 min             | 15 min   |
-| Decide on what technologies are going to be used for the mobile            | [#272](https://github.com/bounswe/bounswe2023group2/issues/272) | Mobile-Team      | 08.10.2023 | 30 min             | 
+| Decide on what technologies are going to be used for the mobile            | [#272](https://github.com/bounswe/bounswe2023group2/issues/272) | Mobile-Team      | 08.10.2023 | 30 min             | 30 min
 | Update side-bar                                                            | [#273](https://github.com/bounswe/bounswe2023group2/issues/273) | Egecan           | 03.10.2023 | 15 min             | 15 min   |
 | Update readMe                                                              | [#275](https://github.com/bounswe/bounswe2023group2/issues/275) | Halil            | 05.10.2023 | 15 min             | 15 min   |
 | Update Wiki Home                                                           | [#274](https://github.com/bounswe/bounswe2023group2/issues/274) | Burak            | 05.10.2023 | 15 min             | 15 min   |
