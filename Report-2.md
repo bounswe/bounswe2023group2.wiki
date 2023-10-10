@@ -65,9 +65,14 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Contributing the project plan - mobile perspective  |   | Mobile team | 17.10.2023 | 3 h |
 | Navigation tree - page structure for mobile |   | Mobile team | 17.10.2023 | 3 h |
 | Navigation tree - page structure for web |   | Front-end team | 17.10.2023 | 3 h |
+| Create empty Android Studio project | [#289](https://github.com/bounswe/bounswe2023group2/issues/289) | Mobile team | 17.10.2023 | 1 h |
+| Create Navigation Structure for Mobile Application | [#291](https://github.com/bounswe/bounswe2023group2/issues/291) | Mobile team | 17.10.2023 | 4 h |
+| Create Network Utility Class for mobile | [#293](https://github.com/bounswe/bounswe2023group2/issues/293) | Mobile team | 17.10.2023 | 5 h |
+| Fill Relevant Pages for Mobile Application | [#296](https://github.com/bounswe/bounswe2023group2/issues/296) | Mobile team | 17.10.2023 | 3 h |
 
 ## Risks
 
+Self-training on new technologies might take longer than expected, especially if some team members are unfamiliar with them. We'll adjust our timelines and expectations if delays occur.
 
 ## Participants
 
