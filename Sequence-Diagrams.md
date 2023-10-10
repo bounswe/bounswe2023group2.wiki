@@ -1,7 +1,5 @@
+![Blank diagram - SD](https://github.com/bounswe/bounswe2023group2/assets/12631296/29bf76cb-7964-4b98-9591-4c2a9beecf08)
 
-![Uses cases for needs - Sequence diagrams (1)](https://user-images.githubusercontent.com/25232403/230995295-ff31bc33-dcf5-4cd5-81b9-5ae457946989.svg)
+![Blank diagram - SD Events](https://github.com/bounswe/bounswe2023group2/assets/12631296/49292c0d-33f9-4153-a5ff-13b51e5732bc)
 
-
-![Uses cases for needs - SDs for Events](https://user-images.githubusercontent.com/25232403/230994101-efd21e2e-310a-49de-bf97-9df50844e9d8.svg)
-
-![Uses cases for needs - SD for Actions (1)](https://user-images.githubusercontent.com/25232403/230995582-a731a69a-330b-407d-8fa7-4280a79bc158.svg)
+![Blank diagram - SD Actions](https://github.com/bounswe/bounswe2023group2/assets/12631296/dddd6337-02e0-42b2-bd9f-b38ceaaf94c1)
