@@ -57,7 +57,7 @@ The technology decisions are made and reviewed in a meeting, cross-team synchron
 | Self training of technologies for mobile	                                      									 |                                                                 | 				  | 		   |                    |
 | Self training of technologies for front-end 	                                      									 |                                                                 | 				  | 		   |                    |
 | Work on Design and coding standards and some templates  - Start 	                                      									 |                                                                 | 				  | 		   |                    |
-| API structure - data structure, error handling, response codes  	                                      									 |                                                                 | 				  | 		   |                    |
+| API convention - data structure, error handling, response codes  	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
 | 	                                      									 |                                                                 | 				  | 		   |                    |
