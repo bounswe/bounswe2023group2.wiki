@@ -44,7 +44,7 @@ The technology decisions are made and reviewed in a meeting.
 
 ## Planned vs. Actual
 
-S
+The technology decisions are made and reviewed in a meeting, cross-team synchronization is also discussed but decided to continuously check and review as we made progress.
 
 ## Your plans for the next week
 
