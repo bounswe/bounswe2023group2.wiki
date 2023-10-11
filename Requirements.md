@@ -111,9 +111,6 @@ The benefits of the system include:
   * 1.1.1.3 Log Out
       * 1.1.1.3.1 Users shall be able to log out of their accounts.
 
-* <h4> 1.1.2 Profile</h4>
-Intentionally left blank for historical reasons.
-
 * <h4> 1.1.3 User Actions</h4>
   
   * ##### 1.1.3.1 Guest User Actions:
