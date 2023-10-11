@@ -113,44 +113,44 @@ The benefits of the system include:
 
 * <h4> 1.1.2 User Actions</h4>
   
-  * #####1.1.2.1 Guest User Actions:
-    *1.1.2.1.1 Guest users shall be able to create only one emergency. 
-    *1.1.2.1.2 Guest users shall be able to view emergencies and activities about disasters, including event types, resources available, and actions taken.
-    *1.1.2.1.3 Guest users shall be able to filter and sort activities about emergencies, events, resources, actions, and needs based on location, date, type etc.
+  * ##### 1.1.2.1 Guest User Actions:
+    * 1.1.2.1.1 Guest users shall be able to create only one emergency. 
+    * 1.1.2.1.2 Guest users shall be able to view emergencies and activities about disasters, including event types, resources available, and actions taken.
+    * 1.1.2.1.3 Guest users shall be able to filter and sort activities about emergencies, events, resources, actions, and needs based on location, date, type etc.
 
-  * #####1.1.2.2 Authenticated User Actions:
-    *1.1.2.2.1 Authenticated users shall have all functionalities that guest users have.
-    *1.1.2.2.2 Authenticated users shall create activities. 
-    *1.1.2.2.3 Authenticated users shall be able to update and delete their current active activities.
-    *1.1.2.2.4 Authenticated users shall verify their accounts by verifying their phone numbers or emails unless already verified by system admins.
-    *1.1.2.2.5 Authenticated users shall be able to delete their accounts.
-    *1.1.2.2.6 Authenticated users shall be able to edit their profiles.
-    *1.1.2.2.7 Authenticated users shall be able to confirm or reject other users' activities.
-    *1.1.2.2.8 Authenticated users shall be able to report malicious users or activities to the admins.
-    *1.1.2.2.9 Authenticated users should be able to receive notifications about certain topics based on location, date, type etc.
-    *1.1.2.2.10 Authenticated users shall be able to search activities and emergencies.
-    *1.1.2.2.11 Authenticated users shall be able to search profiles.
-    *1.1.2.2.12 Users should be able to subscribe to topics using filter and search on topics.
-    *1.1.2.2.13 Authenticated users should be able to add and delete topics for notifications.
-    *1.1.2.2.14 Authenticated users should be able to view details or dismiss when they receive a notification
-    *1.1.2.2.15 Authenticated users shall be able to edit their profile info.
-    *1.1.2.2.16 If users have not added their phone number or email address to their profile, they shall be able to do so.
-    *1.1.2.2.17 Authenticated users shall be able to choose a role after adding a valid phone number.
-    *1.1.2.2.18 Authenticated users shall be able to select who can see their contact information. 
-    *1.1.2.2.19 Authenticated users shall be able to upvote an action or event to upgrade its reliability scale.
+  * ##### 1.1.2.2 Authenticated User Actions:
+    * 1.1.2.2.1 Authenticated users shall have all functionalities that guest users have.
+    * 1.1.2.2.2 Authenticated users shall create activities. 
+    * 1.1.2.2.3 Authenticated users shall be able to update and delete their current active activities.
+    * 1.1.2.2.4 Authenticated users shall verify their accounts by verifying their phone numbers or emails unless already verified by system admins.
+    * 1.1.2.2.5 Authenticated users shall be able to delete their accounts.
+    * 1.1.2.2.6 Authenticated users shall be able to edit their profiles.
+    * 1.1.2.2.7 Authenticated users shall be able to confirm or reject other users' activities.
+    * 1.1.2.2.8 Authenticated users shall be able to report malicious users or activities to the admins.
+    * 1.1.2.2.9 Authenticated users should be able to receive notifications about certain topics based on location, date, type etc.
+    * 1.1.2.2.10 Authenticated users shall be able to search activities and emergencies.
+    * 1.1.2.2.11 Authenticated users shall be able to search profiles.
+    * 1.1.2.2.12 Users should be able to subscribe to topics using filter and search on topics.
+    * 1.1.2.2.13 Authenticated users should be able to add and delete topics for notifications.
+    * 1.1.2.2.14 Authenticated users should be able to view details or dismiss when they receive a notification
+    * 1.1.2.2.15 Authenticated users shall be able to edit their profile info.
+    * 1.1.2.2.16 If users have not added their phone number or email address to their profile, they shall be able to do so.
+    * 1.1.2.2.17 Authenticated users shall be able to choose a role after adding a valid phone number.
+    * 1.1.2.2.18 Authenticated users shall be able to select who can see their contact information. 
+    * 1.1.2.2.19 Authenticated users shall be able to upvote an action or event to upgrade its reliability scale.
 
 
    
-  * #####1.1.2.3 Role-Based User Actions: 
-    *1.1.2.3.1 Role-Based users shall have all functionalities that authenticated users have.
-    *1.1.2.3.2 Role-Based users shall be able to search for activities that are related to their proficiency. 
-    *1.1.2.3.3 Role-Based users shall be able to contact people who state their needs are related to Role-Based user proficiency. 
-    *1.1.2.3.4 Role-Based Users shall be able to add information about their proficiency and how they can help.
+  * ##### 1.1.2.3 Role-Based User Actions: 
+    * 1.1.2.3.1 Role-Based users shall have all functionalities that authenticated users have.
+    * 1.1.2.3.2 Role-Based users shall be able to search for activities that are related to their proficiency. 
+    * 1.1.2.3.3 Role-Based users shall be able to contact people who state their needs are related to Role-Based user proficiency. 
+    * 1.1.2.3.4 Role-Based Users shall be able to add information about their proficiency and how they can help.
 
 
-  * #####1.1.2.4 Credible User Actions:
-    *1.1.2.4.1 Credible users shall have all functionalities that role-based users have.
-    *1.1.2.4.2 Credible user shall be able to create a special activity which is prioritized on lists and maps.
+  * ##### 1.1.2.4 Credible User Actions:
+    * 1.1.2.4.1 Credible users shall have all functionalities that role-based users have.
+    * 1.1.2.4.2 Credible user shall be able to create a special activity which is prioritized on lists and maps.
       
 * <h4> 1.1.4. Admin</h4>
 
