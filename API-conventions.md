@@ -43,6 +43,8 @@ The json structure template shows.
 Sample response codes to set standards:
 
 ### GET - Get single item - HTTP Response Code: 200
+Single item response:
+
 `
     HTTP/1.1 200
     Content-Type: application/json
