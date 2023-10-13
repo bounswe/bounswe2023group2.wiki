@@ -19,7 +19,7 @@ Not even draft. Sketching the subject.
 - Examples:
    - On success: HTTP Status Code 200
    - On data not found: HTTP Status Code 404 (Not Found)
-   - Unauthorized: HTTP Status Code 200
+   - Unauthorized: HTTP Status Code 401
    - Any system error: HTTP Status Code 500
 
 Team might check some resources about RestAPI best practices on the internet.
