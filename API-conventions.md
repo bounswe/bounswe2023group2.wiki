@@ -193,7 +193,10 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "User not authorized to do this",
-      "ErrorData": "User Cezmi Baskın can not create resources"
+      "ErrorData": [ {
+                    "message": "User Cezmi Baskın can not create resources"
+                 }
+            ]
     }
 ```
 
@@ -205,6 +208,10 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "Login required",
-      "ErrorData": "Login to create resources"
+      "ErrorData": [ 
+                 {
+                    "message": "Login to create resources"
+                 }
+            ]
     }
 ```
