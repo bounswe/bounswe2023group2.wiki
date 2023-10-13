@@ -45,6 +45,10 @@
 ## Meeting Notes (Numbering is done according to the agenda)
 [Here is the starting point of API conventions.](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions) Can be checked before the meeting.
 
+1. Backend team task definitions are ok. No need to change for now.
+2. API calls should include user data. (Username and a token.) This should be cleared with UI teams.
+3. This week in lab we should discuss about multilangual features. UI teams can handle in general. But regarding the error messages backend is also related to this. 
+
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
