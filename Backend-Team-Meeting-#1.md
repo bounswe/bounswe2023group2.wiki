@@ -48,6 +48,8 @@
 1. Backend team task definitions are ok. No need to change for now.
 2. API calls should include user data. (Username and a token.) This should be cleared with UI teams.
 3. This week in lab we should discuss about multilangual features. UI teams can handle in general. But regarding the error messages backend is also related to this. 
+4. Burak dökümana konvansiyon eklemeleri
+5. Dökümanda konvansiyon detaylarında herkes bakar.
 
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
