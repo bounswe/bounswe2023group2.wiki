@@ -43,7 +43,7 @@ The json structure template shows.
 Sample response codes to set standards:
 
 ### GET - Get single item - HTTP Response Code: 200
-Single item response:
+Single item response (Note the array structure of data, although it contains only one item):
 ```
     HTTP/1.1 200
     Content-Type: application/json
@@ -90,7 +90,7 @@ Single item response:
 ```
 
 ### POST - Create a new item - HTTP Response Code: 201
-`
+```
     HTTP/1.1  201
     Location: /v1/items/12
     Content-Type: application/json
@@ -99,11 +99,12 @@ Single item response:
       "status": "OK",
       "message": "The item was created successfully"
     }
-`
+```
+
 ### PUT - Update an item - HTTP Response Code: 200/204
 
 If updated entity is to be sent after the update
-`
+```
     HTTP/1.1  200
     Content-Type: application/json
  
@@ -117,16 +118,86 @@ If updated entity is to be sent after the update
             }
         ]
     }
-`
+```
+
 If updated entity is not to be sent after the update
-`
+```
     HTTP/1.1  204
-`
+```
+
 ### DELETE - Delete an item - HTTP Response Code: 204
-`
+```
     HTTP/1.1  204
-`
+```
 
 ## JSON structure - On failure
 Sample response codes to set standards:
-_To be continued_
+
+### GET - HTTP Response Code: 404
+```
+    HTTP/1.1  404
+    Content-Type: application/json
+ 
+    {
+      "status": "Error",
+      "ErrorMessage": "The user does not exist",
+      "ErrorData": "User: Cezmi Baskın"
+    }
+```
+
+### DELETE - HTTP Response Code: 404
+```
+    HTTP/1.1  404
+    Content-Type: application/json
+ 
+    {
+      "status": "Error",
+      "ErrorMessage": "User not deleted",
+      "ErrorData": [ 
+                {
+                    "message": "User: Cezmi Baskın does not exist"
+                }
+             ]
+    }
+```
+
+### POST - HTTP Response Code: 400
+```
+    HTTP/1.1  404
+    Content-Type: application/json
+    {
+      "status": "Error",
+      "ErrorMessage": "User not updated",
+      "ErrorData": [ {
+                 "message": "Duplicate record for profile languages for User: Cezmi Baskın"
+             }, 
+             {
+                 "message": "Invalid proficiency level for User: Cezmi Baskın"
+             }
+          ]
+    }
+```
+
+### <ANY VERB> - HTTP Response Code: 401 - Unauthorized access
+```
+    HTTP/1.1  401
+    Content-Type: application/json
+ 
+    {
+      "status": "Error",
+      "ErrorMessage": "User not authorized to do this",
+      "ErrorData": "User Cezmi Baskın can not create resources"
+    }
+```
+
+### <ANY VERB> - HTTP Response Code: 401 - Login required
+```
+    HTTP/1.1  401
+    Content-Type: application/json
+ 
+    {
+      "status": "Error",
+      "ErrorMessage": "Login required",
+      "ErrorData": "Login to create resources"
+    }
+```
