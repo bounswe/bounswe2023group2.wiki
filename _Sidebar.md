@@ -116,6 +116,14 @@
 * [Lab 2 Report](https://github.com/bounswe/bounswe2023group2/wiki/Report-2)
 
 </details>
+<details>
+<summary>:date: Meetings</summary>
+<details>
+<summary>:date: Backend Team Meetings</summary>
+
+* [Meeting Notes -BE #1 -13.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231)
+</details>
+</details>
 
 <details>
 <summary>:busts_in_silhouette: Team Members</summary>
