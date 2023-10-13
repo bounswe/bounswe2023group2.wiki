@@ -178,7 +178,7 @@ Sample response codes to set standards:
     }
 ```
 
-### <ANY VERB> - HTTP Response Code: 401 - Unauthorized access
+### _ANY VERB_ - HTTP Response Code: 401 - Unauthorized access
 ```
     HTTP/1.1  401
     Content-Type: application/json
@@ -190,7 +190,7 @@ Sample response codes to set standards:
     }
 ```
 
-### <ANY VERB> - HTTP Response Code: 401 - Login required
+### _ANY VERB_ HTTP Response Code: 401 - Login required
 ```
     HTTP/1.1  401
     Content-Type: application/json
