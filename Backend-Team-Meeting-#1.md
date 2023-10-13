@@ -48,13 +48,15 @@
 1. Backend team task definitions are ok. No need to change for now.
 2. API calls should include user data. (Username and a token.) This should be cleared with UI teams.
 3. This week in lab we should discuss about multilangual features. UI teams can handle in general. But regarding the error messages backend is also related to this. 
-4. Burak dökümana konvansiyon eklemeleri
-5. Dökümanda konvansiyon detaylarında herkes bakar.
-6. Begüm Merveyle de konuşarak backend kodunun iskeletini oluşturacak.
-7. Aziza Merve ile birlikte database oluşturacak.
+4. The document for API conventions will be completed with some good practice points. (Naming of API endpoints, parameter names etc.)
+5. Backend team will check and complete the API conventions document.
+6. The skeleton of backend code will be created.
+7. The installation and table setup for the database was due this week. Before the db is ready the backend team can work on dummy codes to design the endpoints.
 
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
 |---------|---|:-------------:|----------:|
-
+|API conventions document will be reviewed| [#290](https://github.com/bounswe/bounswe2023group2/issues/290) |Backend team|17.10.2023|
+|Conventions like naming etc will be added to document |[#290](https://github.com/bounswe/bounswe2023group2/issues/290) |Burak Sarıtaş|17.10.2023|
+|Skeleton of backend code| |Begüm Arslan|17.10.2023|
 
