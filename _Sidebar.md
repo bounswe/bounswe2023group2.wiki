@@ -19,8 +19,10 @@
 * [Meeting Notes #8 - 06/04/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Notes-%238)
 * [Meeting Notes #9 -15/04/2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%239) 
 * [Meeting Notes #10 -19.04.2023](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-%2310)
-:date: Backend Team Meetings
+<details>:date: Backend Team Meetings
 * [Meeting Notes -BE #1 -13.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231)
+</details>
+</details>
 <details>
 <summary>:busts_in_silhouette: Team Members</summary>
 
