@@ -19,9 +19,9 @@
 3. Backend team job assignments on members update
 4. Plan next backend team meeting 
 
-### Members can check these
+### Members can check these before the meeting
 
-Project Plan Items on backend (Only upto end of Milestone 1)
+#### Project Plan Items on backend (Only upto end of Milestone 1)
 
 - [Backend - Self-training of decided technologies](https://github.com/bounswe/bounswe2023group2/issues/286) #286
 - [Backend - Profile edit-create-delete endpoint implementation](https://github.com/orgs/bounswe/projects/12/views/1?filterQuery=backend)
@@ -31,6 +31,9 @@ Project Plan Items on backend (Only upto end of Milestone 1)
 - [Test - Backend - Authentication endpoints](https://github.com/orgs/bounswe/projects/12/views/1?filterQuery=backend)
 - [Test - Backend - Profile CRUD endpoints](https://github.com/orgs/bounswe/projects/12/views/1?filterQuery=backend)
 - Backend - Milestone 1 review
+
+#### Tasks of this week from weekly report 
+
 
 ## Meeting Notes (Numbering is done according to the agenda)
 
