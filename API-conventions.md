@@ -39,7 +39,7 @@ ErrorData: Will show the erroneous data supplied by the call (eg. Resource 10120
 ## Data
 The json structure template shows.
 
-## JSON structure
+## JSON structure - On successfull calls
 Sample response codes to set standards:
 
 ### GET - Get single item - HTTP Response Code: 200
@@ -123,3 +123,7 @@ If updated entity is not to be sent after the update
 `
     HTTP/1.1  204
 `
+
+## JSON structure - On failure
+Sample response codes to set standards:
+_To be continued_
