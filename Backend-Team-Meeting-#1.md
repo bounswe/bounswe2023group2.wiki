@@ -34,6 +34,8 @@
 
 #### Tasks of this week from weekly report 
 
+| Description                                                                | Issue                                                           | Assignee         | Due        | Estimated Duration |
+| -------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------- | ---------- | ------------------ |
 | Self training of technologies for back-end |  [#286](https://github.com/bounswe/bounswe2023group2/issues/286) | Back-end team | 17.10.2023 | 3 h |
 | API convention - data structure, error handling, response codes | [#290](https://github.com/bounswe/bounswe2023group2/issues/290) | Back-end team| 17.10.2023 | 3 h |
 | Initial Database - installation and design setup | [#292](https://github.com/bounswe/bounswe2023group2/issues/292) | Merve, Aziza | 17.10.2023 | 3 h |
