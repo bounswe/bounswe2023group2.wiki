@@ -43,6 +43,7 @@
 
 
 ## Meeting Notes (Numbering is done according to the agenda)
+[Here is the starting point of API conventions.](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions) Can be checked before the meeting.
 
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
