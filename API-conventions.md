@@ -44,7 +44,8 @@ Sample response codes to set standards:
 
 ### GET - Get single item - HTTP Response Code: 200
 
-`   HTTP/1.1 200
+`   
+    HTTP/1.1 200
     Content-Type: application/json
     {
         "status": "OK",
@@ -58,7 +59,6 @@ Sample response codes to set standards:
         ]
     }
 `
-
 ### GET - Get item list - HTTP Response Code: 200
 `
     HTTP/1.1 200
