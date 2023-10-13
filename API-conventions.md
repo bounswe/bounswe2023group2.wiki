@@ -44,8 +44,7 @@ Sample response codes to set standards:
 
 ### GET - Get single item - HTTP Response Code: 200
 Single item response:
-
-``
+```
     HTTP/1.1 200
     Content-Type: application/json
 
@@ -60,25 +59,10 @@ Single item response:
             }
         ]
     }
-`
+```
 
-`   HTTP/1.1 200
-    Content-Type: application/json
-
-    {
-        "status": "OK",
-        "data": [
-            {
-               "resourceId": 1001,
-               "name": "shirt",
-               "color": "red",
-               "Sizes": [ "1", "2", "3"]
-            }
-        ]
-    }
-`
 ### GET - Get item list - HTTP Response Code: 200
-`
+```
     HTTP/1.1 200
     Pagination-Count: 100
     Pagination-Page: 5
@@ -103,7 +87,8 @@ Single item response:
 
         ]
     }
-`
+```
+
 ### POST - Create a new item - HTTP Response Code: 201
 `
     HTTP/1.1  201
