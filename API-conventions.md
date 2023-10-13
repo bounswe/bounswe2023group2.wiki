@@ -40,3 +40,86 @@ ErrorData: Will show the erroneous data supplied by the call (eg. Resource 10120
 The json structure template shows.
 
 ## JSON structure
+Sample response codes to set standards:
+
+### GET - Get single item - HTTP Response Code: 200
+`
+    HTTP/1.1 200
+    Content-Type: application/json
+    {
+        "status": "OK",
+        "data": [
+            {
+               "resourceId": 1001,
+               "name": "shirt",
+               "color": "red",
+               "Sizes": [ "1", "2", "3"]
+            }
+        ]
+    }
+`
+
+### GET - Get item list - HTTP Response Code: 200
+`
+    HTTP/1.1 200
+    Pagination-Count: 100
+    Pagination-Page: 5
+    Pagination-Limit: 20
+    Content-Type: application/json
+
+    {
+        "status": "OK",
+        "data": [
+            {
+               "resourceId": 1001,
+               "name": "shirt",
+               "color": "red",
+               "Sizes": [ "1", "2", "3"]
+            },
+            {
+               "resourceId": 1002,
+               "name": "pants",
+               "color": "blue",
+               "Sizes": [ "1", "2", "3"]
+            }
+
+        ]
+    }
+`
+### POST - Create a new item - HTTP Response Code: 201
+`
+    HTTP/1.1  201
+    Location: /v1/items/12
+    Content-Type: application/json
+ 
+    {
+      "status": "OK",
+      "message": "The item was created successfully"
+    }
+`
+### PUT - Update an item - HTTP Response Code: 200/204
+
+If updated entity is to be sent after the update
+`
+    HTTP/1.1  200
+    Content-Type: application/json
+ 
+    {   "status": "OK",
+        "data": [
+            {
+               "resourceId": 1001,
+               "name": "shirt",
+               "color": "red",
+               "Sizes": [ "1", "2", "3"]
+            }
+        ]
+    }
+`
+If updated entity is not to be sent after the update
+`
+    HTTP/1.1  204
+`
+### DELETE - Delete an item - HTTP Response Code: 204
+`
+    HTTP/1.1  204
+`
