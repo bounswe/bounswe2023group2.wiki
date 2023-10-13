@@ -51,12 +51,14 @@ Single item response (Note the array structure of data, although it contains onl
     {
         "status": "OK",
         "data": [
-            {
-               "resourceId": 1001,
-               "name": "shirt",
-               "color": "red",
-               "Sizes": [ "1", "2", "3"]
-            }
+           "resources": [
+               {
+                  "resourceId": 1001,
+                  "name": "shirt",
+                  "color": "red",
+                  "Sizes": [ "1", "2", "3"]
+               }
+            ]
         ]
     }
 ```
@@ -72,20 +74,21 @@ Single item response (Note the array structure of data, although it contains onl
     {
         "status": "OK",
         "data": [
-            {
-               "resourceId": 1001,
-               "name": "shirt",
-               "color": "red",
-               "Sizes": [ "1", "2", "3"]
-            },
-            {
-               "resourceId": 1002,
-               "name": "pants",
-               "color": "blue",
-               "Sizes": [ "1", "2", "3"]
-            }
-
-        ]
+           "resources": [
+               {
+                  "resourceId": 1001,
+                  "name": "shirt",
+                  "color": "red",
+                  "Sizes": [ "1", "2", "3"]
+               },
+               {
+                  "resourceId": 1002,
+                  "name": "pants",
+                  "color": "blue",
+                  "Sizes": [ "1", "2", "3"]
+               }
+         ]
+       ]
     }
 ```
 
@@ -110,12 +113,14 @@ If updated entity is to be sent after the update
  
     {   "status": "OK",
         "data": [
-            {
-               "resourceId": 1001,
-               "name": "shirt",
-               "color": "red",
-               "Sizes": [ "1", "2", "3"]
-            }
+           "resources": [
+               {
+                  "resourceId": 1001,
+                  "name": "shirt",
+                  "color": "red",
+                  "Sizes": [ "1", "2", "3"]
+               }
+            ]
         ]
     }
 ```
