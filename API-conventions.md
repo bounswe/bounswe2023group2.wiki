@@ -23,8 +23,12 @@ Not even draft. Sketching the subject.
    - Any system error: HTTP Status Code 500
 
 Team might check some resources about RestAPI best practices on the internet.
-[One of these: ] (https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/)
+
+[One of these](https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/)
+
 [Check HTTP status codes here.](https://restfulapi.net/http-status-codes/)
+
+[Or this one.](https://www.torocloud.com/blog/http-status-codes-101-a-guide-implementing-status-codes-in-rest-apis)
 
 ## Error Messages
 
