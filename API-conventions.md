@@ -46,6 +46,7 @@ Sample response codes to set standards:
 `   
     HTTP/1.1 200
     Content-Type: application/json
+
     {
         "status": "OK",
         "data": [
