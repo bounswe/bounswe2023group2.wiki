@@ -50,6 +50,8 @@
 3. This week in lab we should discuss about multilangual features. UI teams can handle in general. But regarding the error messages backend is also related to this. 
 4. Burak dökümana konvansiyon eklemeleri
 5. Dökümanda konvansiyon detaylarında herkes bakar.
+6. Begüm Merveyle de konuşarak backend kodunun iskeletini oluşturacak.
+7. Aziza Merve ile birlikte database oluşturacak.
 
 ## Action Items
 |Action| Issue | Assignee(s) | Deadline |
