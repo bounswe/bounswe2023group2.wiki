@@ -33,8 +33,10 @@ Team might check some resources about RestAPI best practices on the internet.
 ## Error Messages
 
 Will be defined in detail in JSON structure of our API standard, but as a base:
-ErrorMessage: Will show detailed information about the error
-ErrorData: Will show the erroneous data supplied by the call (eg. Resource 1012002 does not exist)
+
+**ErrorMessage:** Will show detailed information about the error
+
+**ErrorData:** Will show the erroneous data supplied by the call (eg. Resource 1012002 does not exist)
 
 ## Data
 The json structure template shows.
