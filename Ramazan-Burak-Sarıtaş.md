@@ -104,3 +104,15 @@ Adobe Photoshop | Adobe Illustrator
 | Added UML Sequence Diagram for Authentication (Log out) | Documentation | 20 min |
 
 </details>
+
+## Weekly Effort - 451
+<details>
+<summary>Week 1 (02.10.2023 - 08.10.2023)</summary>
+
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended Lab 1                             | Meeting     | 120 min  | -               |
+| Opened Issues related to Weekly Lab Report 1 | Management | 30 min   | #260 to #275    |
+
+
+</details>
