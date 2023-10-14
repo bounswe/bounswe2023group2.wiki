@@ -24,7 +24,7 @@ Adobe Photoshop | Adobe Illustrator
 
 ## 
 
-## Weekly Effort
+## Weekly Effort - 352
 <details>
 <summary>Week 1</summary>
 
