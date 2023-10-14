@@ -1,50 +1,43 @@
-# Purpose of document
-This document aims to set the API standards of RaDP. Templates, standards or common best practice examples are not in the scope of this document.
+## 1. Introduction
 
-# Status of document
-Not even draft. Sketching the subject.
+### 1.1 Purpose of Document
+This document aims to set the API standards of RaDP. Templates, standards, or common best practice examples are not in the scope of this document.
 
-# Content
-## General Structure
+### 1.2 Status of Document
+Ongoing.
 
-- The success or failure of an API call will be returned to the caller using response codes. 
-- On error the response code will be set in an appropriate and consistent manner.
-- Error messages will also be sent back as json. These should be as detailed as possible, even including some internet links (if necessary and possible)
-- IMPORTANT: The teams should aim to use the error messages by the backend to show to the end user. 
-- The multilingual character of the system should also be handled on backend.
+## 2. General Structure & Handling
 
-## Response codes
+### 2.1 Response Handling
+- Response codes will indicate the success or failure of an API call.
+- On error, the response code and detailed JSON error messages will be returned.
+- Teams should use backend error messages to inform the end user.
+- The multilingual nature of the system is managed on the backend.
 
-- API functions should never exit with unhandled exceptions. All functions should handle erroneous situations and set the response code for failure.
-- Examples:
-   - On success: HTTP Status Code 200
-   - On data not found: HTTP Status Code 404 (Not Found)
-   - Unauthorized: HTTP Status Code 401
-   - Any system error: HTTP Status Code 500
+### 2.2 Response Codes
+- API functions should gracefully handle errors and provide appropriate response codes.
+   - **Success:** HTTP 200
+   - **Data Not Found:** HTTP 404
+   - **Unauthorized:** HTTP 401
+   - **System Error:** HTTP 500
 
-Team might check some resources about RestAPI best practices on the internet.
+*External Resources:* 
+- [RestAPI Best Practices](https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/)
+- [HTTP Status Codes](https://restfulapi.net/http-status-codes/)
+- [HTTP Status Codes 101](https://www.torocloud.com/blog/http-status-codes-101-a-guide-implementing-status-codes-in-rest-apis)
 
-[One of these](https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/)
+### 2.3 Error Messages
+Error messages will adhere to our API's JSON structure standard. Base components include:
+- **ErrorMessage:** Detailed error information.
+- **ErrorData:** Specifics on the problematic data supplied by the call (e.g., "Resource 1012002 does not exist").
 
-[Check HTTP status codes here.](https://restfulapi.net/http-status-codes/)
 
-[Or this one.](https://www.torocloud.com/blog/http-status-codes-101-a-guide-implementing-status-codes-in-rest-apis)
+## 3. JSON structure 
 
-## Error Messages
-
-Will be defined in detail in JSON structure of our API standard, but as a base:
-
-**ErrorMessage:** Will show detailed information about the error
-
-**ErrorData:** Will show the erroneous data supplied by the call (eg. Resource 1012002 does not exist)
-
-## Data
-The json structure template shows.
-
-## JSON structure - On successfull calls
+### 3.1 On successfull calls
 Sample response codes to set standards:
 
-### GET - Get single item - HTTP Response Code: 200
+### 3.1.1 GET - Single item (HTTP 200)
 Single item response (Note the array structure of data, although it contains only one item):
 ```
     HTTP/1.1 200
@@ -65,7 +58,7 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-### GET - Get item list - HTTP Response Code: 200
+### 3.1.2 GET - Item List (HTTP 200)
 ```
     HTTP/1.1 200
     Pagination-Count: 100
@@ -94,7 +87,7 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-### POST - Create a new item - HTTP Response Code: 201
+### 3.1.3 POST - Create New Item (HTTP 201)
 ```
     HTTP/1.1  201
     Location: /v1/items/12
@@ -106,9 +99,9 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-### PUT - Update an item - HTTP Response Code: 200/204
+### 3.1.4 PUT - Update Item (HTTP 200/204)
 
-If updated entity is to be sent after the update
+#### 3.1.4.1 If updated entity is to be sent after the update
 ```
     HTTP/1.1  200
     Content-Type: application/json
@@ -127,20 +120,20 @@ If updated entity is to be sent after the update
     }
 ```
 
-If updated entity is not to be sent after the update
+#### 3.1.4.2 If updated entity is not to be sent after the update
 ```
     HTTP/1.1  204
 ```
 
-### DELETE - Delete an item - HTTP Response Code: 204
+### 3.1.5 DELETE - Item (HTTP 204)
 ```
     HTTP/1.1  204
 ```
 
-## JSON structure - On failure
+## 3.2 On failure
 Sample response codes to set standards:
 
-### GET - HTTP Response Code: 404
+### 3.2.1 GET (HTTP 404)
 ```
     HTTP/1.1  404
     Content-Type: application/json
@@ -152,7 +145,7 @@ Sample response codes to set standards:
     }
 ```
 
-### DELETE - HTTP Response Code: 404
+### 3.2.2 DELETE (HTTP 404)
 ```
     HTTP/1.1  404
     Content-Type: application/json
@@ -168,7 +161,7 @@ Sample response codes to set standards:
     }
 ```
 
-### POST - HTTP Response Code: 400
+### 3.2.3 POST (HTTP 400)
 ```
     HTTP/1.1  404
     Content-Type: application/json
@@ -185,7 +178,7 @@ Sample response codes to set standards:
     }
 ```
 
-### _ANY VERB_ - HTTP Response Code: 401 - Unauthorized access
+### 3.2.4 _ANY VERB_ (HTTP 401: Unauthorized access)
 ```
     HTTP/1.1  401
     Content-Type: application/json
@@ -200,7 +193,7 @@ Sample response codes to set standards:
     }
 ```
 
-### _ANY VERB_ HTTP Response Code: 401 - Login required
+### 3.2.5 _ANY VERB_ (HTTP 401: Login required)
 ```
     HTTP/1.1  401
     Content-Type: application/json
@@ -216,43 +209,43 @@ Sample response codes to set standards:
     }
 ```
 
-# Naming Conventions
+# 4. Naming Conventions
 
 For improved consistency, clarity, and predictability, adhering to a uniform naming convention for our API endpoints is critical. Below are the guidelines to be followed:
 
-## URI Naming Guidelines
+## 4.1 URI Naming Guidelines
 
-### 1. Use Lowercase Letters
+### 4.1.1 Use Lowercase Letters
 - URIs should begin with a letter and utilize only lowercase letters.
   - **Correct:** `/users`, `/orders`
   - **Incorrect:** `/Users`, `/Orders`
 
-### 2. Use Plural Nouns
+### 4.1.2 Use Plural Nouns
 - When pointing to collections of resources, always use plural nouns.
   - **Correct:** `/users`, `/orders`
   - **Incorrect:** `/user`, `/order`
 
-### 3. Hyphen Separate Resource Names
+### 4.1.3 Hyphen Separate Resource Names
 - For improved readability in URI paths, separate literals/expressions using a hyphen (`-`).
   - **Correct:** `/user-info`, `/order-history`
   - **Incorrect:** `/userinfo`, `/orderhistory`
 
-### 4. Underscore Separate Query Strings
+### 4.1.4 Underscore Separate Query Strings
 - Separate literals/expressions in query strings using an underscore (`_`).
   - **Correct:** `/users?sort_by=name`, `/orders?filter_by_status=completed`
   - **Incorrect:** `/users?sort-by=name`, `/orders?filter-by-status=completed`
 
-### 5. Use Sub-resource Collections for Relations
+### 4.1.5 Use Sub-resource Collections for Relations
 - For indicating a relationship to another collection of resources, sub-resource collections should be placed directly beneath an individual resource.
   - **Correct:** `/users/{user_id}/orders`, `/orders/{order_id}/items`
   - **Incorrect:** `/users/orders/{user_id}`, `/orders/items/{order_id}`
 
-### 6. Use Top-Level Resources (When Possible)
+### 4.1.6 Use Top-Level Resources (When Possible)
 - To ensure simplicity, aim for limited nesting of resources.
   - **Correct:** `/items/{item_id}`
   - **Incorrect:** `/users/{user_id}/items/{item_id}`
 
-### 7. Avoid Verbs in the URI
+### 4.1.7 Avoid Verbs in the URI
 - The HTTP verb should dictate the action, not the URI.
 
   | **Incorrect**       | **Correct**   |
