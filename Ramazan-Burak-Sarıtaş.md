@@ -1,8 +1,10 @@
 
 ## 🔹 About
 
-Hi! I'm Ramazan Burak Sarıtaş, a junior Computer Engineering student at Boğaziçi University. <br>
-My interests are currently in Web Development and Software Development, and I have been working as a freelance Graphic Designer for the past +2 years. Mixing these together, my aim is to be a Front-end Developer (hopefully 🫡).
+Hi! I'm Burak, a senior Computer Engineering student at Boğaziçi University. <br>
+My interests are currently in Web Development and Software Development, and I have been working as a freelance Graphic Designer for the past +3 years. Mixing these together, my aim is to be a Front-end Developer (hopefully 🫡).
+
+- Update: As of senior year, I am no longer interested in Front-end Development due to work experiences, Back-end instead. 
 
 ## 🔹 Social
 
@@ -15,7 +17,7 @@ src="https://img.shields.io/badge/rburaksaritas-000000?style=flat-square&logo=gi
 ## 🔹 Tools
 
 - <strong>Programming:</strong> 
-C++ | Java | Python | HTML | CSS | JavaScript
+C++ | Java (Spring Boot) | Python (Flask) | HTML | CSS | JavaScript (Node.js, Express.js) | SQL
 
 - <strong>Graphic Design:</strong> 
 Adobe Photoshop | Adobe Illustrator
