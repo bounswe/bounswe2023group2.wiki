@@ -2,15 +2,15 @@
 
 ## Details
 🗓️   **Date:**  13/10/2023 <br />
-🕖   **Time:**  17.00 -  <br />
+🕖   **Time:**  17.00 - 18.00  <br />
 📍   **Location:** Zoom <br />
 📝   **Note Takers:** To be decided <br />
 
 ### Attendees
-- [ ] Begüm Arslan
-- [ ] Mehmet Kuzulugil
-- [ ] Aziza Mankenova
-- [ ] Ramazan Burak Sarıtaş
+- [x] Begüm Arslan
+- [x] Mehmet Kuzulugil
+- [x] Aziza Mankenova
+- [x] Ramazan Burak Sarıtaş
 - [ ] Buse Tolunay
 
 ## Agenda
