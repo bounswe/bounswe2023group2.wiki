@@ -1,7 +1,7 @@
 ## 1. Introduction
 
 ### 1.1 Purpose of Document
-This document aims to set the API standards of RaDP. Templates, standards, or common best practice examples are not in the scope of this document.
+This document aims to set the API standards of DaRP. Templates, standards, or common best practice examples are not in the scope of this document.
 
 ### 1.2 Status of Document
 Ongoing.
