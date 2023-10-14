@@ -130,10 +130,10 @@ Single item response (Note the array structure of data, although it contains onl
     HTTP/1.1  204
 ```
 
-## 3.2 On failure
+### 3.2 On failure
 Sample response codes to set standards:
 
-### 3.2.1 GET (HTTP 404)
+#### 3.2.1 GET (HTTP 404)
 ```
     HTTP/1.1  404
     Content-Type: application/json
@@ -145,7 +145,7 @@ Sample response codes to set standards:
     }
 ```
 
-### 3.2.2 DELETE (HTTP 404)
+#### 3.2.2 DELETE (HTTP 404)
 ```
     HTTP/1.1  404
     Content-Type: application/json
@@ -161,7 +161,7 @@ Sample response codes to set standards:
     }
 ```
 
-### 3.2.3 POST (HTTP 400)
+#### 3.2.3 POST (HTTP 400)
 ```
     HTTP/1.1  404
     Content-Type: application/json
@@ -178,7 +178,7 @@ Sample response codes to set standards:
     }
 ```
 
-### 3.2.4 _ANY VERB_ (HTTP 401: Unauthorized access)
+#### 3.2.4 _ANY VERB_ (HTTP 401: Unauthorized access)
 ```
     HTTP/1.1  401
     Content-Type: application/json
@@ -193,7 +193,7 @@ Sample response codes to set standards:
     }
 ```
 
-### 3.2.5 _ANY VERB_ (HTTP 401: Login required)
+#### 3.2.5 _ANY VERB_ (HTTP 401: Login required)
 ```
     HTTP/1.1  401
     Content-Type: application/json
