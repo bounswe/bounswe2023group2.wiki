@@ -111,8 +111,19 @@ Adobe Photoshop | Adobe Illustrator
 
 | Task                                       | Type        | Duration | Issue           |
 | ------------------------------------------ | ----------- | -------- | --------------- |
-| Attended Lab 1                             | Meeting     | 120 min  | -               |
-| Opened Issues related to Weekly Lab Report 1 | Management | 30 min   | #260 to #275    |
+| Attended [Lab 1](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report) | Meeting     | 120 min  | -               |
+| Opened Issues related to Weekly Lab Report 1 | Management | 30 min  | #260 to #275 except 261/262   |
+| Updated Wiki Home Page                     | Documentation | 20 min | [#274](https://github.com/bounswe/bounswe2023group2/issues/274)|# # 
+</details>
 
+<details>
+<summary>Week 2 (09.10.2023 - 15.10.2023)</summary>
 
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended [Lab 2](https://github.com/bounswe/bounswe2023group2/wiki/Report-2) | Meeting     | 120 min  | -               |
+| Opened Issues related to Weekly Lab Report 2 | Management | 30 min   | #284 to #299 except 289/291/293/294/296  |
+| Attended [Backend Team Meeting](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231) | Meeting     | 30 min  | -                |
+| Self-studied MongoDB for Backend | Self-Study | 60 min | [#286](https://github.com/bounswe/bounswe2023group2/issues/286) |
+| Contributed to the [API Conventions Document](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions) by adding naming conventions and reformatting document in general | Documentation | 30 min | [#290](https://github.com/bounswe/bounswe2023group2/issues/290)
 </details>
