@@ -37,7 +37,7 @@ Error messages will adhere to our API's JSON structure standard. Base components
 ### 3.1 On successfull calls
 Sample response codes to set standards:
 
-### 3.1.1 GET - Single item (HTTP 200)
+#### 3.1.1 GET - Single item (HTTP 200)
 Single item response (Note the array structure of data, although it contains only one item):
 ```
     HTTP/1.1 200
@@ -58,7 +58,7 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-### 3.1.2 GET - Item List (HTTP 200)
+#### 3.1.2 GET - Item List (HTTP 200)
 ```
     HTTP/1.1 200
     Pagination-Count: 100
@@ -87,7 +87,7 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-### 3.1.3 POST - Create New Item (HTTP 201)
+#### 3.1.3 POST - Create New Item (HTTP 201)
 ```
     HTTP/1.1  201
     Location: /v1/items/12
@@ -99,9 +99,9 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-### 3.1.4 PUT - Update Item (HTTP 200/204)
+#### 3.1.4 PUT - Update Item (HTTP 200/204)
 
-#### 3.1.4.1 If updated entity is to be sent after the update
+##### 3.1.4.1 If updated entity is to be sent after the update
 ```
     HTTP/1.1  200
     Content-Type: application/json
@@ -120,12 +120,12 @@ Single item response (Note the array structure of data, although it contains onl
     }
 ```
 
-#### 3.1.4.2 If updated entity is not to be sent after the update
+##### 3.1.4.2 If updated entity is not to be sent after the update
 ```
     HTTP/1.1  204
 ```
 
-### 3.1.5 DELETE - Item (HTTP 204)
+#### 3.1.5 DELETE - Item (HTTP 204)
 ```
     HTTP/1.1  204
 ```
