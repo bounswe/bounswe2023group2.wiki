@@ -215,3 +215,54 @@ Sample response codes to set standards:
             ]
     }
 ```
+
+# Naming Conventions
+
+For improved consistency, clarity, and predictability, adhering to a uniform naming convention for our API endpoints is critical. Below are the guidelines to be followed:
+
+## URI Naming Guidelines
+
+### 1. Use Lowercase Letters
+- URIs should begin with a letter and utilize only lowercase letters.
+  - **Correct:** `/users`, `/orders`
+  - **Incorrect:** `/Users`, `/Orders`
+
+### 2. Use Plural Nouns
+- When pointing to collections of resources, always use plural nouns.
+  - **Correct:** `/users`, `/orders`
+  - **Incorrect:** `/user`, `/order`
+
+### 3. Hyphen Separate Resource Names
+- For improved readability in URI paths, separate literals/expressions using a hyphen (`-`).
+  - **Correct:** `/user-info`, `/order-history`
+  - **Incorrect:** `/userinfo`, `/orderhistory`
+
+### 4. Underscore Separate Query Strings
+- Separate literals/expressions in query strings using an underscore (`_`).
+  - **Correct:** `/users?sort_by=name`, `/orders?filter_by_status=completed`
+  - **Incorrect:** `/users?sort-by=name`, `/orders?filter-by-status=completed`
+
+### 5. Use Sub-resource Collections for Relations
+- For indicating a relationship to another collection of resources, sub-resource collections should be placed directly beneath an individual resource.
+  - **Correct:** `/users/{user_id}/orders`, `/orders/{order_id}/items`
+  - **Incorrect:** `/users/orders/{user_id}`, `/orders/items/{order_id}`
+
+### 6. Use Top-Level Resources (When Possible)
+- To ensure simplicity, aim for limited nesting of resources.
+  - **Correct:** `/items/{item_id}`
+  - **Incorrect:** `/users/{user_id}/items/{item_id}`
+
+### 7. Avoid Verbs in the URI
+- The HTTP verb should dictate the action, not the URI.
+
+  | **Incorrect**       | **Correct**   |
+  |---------------------|---------------|
+  | GET /getAllUsers    | GET /users    |
+  | POST /createUser    | POST /users   |
+  | PUT /updateUser/1   | PUT /users/1  |
+  | DELETE /deleteUser/1| DELETE /users/1|
+
+---
+
+It's essential to maintain these conventions across all teams and all parts of the project to ensure the API remains user-friendly, consistent, and easy to maintain.
+
