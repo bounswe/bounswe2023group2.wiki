@@ -252,8 +252,8 @@ For improved consistency, clarity, and predictability, adhering to a uniform nam
   |---------------------|---------------|
   | GET /getAllUsers    | GET /users    |
   | POST /createUser    | POST /users   |
-  | PUT /updateUser/1   | PUT /users/1  |
-  | DELETE /deleteUser/1| DELETE /users/1|
+  | PUT /updateUser/{id}| PUT /users/{id}|
+  | DELETE /deleteUser/{id}| DELETE /users/{id}|
 
 ---
 
