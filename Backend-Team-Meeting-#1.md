@@ -4,7 +4,7 @@
 🗓️   **Date:**  13/10/2023 <br />
 🕖   **Time:**  17.00 - 18.00  <br />
 📍   **Location:** Zoom <br />
-📝   **Note Takers:** To be decided <br />
+📝   **Note Takers:** Mehmet Kuzulugil <br />
 
 ### Attendees
 - [x] Begüm Arslan
