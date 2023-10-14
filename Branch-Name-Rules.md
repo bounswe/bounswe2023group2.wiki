@@ -20,6 +20,8 @@
 
     Release: For preparation of a new release.
 
+    Test: Testing related work.
+
 Example:
 
     FE/feature/login-page
