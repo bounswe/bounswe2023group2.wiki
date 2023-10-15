@@ -14,11 +14,11 @@ We will create a platform that will help to communicate between different source
 - [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
 - [Buse Tolunay](https://github.com/bounswe/bounswe2023group2/wiki/Buse-Tolunay)
 - [Can Bora Uğur](https://github.com/bounswe/bounswe2023group2/wiki/Can-Bora-Uğur)
+- [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 
 ### Former Members - CMPE352
 - [Mehmet Emin İpekdal](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Emin-İpekdal)
 - [Aras Güngöre](https://github.com/bounswe/bounswe2023group2/wiki/Aras-G%C3%BCng%C3%B6re)
-- [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 - [~~Ersel Çanakçili~~](https://github.com/bounswe/bounswe2023group2/wiki/Ersel-Çanakçılı) :'(
 ***
 ## About Project :pencil2:
