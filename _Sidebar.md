@@ -9,6 +9,7 @@
 * [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
 * [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
 * [Branch Name Rules](https://github.com/bounswe/bounswe2023group2/wiki/Branch-Name-Rules)
+* [API Conventions](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions)
 
 </details>
 
