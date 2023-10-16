@@ -149,7 +149,7 @@ Sample response codes to set standards:
       "ErrorData": 
       "ErrorData": [ 
               {
-                  "message": "User: Cezmi Baskın"
+                  "message": "User: Cezmi Baskın does not exist"
               }
       ]
     }
