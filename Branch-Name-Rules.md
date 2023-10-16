@@ -40,4 +40,3 @@ Example:
 * Provide a concise and descriptive title for the branch. The title should explain the purpose or goal of the branch.
 * Keep branch names reasonably short, ideally under 50 characters, to maintain clarity and prevent issues with some systems or tools.
 
-https://medium.com/@ketansomvanshi007/structuring-a-fastapi-app-an-in-depth-guide-cdec3b8f4710
