@@ -95,7 +95,12 @@ Single item response (Note the array structure of data, although it contains onl
  
     {
       "status": "OK",
-      "message": "The item was created successfully"
+      "message": "Resource created",
+      "data": [
+                 {
+                    "resourceId": 1001
+                 }
+               ]
     }
 ```
 
@@ -141,7 +146,12 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "The user does not exist",
-      "ErrorData": "User: Cezmi Baskın"
+      "ErrorData": 
+      "ErrorData": [ 
+              {
+                  "message": "User: Cezmi Baskın"
+              }
+      ]
     }
 ```
 
