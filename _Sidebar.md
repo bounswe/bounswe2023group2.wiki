@@ -1,5 +1,51 @@
 # Group 2 Disaster Response Platform
 
+## CMPE451
+ :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan)
+
+<details>
+<summary>:scroll: Rules</summary>
+
+* [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
+* [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
+* [Branch Name Rules](https://github.com/bounswe/bounswe2023group2/wiki/Branch-Name-Rules)
+
+</details>
+
+<details>
+<summary>:pencil: Lab Reports</summary>
+
+* [Lab 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report)
+* [Lab 2 Report](https://github.com/bounswe/bounswe2023group2/wiki/Report-2)
+
+</details>
+<details>
+<summary>:date: Meetings</summary>
+<details>
+<summary>:date: Backend Team Meetings</summary>
+
+* [Meeting Notes -BE #1 -13.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231)
+</details>
+</details>
+
+<details>
+<summary>:busts_in_silhouette: Team Members</summary>
+
+* [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
+* [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
+* [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
+* [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
+* [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
+* [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
+* [Aziza Mankenova](https://github.com/bounswe/bounswe2023group2/wiki/Aziza-Mankenova)
+* [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
+* [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
+* [Buse Tolunay](https://github.com/bounswe/bounswe2023group2/wiki/Buse-Tolunay)
+* [Can Bora Uğur](https://github.com/bounswe/bounswe2023group2/wiki/Can-Bora-Uğur)
+* [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
+
+</details>
+
 ## CMPE352
 :pushpin: [Milestone Report 1](https://github.com/bounswe/bounswe2023group2/wiki/Milestone-1-Report)
 
@@ -101,51 +147,7 @@
 
 </details>
 
-## CMPE451
- :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan)
 
-<details>
-<summary>:scroll: Rules</summary>
-
-* [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
-* [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
-* [Branch Name Rules](https://github.com/bounswe/bounswe2023group2/wiki/Branch-Name-Rules)
-
-</details>
-
-<details>
-<summary>:pencil: Lab Reports</summary>
-
-* [Lab 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report)
-* [Lab 2 Report](https://github.com/bounswe/bounswe2023group2/wiki/Report-2)
-
-</details>
-<details>
-<summary>:date: Meetings</summary>
-<details>
-<summary>:date: Backend Team Meetings</summary>
-
-* [Meeting Notes -BE #1 -13.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231)
-</details>
-</details>
-
-<details>
-<summary>:busts_in_silhouette: Team Members</summary>
-
-* [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
-* [Hasan Bingölbali](https://github.com/bounswe/bounswe2023group2/wiki/Hasan-Bingölbali)
-* [Halil İbrahim Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Halil-İbrahim-Gürbüz)
-* [Merve Gürbüz](https://github.com/bounswe/bounswe2023group2/wiki/Merve-G%C3%BCrb%C3%BCz) 
-* [Mehmet Kuzulugil](https://github.com/bounswe/bounswe2023group2/wiki/Mehmet-Kuzulugil)
-* [Cahid Enes Keleş](https://github.com/bounswe/bounswe2023group2/wiki/Cahid-Enes-Keleş)
-* [Aziza Mankenova](https://github.com/bounswe/bounswe2023group2/wiki/Aziza-Mankenova)
-* [Ramazan Burak Sarıtaş](https://github.com/bounswe/bounswe2023group2/wiki/Ramazan-Burak-Sar%C4%B1ta%C5%9F)
-* [Egecan Serbester](https://github.com/bounswe/bounswe2023group2/wiki/Egecan-Serbester)
-* [Buse Tolunay](https://github.com/bounswe/bounswe2023group2/wiki/Buse-Tolunay)
-* [Can Bora Uğur](https://github.com/bounswe/bounswe2023group2/wiki/Can-Bora-Uğur)
-* [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
-
-</details>
 
 
 
