@@ -103,6 +103,16 @@
 
 ## CMPE451
  :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan)
+
+<details>
+<summary>:scroll: Rules</summary>
+
+* [Issue Rules](https://github.com/bounswe/bounswe2023group2/wiki/Issue-Management-Rules)
+* [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
+* [Branch Name Rules](https://github.com/bounswe/bounswe2023group2/wiki/Branch-Name-Rules)
+
+</details>
+
 <details>
 <summary>:pencil: Lab Reports</summary>
 
@@ -136,4 +146,7 @@
 * [Ömer Şahin Albayram](https://github.com/bounswe/bounswe2023group2/wiki/%C3%96mer-%C5%9Eahin-Albayram)
 
 </details>
+
+
+
 
