@@ -80,7 +80,17 @@ Add Branch Name Rules into SideBar | [#318](https://github.com/bounswe/bounswe20
 |Backend Team Meeting #2| [#329](https://github.com/bounswe/bounswe2023group2/issues/329)|Backend Team| 18.10.2023| 40 min|
 | CI/CD backbone/draft prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 21.10.2023 | 2 h | 
 |Research for Annotation standards| [#334](https://github.com/bounswe/bounswe2023group2/issues/334)|Mehmet|24.10.2023| 1h|
-|.|.|.|.|.|
+|Mobile - Profile page UI |[#335](https://github.com/bounswe/bounswe2023group2/issues/335)|Cahid| 24.10.2023 | 2h |
+|Mobile - Adding Login and Sign in Functions |[#336](https://github.com/bounswe/bounswe2023group2/issues/336)|Hasan| 24.10.2023 | 4h |
+|Mobile - Simple main page and navigation bar  |[#337](https://github.com/bounswe/bounswe2023group2/issues/337)|Egecan| 24.10.2023 | 4h |
+|Mobile - Mobile - Add Need Form  |[#338](https://github.com/bounswe/bounswe2023group2/issues/338)|Halil| 24.10.2023 | 3h |
+|Mobile - Creating User Table in Local Database  |[#340](https://github.com/bounswe/bounswe2023group2/issues/340)|Cahid| 24.10.2023 | 2h |
+|Mobile - Creating Need Table in Local Database  |[#341](https://github.com/bounswe/bounswe2023group2/issues/341)|Egecan| 24.10.2023 | 2h |
+|Mobile - Creating Action Table in Local Database  |[#342](https://github.com/bounswe/bounswe2023group2/issues/342)|Halil| 24.10.2023 | 2h |
+|Mobile - Creating Emergency Table in Local Database|[#343](https://github.com/bounswe/bounswe2023group2/issues/342)|Egecan| 24.10.2023 | 2h |
+|Mobile - Creating Event Table in Local Database|[#344](https://github.com/bounswe/bounswe2023group2/issues/344)|Halil| 24.10.2023 | 2h |
+|Mobile - Creating Resource Table in Local Database |[#345](https://github.com/bounswe/bounswe2023group2/issues/345)|Hasan| 24.10.2023 | 2h |
+|Mobile - Team Meeting #1 |[#346](https://github.com/bounswe/bounswe2023group2/issues/346)|Mobile-Team| 24.10.2023 | 40min |
 
 ## Risks
 
