@@ -51,6 +51,7 @@ In summary, the next week is about setting up the foundational elements of our p
 | Backend Team Meeting #1 | [#312](https://github.com/bounswe/bounswe2023group2/issues/312)|Back-end Team | 13.10.2023| [BE-1 Meeting Notes](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231) |
 Add Branch Name Rules into SideBar | [#318](https://github.com/bounswe/bounswe2023group2/issues/318)| Egecan | 17.10.2023| [Sidebar](https://github.com/bounswe/bounswe2023group2/wiki) |
 | Exploring HackMD as a collaborative Markdown platform for efficient lab report creation. | [#333](https://github.com/bounswe/bounswe2023group2/issues/333) | Burak | 17.10.2023 | [Lab Report 3 Workspace](https://hackmd.io/h6jfSLYuSDS2kP0kpe2mpA) |
+| Adding a label for Research issues. | -  | Burak | 17.10.2023 | [Labels](https://github.com/bounswe/bounswe2023group2/labels) |
 
 
 ## Planned vs. Actual
@@ -78,12 +79,12 @@ Add Branch Name Rules into SideBar | [#318](https://github.com/bounswe/bounswe20
 | RAM preparation |[#332](https://github.com/bounswe/bounswe2023group2/issues/332)|Begüm, Egecan, Şahin|21.10.2023| 2 h|
 |Backend Team Meeting #2| [#329](https://github.com/bounswe/bounswe2023group2/issues/329)|Backend Team| 18.10.2023| 40 min|
 | CI/CD backbone/draft prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 21.10.2023 | 2 h | 
-|.|.|.|.|.|
+|Research for Annotation standards| [#334](https://github.com/bounswe/bounswe2023group2/issues/334)|Mehmet|24.10.2023| 1h|
 |.|.|.|.|.|
 
 ## Risks
 
-- We may not have enough knowledge to develop using some technologies, as our own training for the chosen technologies and their development happen at the same time. 
+- We may not have enough knowledge to develop using some technologies, as our own training for those technologies and development happen at the same time. 
 - We might encounter problems with hashing and sessions in Authentication 
 - Working together on github as a large and novice group, we might have some merge conflicts
 - Possible earthquake in Istanbul before we complete the project. (that is why we work hard)
