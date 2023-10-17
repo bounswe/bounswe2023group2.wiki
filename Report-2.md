@@ -84,3 +84,4 @@ Self-training on new technologies might take longer than expected, especially if
 - Ramazan Burak Sarıtaş
 - Halil İbrahim Gürbüz
 - Can Bora Uğur
+- Hasan Bingölbali
