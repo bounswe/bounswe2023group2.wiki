@@ -19,7 +19,7 @@ docker-compose up -d --build frontend
 ```
 - You can easily implement it for backend by just writing backend and 3000 instead of 8000.
 
-## Database installation and usage
+## MongoDB installation and usage
 - You can see the definition of our database in docker-compose.yaml . If you want to just run the mongo on local you can use:
 ```
 docker run -d -p 27017:27017 --name darpDB mongo
@@ -31,7 +31,7 @@ docker-compose up -d --build mongo
 ```
 
 - Since MongoDB stores data in a schema-less format, unlike relational databases, There is no need to create tables (its name is collection in Mongo) at first. But you need to create a Database for the application. Our Database name is `disasterApp` for now. You can easily create the database on Mongodbcompass UI.
-- The backend team will initialize schemas (table in SQL) while developing. But for now It will be enough to run Mongo container.
+- The backend team will initialize schemas while developing. But for now, It will be enough to run Mongo container.
 
 
 
