@@ -1,7 +1,8 @@
 # Group 2 Disaster Response Platform
 
 ## CMPE451
- :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan)
+ :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan) \
+ :pushpin: [Docker and local deployment tutorial](https://github.com/bounswe/bounswe2023group2/wiki/Docker-and-local-deployment-tutorial)
 
 <details>
 <summary>:scroll: Rules</summary>
