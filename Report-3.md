@@ -10,6 +10,7 @@
 ## What was planned for the week? How did it go?
 
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | ... |
+| ----------- | ----- | -------- | --- | --- | ------------------ | --------------- |
 | CI/CD backbone/draft prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h | 3 h |
 | A wiki document for members about the usage and local implementation of CI/CD prepared | [#285](https://github.com/bounswe/bounswe2023group2/issues/285) | Merve, Begüm, Mehmet |17.10.2023 | 1 h | 1 h |
 | Self training of technologies for back-end |  [#286](https://github.com/bounswe/bounswe2023group2/issues/286) | Back-end team | 17.10.2023 | 3 h | 3 h |
