@@ -14,16 +14,16 @@ The team may seem to be slow in self training issues which is not a risk for the
 ## What was planned for the week? How did it go?
 _(Italic shows the plan item's status should be checked by the team. Sure that we finished?)_
 
-| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | ... |
+| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | Artifacts |
 | ----------- | ----- | -------- | --- | --- | ------------------ | --------------- |
-| _CI/CD backbone/draft prepared_ | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h | 3 h |
+| CI/CD backbone/draft prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h | 3 h | [#322](https://github.com/bounswe/bounswe2023group2/pull/322) |
 | _A wiki document for members about the usage and local implementation of CI/CD prepared_ | [#285](https://github.com/bounswe/bounswe2023group2/issues/285) | Merve, Begüm, Mehmet |17.10.2023 | 1 h | 1 h |
 | _Self training of technologies for back-end_ |  [#286](https://github.com/bounswe/bounswe2023group2/issues/286) | Back-end team | 17.10.2023 | 3 h | 3 h |
 | Self training of technologies for mobile | [#287](https://github.com/bounswe/bounswe2023group2/issues/287) | Front-end team | 17.10.2023 | 3 h | 3 h |
 | Self training of technologies for front-end | [#288](https://github.com/bounswe/bounswe2023group2/issues/288)  | Mobile team	| 17.10.2023 | 3 h | 3 h |
-| Empty Android Studio project created | [#289](https://github.com/bounswe/bounswe2023group2/issues/289) | Mobile team | 17.10.2023 | 1 h | 1 h |
-| API convention - data structure, error handling, response codes | [#290](https://github.com/bounswe/bounswe2023group2/issues/290) | Back-end team| 17.10.2023 | 3 h | 3 h |
-| Navigation Structure for Mobile Application created| [#291](https://github.com/bounswe/bounswe2023group2/issues/291) | Egecan | 17.10.2023 | 4 h | 4 h |
+| Empty Android Studio project created | [#289](https://github.com/bounswe/bounswe2023group2/issues/289) | Mobile team | 17.10.2023 | 1 h | 1 h | [#317](https://github.com/bounswe/bounswe2023group2/pull/317)|
+| API convention - data structure, error handling, response codes | [#290](https://github.com/bounswe/bounswe2023group2/issues/290) | Back-end team| 17.10.2023 | 3 h | 3 h |[API-Conventions](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions) |
+| Navigation Structure for Mobile Application created| [#291](https://github.com/bounswe/bounswe2023group2/issues/291) | Egecan | 17.10.2023 | 4 h | 4 h | [#317](https://github.com/bounswe/bounswe2023group2/pull/317)|
 | Initial Database - installation and design setup | [#292](https://github.com/bounswe/bounswe2023group2/issues/292) | Merve, Aziza | 17.10.2023 | 3 h | 3 h |
 | Create Network Utility Class for mobile | [#293](https://github.com/bounswe/bounswe2023group2/issues/293) | Hasan | 17.10.2023 | 5 h | 5 h |
 | Utility mailbox for the project will be arranged with boun.edu.tr extension. With SMTP configuration tested. | [#295](https://github.com/bounswe/bounswe2023group2/issues/295) | Mehmet K. | 17.10.2023 | 3 h |
@@ -66,3 +66,4 @@ World War III
 - Ramazan Burak Sarıtaş
 - Halil İbrahim Gürbüz
 - Can Bora Uğur
+- Ömer Şahin Albayram
