@@ -12,12 +12,13 @@ Another important development of the week is about the actual work of subteams. 
 The team may seem to be slow in self training issues which is not a risk for the time being. This issue should rather be seen as a result of a much optimistic approach of the previous team meeting. This optimism was not beyond limits, so sometimes it is better to be too optimistic.
  
 ## What was planned for the week? How did it go?
+_(Italic shows the plan item's status should be checked by the team. Sure that we finished?)_
 
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | ... |
 | ----------- | ----- | -------- | --- | --- | ------------------ | --------------- |
-| CI/CD backbone/draft prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h | 3 h |
-| A wiki document for members about the usage and local implementation of CI/CD prepared | [#285](https://github.com/bounswe/bounswe2023group2/issues/285) | Merve, Begüm, Mehmet |17.10.2023 | 1 h | 1 h |
-| Self training of technologies for back-end |  [#286](https://github.com/bounswe/bounswe2023group2/issues/286) | Back-end team | 17.10.2023 | 3 h | 3 h |
+| _CI/CD backbone/draft prepared_ | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 17.10.2023 | 3 h | 3 h |
+| _A wiki document for members about the usage and local implementation of CI/CD prepared_ | [#285](https://github.com/bounswe/bounswe2023group2/issues/285) | Merve, Begüm, Mehmet |17.10.2023 | 1 h | 1 h |
+| _Self training of technologies for back-end_ |  [#286](https://github.com/bounswe/bounswe2023group2/issues/286) | Back-end team | 17.10.2023 | 3 h | 3 h |
 | Self training of technologies for mobile | [#287](https://github.com/bounswe/bounswe2023group2/issues/287) | Front-end team | 17.10.2023 | 3 h | 3 h |
 | Self training of technologies for front-end | [#288](https://github.com/bounswe/bounswe2023group2/issues/288)  | Mobile team	| 17.10.2023 | 3 h | 3 h |
 | Empty Android Studio project created | [#289](https://github.com/bounswe/bounswe2023group2/issues/289) | Mobile team | 17.10.2023 | 1 h | 1 h |
