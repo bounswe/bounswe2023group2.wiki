@@ -1,6 +1,8 @@
 ## Welcome to the Disaster Response Group 2 wiki!
 We will create a platform that will help to communicate between different sources to respond disasters. While most applications aim to point the area needing to help, by using our app; users will also see actions that are being taken, so that resource allocation will be efficiently done.
 
+- [Demo URL](http://3.218.226.215:3000/)
+
 ## Team Members - CMPE451 :busts_in_silhouette:
 
 - [Begüm Arslan](https://github.com/bounswe/bounswe2023group2/wiki/Beg%C3%BCm-Arslan)
