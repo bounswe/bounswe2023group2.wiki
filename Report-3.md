@@ -7,7 +7,7 @@
 ## Progress Summary
 The group is content of the kick start. The project plan (which will be reviewed as planned in the plan but will also be subject to continuous  scrutiny) has been prepared with contributions by the sub teams and will be a very useful map for our following efforts.
 
-Another important development of the week is about the actual work of subteams. Backend, frontend and mobile teams made a quick (and meticulous as well) start in developing the code with backbone/design issues. 
+Another important development of the week is about the actual work of subteams. Backend, frontend and mobile teams made a quick (and [meticulous](https://www.google.com/search?q=meticulous+meaning) as well) start in developing the code with backbone/design issues. 
 
 The team may seem to be slow in self training issues which is not a risk for the time being. This issue should rather be seen as a result of a much optimistic approach of the previous team meeting. This optimism was not beyond limits, so sometimes it is better to be too optimistic.
  
