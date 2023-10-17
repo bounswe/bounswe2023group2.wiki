@@ -5,7 +5,7 @@
 **Date:** 17.10.2023
 
 ## Progress Summary
-The group is content of the kick start. The project plan (which will be reviewed as planned in the plan but will also be subject to continuous  scrutiny) has been prepared with contributions by the sub teams and will be a very useful map for our followin18efforts.
+The group is content of the kick start. The project plan (which will be reviewed as planned in the plan but will also be subject to continuous  scrutiny) has been prepared with contributions by the sub teams and will be a very useful map for our following efforts.
 
 Another important development of the week is about the actual work of subteams. Backend, frontend and mobile teams made a quick (and [meticulous](https://www.google.com/search?q=meticulous+meaning) as well) start in developing the code with backbone/design issues. 
 
@@ -13,11 +13,14 @@ The team may seem to be slow in self training issues which is not a risk for the
 
 ### Objectives for the following week
 
-In 2 weeks the first deliverables for Customer Milestone 1 will be ready. So next week is a good point to get some functions ready to check and test.
+With only 2 weeks left until the Customer Milestone 1 deliverables are due, our focus for the upcoming week will be:
 
-The team intends to draft a starting part of the platform before next week.
+- **Preparation**: We want to have a few key functions up and running so we can test them out and make sure they're working as expected.
+- **Platform Foundation**: Our aim is to have the initial parts of our platform ready by the end of next week.
+- **Backend Progress**: A core backend function will be completed. This will act as a sample to guide further developments.
+- **Frontend & Mobile Sync**: As soon as the backend function is finalized, our frontend and mobile teams will integrate and adapt it for user interaction.
 
-Backend functionality for an exampling function will be ready. Mobile and frontend functionality will be using it and be ready.
+In summary, the next week is about setting up the foundational elements of our platform and ensuring we're on track for upcoming milestone.
  
 ## What was planned for the week? How did it go?
 
@@ -41,20 +44,22 @@ Backend functionality for an exampling function will be ready. Mobile and fronte
 
 ## Completed tasks that were not planned for the week
 
-| Description | Issue | Assignee | Due | PR  |
+| Description | Issue | Assignee | Due | Artifacts  |
 | ----------- | ----- | -------- | --- | --- |
 | Defining branch name rules| [#310](https://github.com/bounswe/bounswe2023group2/issues/310)|Begüm | 15.10.2023| [Branch-Name-Rules](https://github.com/bounswe/bounswe2023group2/wiki/Branch-Name-Rules) |
 | Creating Backend Folder Structure| [#313](https://github.com/bounswe/bounswe2023group2/issues/313)|Begüm | 17.10.2023| [PR](https://github.com/bounswe/bounswe2023group2/pull/314) |
 | Backend Team Meeting #1 | [#312](https://github.com/bounswe/bounswe2023group2/issues/312)|Back-end Team | 13.10.2023| [BE-1 Meeting Notes](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231) |
 Add Branch Name Rules into SideBar | [#318](https://github.com/bounswe/bounswe2023group2/issues/318)| Egecan | 17.10.2023| [Sidebar](https://github.com/bounswe/bounswe2023group2/wiki) |
+| Exploring HackMD as a collaborative Markdown platform for efficient lab report creation. | [#333](https://github.com/bounswe/bounswe2023group2/issues/333) | Burak | 17.10.2023 | [Lab Report 3 Workspace](https://hackmd.io/h6jfSLYuSDS2kP0kpe2mpA) |
 
 
 ## Planned vs. Actual
-- Preparing the Wiki document for CI/CD operation had to be postponed.
-- Teams had a quick start on coding.
-- A new member joined to Frontend team, project plan readjusted. 
-- We were informed that it would not be possible to get a utility mailbox for the project with boun.edu.tr extension.
-- When we worked separately and developed at the same time, the branch to be pulled later gets a conflict with main branch.
+
+- We faced challenges with EC2 and AWS configurations, causing a delay in preparing the Wiki document for the CI/CD operation. We are working on resolving these issues.
+- Teams had a quicker start on coding than presumed.
+- A new team member was added to the Frontend team, leading to some adjustments in the project plan.
+- We were informed that we will not be able to arrange a utility mailbox with a boun.edu.tr extension for our project.
+- Simultaneous development led to some conflicts in the main branch on the merging stage.
 
 ## Your plans for the next week
 
@@ -70,20 +75,22 @@ Add Branch Name Rules into SideBar | [#318](https://github.com/bounswe/bounswe20
 |Frontend - profile page design and implementation |[#330](https://github.com/bounswe/bounswe2023group2/issues/330)| Can Bora |25.10.2023| 5h |
 |Backend - Profile edit-create-delete endpoint implementation |[#324](https://github.com/bounswe/bounswe2023group2/issues/324)|Mehmet, Burak|26.10.2023| 5h |
 |Frontend - Adding Emergency button on navbar|[#321](https://github.com/bounswe/bounswe2023group2/issues/321)|Şahin|18.10.2023|20 min|
-|Mobil - RAM preparation |[#332](https://github.com/bounswe/bounswe2023group2/issues/332)|Begüm, Egecan, Şahin|21.10.2023| 2 h|
+| RAM preparation |[#332](https://github.com/bounswe/bounswe2023group2/issues/332)|Begüm, Egecan, Şahin|21.10.2023| 2 h|
 |Backend Team Meeting #2| [#329](https://github.com/bounswe/bounswe2023group2/issues/329)|Backend Team| 18.10.2023| 40 min|
+| CI/CD backbone/draft prepared | [#284](https://github.com/bounswe/bounswe2023group2/issues/284) | Merve (assisted by: Begüm, Mehmet) | 21.10.2023 | 2 h | 
 |.|.|.|.|.|
 |.|.|.|.|.|
 
 ## Risks
 
-World War III 
-(Big risk)
-
+- We may not have enough knowledge to develop using some technologies, as our own training for the chosen technologies and their development happen at the same time. 
+- We might encounter problems with hashing and sessions in Authentication 
+- Working together on github as a large and novice group, we might have some merge conflicts
+- Possible earthquake in Istanbul before we complete the project. (that is why we work hard)
 ## Participants
 
 - Egecan Serbester 
-- Begüm Arslan (Reviewer)
+- Begüm Arslan
 - Merve Gürbüz
 - Cahid Enes Keleş
 - Aziza Mankenova
@@ -92,5 +99,5 @@ World War III
 - Ramazan Burak Sarıtaş
 - Halil İbrahim Gürbüz
 - Can Bora Uğur
-- Ömer Şahin Albayram (Writer)
+- Ömer Şahin Albayram
 - Hasan Bingölbali
