@@ -138,7 +138,8 @@ Adobe Photoshop | Adobe Illustrator
 | Attended [Lab 3](https://github.com/bounswe/bounswe2023group2/wiki/Report-3) | Meeting     | 120 min  | -               |
 | Opened some of the issues related to Weekly Lab Report 3 | Management | 15 min   | #324 to #329 except #328 |
 | Contributed to the writing of Weekly Lab Report 3 | Management | 30 min   | - |
-| Attended [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%331) | Meeting     | 30 min  | -                |
+| Attended [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%331) | Meeting     | 60 min  | -                |
+| Wrote meeting notes of [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%331) | Documentation     | 30 min  | -                |
 | Self-studied MongoDB for Backend | Self-Study | 60 min | [#286](https://github.com/bounswe/bounswe2023group2/issues/286) |
 | Implemented Backend CRUD for Resources | Implementation | ? min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325)
 </details>
