@@ -158,12 +158,7 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "The user does not exist",
-      "ErrorData": 
-      "ErrorData": [ 
-              {
-                  "message": "User: Cezmi Baskın does not exist"
-              }
-      ]
+      "ErrorDetails: "User: Cezmi Baskın does not exist"
     }
 ```
 
@@ -175,11 +170,7 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "User not deleted",
-      "ErrorData": [ 
-                {
-                    "message": "User: Cezmi Baskın does not exist"
-                }
-             ]
+      "ErrorDetails": "User: Cezmi Baskın does not exist"
     }
 ```
 
@@ -190,13 +181,7 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "User not updated",
-      "ErrorData": [ {
-                 "message": "Duplicate record for profile languages for User: Cezmi Baskın"
-             }, 
-             {
-                 "message": "Invalid proficiency level for User: Cezmi Baskın"
-             }
-          ]
+      "ErrorDetails": "Duplicate record for profile languages for User: Cezmi Baskın"
     }
 ```
 
@@ -208,10 +193,7 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "User not authorized to do this",
-      "ErrorData": [ {
-                    "message": "User Cezmi Baskın can not create resources"
-                 }
-            ]
+      "ErrorDetails": "User Cezmi Baskın can not create resources"
     }
 ```
 
@@ -223,11 +205,7 @@ Sample response codes to set standards:
     {
       "status": "Error",
       "ErrorMessage": "Login required",
-      "ErrorData": [ 
-                 {
-                    "message": "Login to create resources"
-                 }
-            ]
+      "ErrorDetails": "Login to create resources"
     }
 ```
 
