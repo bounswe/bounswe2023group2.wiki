@@ -44,17 +44,21 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
 
     {
-        "status": "OK",
-        "data": [
-           "resources": [
-               {
-                  "resourceId": 1001,
-                  "name": "shirt",
-                  "color": "red",
-                  "Sizes": [ "1", "2", "3"]
-               }
+      "status": "OK",
+      "data": {
+        "resources": [
+          {
+            "resourceId": 1001,
+            "name": "shirt",
+            "color": "red",
+            "Sizes": [
+              "1",
+              "2",
+              "3"
             ]
+          }
         ]
+      }
     }
 ```
 
