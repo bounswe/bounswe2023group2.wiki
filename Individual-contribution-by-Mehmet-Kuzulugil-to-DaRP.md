@@ -27,7 +27,7 @@ Starting on October 2nd 2023, contributed to DaRP of Group 2
 | Task | Type | Related documents/Issues |Duration |
 | -------- | -------- | -------- | -------- |
 | Docker self training | Research | | 3h |
-| Backend Team Meeting #2 | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2023group2/issues/329) | 2 h |
+| Backend Team Meeting #2 | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232) | 2 h |
 | Research for API Auth mechanisms | Research/Coding |  | 3 h |
 _To be continued..._
 
