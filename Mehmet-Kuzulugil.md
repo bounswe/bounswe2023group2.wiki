@@ -39,30 +39,3 @@ Oracle | PostgreSQL<br>
 # DaRP related information (2nd Semester - Fall 2023)
 For weekly efforts and other info about my personal contribution to the DaRP (CMPE 451):
 [Follow this link](https://github.com/bounswe/bounswe2023group2/wiki/Personal-Info-about-Mehmet-Kuzulugil-for-DaRP)
-
-## Weekly Effort - 451
-<details>
-<summary>Week 1 (02.10.2023 - 08.10.2023)</summary>
-
-| Task                                       | Type        | Duration | Issue           |
-| ------------------------------------------ | ----------- | -------- | --------------- |
-| |     | .. min  | -               |
-</details>
-
-<details>
-<summary>Week 2 (09.10.2023 - 15.10.2023)</summary>
-
-
-| Task                                       | Type        | Duration | Issue           |
-| ------------------------------------------ | ----------- | -------- | --------------- |
-| |     | .. min  | -               |
-</details>
-
-<details>
-<summary>Week 3 (16.10.2023 - 22.10.2023)</summary>
-
-
-| Task                                       | Type        | Duration | Issue           |
-| ------------------------------------------ | ----------- | -------- | --------------- |
-| |     | .. min  | -               |
-</details>
