@@ -5,7 +5,8 @@ Born in 1968 in Ankara. Admittance to BOUN CMPE in 1986. Dismissed in 1994.<br>
 Back to school in 2023. Determined to graduate before son begins university education.<br>
 _**Etc.**_ 
 <details>
-<summary>Details about profession</summary>
+<summary># Details about profession</summary>
+
 # Professional Life
 Software "engineer" between 1993-2014.<br>
 Journalism since 2019.<br>
