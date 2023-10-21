@@ -24,6 +24,10 @@ Starting on October 2nd 2023, contributed to DaRP of Group 2
 <details>
 <summary>Week 2 (17.10.2023 - 23.10.2023)</summary>
 
-
+| Task | Type | Related documents/Issues |Duration |
+| -------- | -------- | -------- | -------- |
+| Docker self training | Research | | 3h |
+| Backend Team Meeting #2 | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2023group2/issues/329) | 2 h |
+_To be continued..._
 
 </details>
