@@ -4,9 +4,10 @@
 Born in 1968 in Ankara. Admittance to BOUN CMPE in 1986. Dismissed in 1994.<br>
 Back to school in 2023. Determined to graduate before son begins university education.<br>
 _**Etc.**_ 
-<details>
 
 # Professional Life
+
+<details>
 
 <summary>Details about profession</summary>
 
