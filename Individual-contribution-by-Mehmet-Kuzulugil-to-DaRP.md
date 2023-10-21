@@ -1,0 +1,31 @@
+## Weekly Effort
+Starting on October 2nd 2023, contributed to DaRP of Group 2
+<details>
+<summary>Week 1 (3.10.2023 - 9.10.2023)</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| 1st Meeting in Lab| Meeting/Lab hour | 1.5 h |
+| Reviewing former work | Documentation | 0.5 h |
+
+</details>
+
+<details>
+<summary>Week 2 (10.10.2023 - 16.10.2023)</summary>
+
+| Task | Type | Related documents/Issues |Duration |
+| -------- | -------- | -------- |
+| API Convention Document| Documentation/Code sampling | [Issue #290](https://github.com/bounswe/bounswe2023group2/issues/290) | 1.5 h |
+| Reviewing former work | Documentation | | 0.5 h |
+
+</details>
+
+<details>
+<summary>Week 2 (17.10.2023 - 23.10.2023)</summary>
+
+| Task | Type | Duration |
+| -------- | -------- | -------- |
+| 1st Meeting in Lab| Meeting/Lab hour | 1.5 h |
+| Reviewing former work | Documentation | 0.5 h |
+
+</details>
