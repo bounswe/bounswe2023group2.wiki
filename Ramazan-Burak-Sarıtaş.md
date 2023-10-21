@@ -141,5 +141,5 @@ Adobe Photoshop | Adobe Illustrator
 | Attended [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232) | Meeting     | 60 min  | -                |
 | Wrote meeting notes of [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232) | Documentation     | 30 min  | -                |
 | Self-studied MongoDB for Backend | Self-Study | 60 min | [#286](https://github.com/bounswe/bounswe2023group2/issues/286) |
-| Implemented Backend CRUD for Resources | Implementation | 7 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
+| Implemented Backend CRUD for Resources | Implementation | ~ 450 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
 </details> 
