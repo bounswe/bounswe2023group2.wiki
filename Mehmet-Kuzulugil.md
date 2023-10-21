@@ -6,10 +6,10 @@ Back to school in 2023. Determined to graduate before son begins university educ
 _**Etc.**_ 
 <details>
 
+# Professional Life
+
 <summary>Details about profession</summary>
 
-
-# Professional Life
 Software "engineer" between 1993-2014.<br>
 Journalism since 2019.<br>
 _**Etc.**_ <br>
