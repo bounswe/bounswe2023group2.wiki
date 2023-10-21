@@ -35,6 +35,7 @@ Oracle | PostgreSQL<br>
 
 <a name="myfootnote1">1</a>: Custom application running on Autocad like CAD software
 </details>
+
 # DaRP related information (2nd Semester - Fall 2023)
 For weekly efforts and other info about my personal contribution to the DaRP (CMPE 451):
 [Follow this link](https://github.com/bounswe/bounswe2023group2/wiki/Personal-Info-about-Mehmet-Kuzulugil-for-DaRP)
