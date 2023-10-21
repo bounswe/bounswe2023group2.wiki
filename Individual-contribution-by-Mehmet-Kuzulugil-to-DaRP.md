@@ -16,7 +16,7 @@ Starting on October 2nd 2023, contributed to DaRP of Group 2
 | Task | Type | Related documents/Issues |Duration |
 | -------- | -------- | -------- | -------- |
 | API Convention Document| Documentation/Code sampling | [Issue #290](https://github.com/bounswe/bounswe2023group2/issues/290) - [API Document](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions) | 3 h |
-| Contributing to PP (Backend perspective) | Documentation |[Issue #297](https://github.com/bounswe/bounswe2023group2/issues/297) | 0.5 h |
+| Contributing to PP (Backend perspective) | Documentation |[Issue #297](https://github.com/bounswe/bounswe2023group2/issues/297) | 2 h |
 
 </details>
 
