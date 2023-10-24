@@ -21,6 +21,7 @@
 * [Lab 1 Report](https://github.com/bounswe/bounswe2023group2/wiki/Lab%E2%80%901%E2%80%90Report)
 * [Lab 2 Report](https://github.com/bounswe/bounswe2023group2/wiki/Report-2)
 * [Lab 3 Report](https://github.com/bounswe/bounswe2023group2/wiki/Report-3)
+* [Lab 4 Report](https://github.com/bounswe/bounswe2023group2/wiki/Report-4)
 
 </details>
 <details>
