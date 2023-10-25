@@ -4,10 +4,9 @@
 This document aims to set the API standards of DaRP. Coding templates, coding standards, or common best practice code examples are not in the scope of this document.
 
 ### 1.2 Status of Document
-Version 1.0 24.10.2023
-Version 1.1 25.10.2023
+
 | Version | Change log | Date |
-| ------- | ---------- | Date | 
+| ------- | ---------- | ---- | 
 | 1.0 | First release of the document | 24.10.2023 |
 | 1.1 | Successful results simplified | 24.10.2023 |
 
