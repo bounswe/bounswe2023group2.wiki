@@ -4,7 +4,12 @@
 This document aims to set the API standards of DaRP. Coding templates, coding standards, or common best practice code examples are not in the scope of this document.
 
 ### 1.2 Status of Document
-Ongoing.
+Version 1.0 24.10.2023
+Version 1.1 25.10.2023
+| Version | Change log | Date |
+| ------- | ---------- | Date | 
+| 1.0 | First release of the document | 24.10.2023 |
+| 1.1 | Successful results simplified | 24.10.2023 |
 
 ## 2. General Structure & Handling
 
@@ -44,7 +49,6 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
 
     {
-      "status": "OK",
       "data": {
         "resources": [
           {
@@ -71,7 +75,6 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
 
     {
-      "status": "OK",
       "data": {
         "resources": [
           {
@@ -106,10 +109,9 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
  
     {
-      "status": "OK",
-      "message": "Resource created",
       "data": [
                  {
+                    "message": "Resource created",
                     "resourceId": 1001
                  }
                ]
@@ -123,8 +125,8 @@ Single item response (Note the array structure of data, although it contains onl
     HTTP/1.1  200
     Content-Type: application/json
  
-    {   "status": "OK",
-        "data": [
+    {
+        "data": {
            "resources": [
                {
                   "resourceId": 1001,
@@ -133,7 +135,7 @@ Single item response (Note the array structure of data, although it contains onl
                   "Sizes": [ "1", "2", "3"]
                }
             ]
-        ]
+        }
     }
 ```
 
@@ -156,7 +158,6 @@ Sample response codes to set standards:
     Content-Type: application/json
  
     {
-      "status": "Error",
       "ErrorMessage": "The user does not exist",
       "ErrorDetails: "User: Cezmi Baskın does not exist"
     }
@@ -168,7 +169,6 @@ Sample response codes to set standards:
     Content-Type: application/json
  
     {
-      "status": "Error",
       "ErrorMessage": "User not deleted",
       "ErrorDetails": "User: Cezmi Baskın does not exist"
     }
@@ -179,7 +179,6 @@ Sample response codes to set standards:
     HTTP/1.1  404
     Content-Type: application/json
     {
-      "status": "Error",
       "ErrorMessage": "User not updated",
       "ErrorDetails": "Duplicate record for profile languages for User: Cezmi Baskın"
     }
@@ -191,7 +190,6 @@ Sample response codes to set standards:
     Content-Type: application/json
  
     {
-      "status": "Error",
       "ErrorMessage": "User not authorized to do this",
       "ErrorDetails": "User Cezmi Baskın can not create resources"
     }
@@ -203,7 +201,6 @@ Sample response codes to set standards:
     Content-Type: application/json
  
     {
-      "status": "Error",
       "ErrorMessage": "Login required",
       "ErrorDetails": "Login to create resources"
     }
