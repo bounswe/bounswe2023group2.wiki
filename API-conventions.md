@@ -108,12 +108,12 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
  
     {
-      "data": [
+      "data": {
                  {
                     "message": "Resource created",
                     "resourceId": 1001
                  }
-               ]
+              }
     }
 ```
 
