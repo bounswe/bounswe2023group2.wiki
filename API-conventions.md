@@ -9,6 +9,7 @@ This document aims to set the API standards of DaRP. Coding templates, coding st
 | ------- | ---------- | ---- | 
 | 1.0 | First release of the document | 24.10.2023 |
 | 1.1 | Successful results simplified | 24.10.2023 |
+| 1.1.1. | Minor corrections on 1.1 | 27.10.2023 |
 
 ## 2. General Structure & Handling
 
@@ -72,7 +73,6 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
 
     {
-      "data": {
         "resources": [
           {
             "resourceId": 1001,
@@ -95,9 +95,11 @@ Single item response (Note the array structure of data, although it contains onl
             ]
           }
         ]
-      }
     }
 ```
+Check that, the format for the fetch list and fetch one item should be the same. Both return an array as data, only the API function for "one item" fetch returns an array of size 1.
+
+This is preferred to simplify the client code, as it make possible to use the same data extracting routine for all different ways.
 
 #### 3.1.3 POST - Create New Item (HTTP 201)
 ```
@@ -123,7 +125,6 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
  
     {
-        "data": {
            "resources": [
                {
                   "resourceId": 1001,
@@ -132,7 +133,7 @@ Single item response (Note the array structure of data, although it contains onl
                   "Sizes": [ "1", "2", "3"]
                }
             ]
-        }
+        
     }
 ```
 
@@ -141,11 +142,20 @@ Single item response (Note the array structure of data, although it contains onl
     HTTP/1.1  204
 ```
 
+
 #### 3.1.5 DELETE - Item (HTTP 204)
+
+##### 3.1.5.2 If deleted entity is not to be sent after the update
 ```
     HTTP/1.1  204
 ```
 
+##### 3.1.5.2 If deleted entity is to be sent after the update
+```
+    {
+        "resourceId": 1001
+    }
+```
 ### 3.2 On failure
 Sample response codes to set standards:
 
@@ -200,6 +210,16 @@ Sample response codes to set standards:
     {
       "ErrorMessage": "Login required",
       "ErrorDetails": "Login to create resources"
+    }
+```
+#### 3.2.6 _ANY VERB_ having authorization problem (invalid session credentials etc)
+For this case We don't use the ErrorDetails. By convention, we set the response_code to 401 
+```
+    HTTP/1.1  401
+    Content-Type: application/json
+ 
+    {
+        "detail": "Could not validate credentials"
     }
 ```
 
