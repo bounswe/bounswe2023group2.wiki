@@ -9,7 +9,7 @@ This document aims to set the API standards of DaRP. Coding templates, coding st
 | ------- | ---------- | ---- | 
 | 1.0 | First release of the document | 24.10.2023 |
 | 1.1 | Successful results simplified | 24.10.2023 |
-| 1.1.1. | Minor corrections on 1.1 | 27.10.2023 |
+| 1.1.1. | Corrections on 1.1 | 27.10.2023 |
 
 ## 2. General Structure & Handling
 
@@ -102,18 +102,25 @@ Check that, the format for the fetch list and fetch one item should be the same.
 This is preferred to simplify the client code, as it make possible to use the same data extracting routine for all different ways.
 
 #### 3.1.3 POST - Create New Item (HTTP 201)
+The response_code (201) shows the caller that the create item is successful. But still, the created item data is sent back to the caller, for convenience.
 ```
     HTTP/1.1  201
     Location: /v1/items/12
     Content-Type: application/json
- 
     {
-      "data": {
-                 {
-                    "message": "Resource created",
-                    "resourceId": 1001
-                 }
-              }
+        "resources": [
+            {
+                "created_by": "mehmetk",
+                "condition": "used",
+                "initialQuantity": 1917,
+                "currentQuantity": 1917,
+                "type": "Food",
+                "details": {
+                    "SKT": "11-11-2024"
+                }, 
+                "_id": "653bac2c07dfc8a5050ef7ce"
+            }
+        ]
     }
 ```
 
@@ -127,7 +134,7 @@ This is preferred to simplify the client code, as it make possible to use the sa
     {
            "resources": [
                {
-                  "resourceId": 1001,
+                  "_id": "653bac2c07dfc8a5050ef7ce",
                   "name": "shirt",
                   "color": "red",
                   "Sizes": [ "1", "2", "3"]
@@ -153,7 +160,7 @@ This is preferred to simplify the client code, as it make possible to use the sa
 ##### 3.1.5.2 If deleted entity is to be sent after the update
 ```
     {
-        "resourceId": 1001
+        "_id": "653bac2c07dfc8a5050ef7ce"
     }
 ```
 ### 3.2 On failure
