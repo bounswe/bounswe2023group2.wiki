@@ -31,6 +31,8 @@
 
   * [Meeting Notes - BE #1 - 13.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231)
   * [Meeting Notes - BE #2 - 18.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232)
+  * [Meeting Notes - BE #3 - 27.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%233)
+
   </details>
 </details>
 
