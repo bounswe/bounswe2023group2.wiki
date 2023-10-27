@@ -9,7 +9,7 @@ This document aims to set the API standards of DaRP. Coding templates, coding st
 | ------- | ---------- | ---- | 
 | 1.0 | First release of the document | 24.10.2023 |
 | 1.1 | Successful results simplified | 24.10.2023 |
-| 1.1.1. | Corrections on 1.1 | 27.10.2023 |
+| 1.1.1 | Corrections on 1.1 | 27.10.2023 |
 
 ## 2. General Structure & Handling
 
