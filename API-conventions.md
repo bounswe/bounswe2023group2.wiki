@@ -48,7 +48,6 @@ Single item response (Note the array structure of data, although it contains onl
     Content-Type: application/json
 
     {
-      "data": {
         "resources": [
           {
             "resourceId": 1001,
@@ -61,7 +60,6 @@ Single item response (Note the array structure of data, although it contains onl
             ]
           }
         ]
-      }
     }
 ```
 
