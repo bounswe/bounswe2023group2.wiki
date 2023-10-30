@@ -137,6 +137,7 @@ Adobe Photoshop | Adobe Illustrator
 | ------------------------------------------ | ----------- | -------- | --------------- |
 | Attended [Lab 3](https://github.com/bounswe/bounswe2023group2/wiki/Report-3) | Meeting     | 120 min  | -               |
 | Opened some of the issues related to Weekly Lab Report 3 | Management | 15 min   | #324 to #329 except #328 |
+| Proposed a collaborative markdown editing platform hackmd.io | Management | 15 min | #333 |
 | Contributed to the writing of Weekly Lab Report 3 | Management | 30 min   | - |
 | Attended [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232) | Meeting     | 60 min  | -                |
 | Wrote meeting notes of [Backend Team Meeting 2](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232) | Documentation     | 30 min  | -                |
@@ -153,7 +154,7 @@ Adobe Photoshop | Adobe Illustrator
 | Attended [Lab 4](https://github.com/bounswe/bounswe2023group2/wiki/Report-4) | Meeting     | 120 min  | -               |
 | Opened some of the issues related to Weekly Lab Report 4 | Management | 15 min   | #380 to #390 except #384, #386 |
 | Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
-| Made improvements & bug fixes on Resources on Backend | Implementation | 240 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
+| Made improvements & bug fixes on Resources on Backend | Implementation | 240 min | [#404](https://github.com/bounswe/bounswe2023group2/issues/404) [#451](https://github.com/bounswe/bounswe2023group2/issues/451) [#453](https://github.com/bounswe/bounswe2023group2/issues/453), [PR #444](https://github.com/bounswe/bounswe2023group2/pull/444) [PR #452](https://github.com/bounswe/bounswe2023group2/pull/452) [PR #454](https://github.com/bounswe/bounswe2023group2/pull/454)| 
 | Wrote unit tests for Resources on Backend | Testing | 120 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
 
 </details> 
