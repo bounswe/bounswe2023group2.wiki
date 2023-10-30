@@ -109,7 +109,7 @@ Adobe Photoshop | Adobe Illustrator
 
 ## Weekly Effort - 451
 <details>
-<summary>Week 1 (02.10.2023 - 08.10.2023)</summary>
+<summary>Week 1 (03.10.2023 - 09.10.2023)</summary>
 
 | Task                                       | Type        | Duration | Issue           |
 | ------------------------------------------ | ----------- | -------- | --------------- |
@@ -119,7 +119,7 @@ Adobe Photoshop | Adobe Illustrator
 </details>
 
 <details>
-<summary>Week 2 (09.10.2023 - 15.10.2023)</summary>
+<summary>Week 2 (10.10.2023 - 16.10.2023)</summary>
 
 | Task                                       | Type        | Duration | Issue           |
 | ------------------------------------------ | ----------- | -------- | --------------- |
@@ -131,7 +131,7 @@ Adobe Photoshop | Adobe Illustrator
 </details>
 
 <details>
-<summary>Week 3 (16.10.2023 - 22.10.2023)</summary>
+<summary>Week 3 (17.10.2023 - 23.10.2023)</summary>
 
 | Task                                       | Type        | Duration | Issue           |
 | ------------------------------------------ | ----------- | -------- | --------------- |
@@ -143,4 +143,17 @@ Adobe Photoshop | Adobe Illustrator
 | Self-studied MongoDB for Backend | Self-Study | 60 min | [#286](https://github.com/bounswe/bounswe2023group2/issues/286) |
 | Implemented Backend CRUD for Resources | Implementation | 450 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
 | Reviewed & Fixed Bugs in Backend CRUD for Needs | Implementation, Review | 30 min | [#326](https://github.com/bounswe/bounswe2023group2/issues/326) | 
+</details> 
+
+<details>
+<summary>Week 4 (24.10.2023 - 30.10.2023)</summary>
+
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended [Lab 4](https://github.com/bounswe/bounswe2023group2/wiki/Report-4) | Meeting     | 120 min  | -               |
+| Opened some of the issues related to Weekly Lab Report 4 | Management | 15 min   | #380 to #390 except #384, #386 |
+| Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
+| Made improvements & bug fixes on Resources on Backend | Implementation | 240 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
+| Wrote unit tests for Resources on Backend | Testing | 120 min | [#325](https://github.com/bounswe/bounswe2023group2/issues/325), [PR #363](https://github.com/bounswe/bounswe2023group2/pull/363) | 
+
 </details> 
