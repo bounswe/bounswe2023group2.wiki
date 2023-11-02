@@ -1,3 +1,4 @@
+https://docs.google.com/spreadsheets/d/1dExbvULaOg2xy98QZBBPRROhhyT8A3tUOv84SHuMJoY/edit#gid=0
 <img width="745" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/7874da33-234a-488b-8eb3-66cad1488b83">
 <img width="747" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/6212d495-2841-4b6b-967e-ac0eab3c4ad4">
 <img width="741" alt="image" src="https://github.com/bounswe/bounswe2023group2/assets/53114791/5add4e98-3598-49bb-9159-1a98f85cfd8e">
