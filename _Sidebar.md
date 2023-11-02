@@ -3,7 +3,7 @@
 ## CMPE451
  :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan) \
  :pushpin: [Docker and local deployment tutorial](https://github.com/bounswe/bounswe2023group2/wiki/Docker-and-local-deployment-tutorial) \
- :pushpin: [RAM](https://docs.google.com/spreadsheets/d/1dExbvULaOg2xy98QZBBPRROhhyT8A3tUOv84SHuMJoY/edit#gid=0)
+ :pushpin: [RAM](https://github.com/bounswe/bounswe2023group2/wiki/RAM)
 
 <details>
 <summary>:scroll: Rules</summary>
