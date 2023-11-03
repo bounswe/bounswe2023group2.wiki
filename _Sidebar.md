@@ -34,6 +34,12 @@
   * [Meeting Notes - BE #3 - 27.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%233)
 
   </details>
+  <details>
+  <summary>:date: Mobile Team Meetings</summary>
+
+  * [Meeting Notes - MO #1 - 29.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Mobile-Team-Meeting-1)
+
+  </details>
 </details>
 
 <details>
