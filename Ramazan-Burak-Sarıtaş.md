@@ -156,5 +156,5 @@ Adobe Photoshop | Adobe Illustrator
 | Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
 | Made improvements & bug fixes on Resources on Backend | Implementation | 240 min | [#404](https://github.com/bounswe/bounswe2023group2/issues/404) [#451](https://github.com/bounswe/bounswe2023group2/issues/451) [#453](https://github.com/bounswe/bounswe2023group2/issues/453), [PR #444](https://github.com/bounswe/bounswe2023group2/pull/444) [PR #452](https://github.com/bounswe/bounswe2023group2/pull/452) [PR #454](https://github.com/bounswe/bounswe2023group2/pull/454)| 
 | Wrote unit tests for Resources on Backend | Testing | 120 min | [#406](https://github.com/bounswe/bounswe2023group2/issues/406), [PR #459](https://github.com/bounswe/bounswe2023group2/pull/459) | 
-
+| Reviewed some Pull Requests, resolved minor conflicts |Review|30min| [Reviewed PRs](https://github.com/bounswe/bounswe2023group2/pulls?q=is%3Apr+is%3Aclosed+reviewed-by%3Arburaksaritas)|
 </details> 
