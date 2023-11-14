@@ -74,3 +74,13 @@ This week’s planned and non-planned activities for me were:
 - Prepare some notes for discussion of design with frontend and backend
 - Review the Test and documentation elements of the recent work of Milestone 1.
 -Review of requirements and diagrams of Action and Event
+
+### Buse Tolunay:
+After a first check to the backend coding of my part for the week I decided to review the related requirements and flow of the register and verification. 
+Also we decided to discuss some details about events and action flow with the group (BE, FE and MO subgroups). 
+This week’s planned and non-planned activities for me were:
+- Review the authentication and register flow.
+- Learn and study about email verification with fastapi
+ -Awaiting implementation if email verification 
+Challenges:
+-Since I didn't have any prior experience with email verification libraries it took me more time to understand and clearify the  subtasks.
