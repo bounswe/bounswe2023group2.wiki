@@ -77,7 +77,9 @@ This week’s planned and non-planned activities for me were:
 
 ### Buse Tolunay:
 After a first check to the backend coding of my part for the week I decided to review the related requirements and flow of the register and verification. 
+
 Also we decided to discuss some details about events and action flow with the group (BE, FE and MO subgroups). 
+
 This week’s planned and non-planned activities for me were:
 - Review the authentication and register flow.
 - Learn and study about email verification with fastapi
