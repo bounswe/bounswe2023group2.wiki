@@ -64,3 +64,13 @@ This week’s planned and non-planned activities for me were:
 - Prepare some notes for discussion
 - Review the Test and documentation elements of the recent work of Milestone 1.
 - Research for storing profile pictures (and possible image storage): Merve had some elements (codes etc) on this issue. So we will decide how to complete the job. (Whether Merve will take on herself)
+
+### Aziza Mankenova
+At first I have decided to review the related requirements and diagrams of Feedback System. I have decided to discuss some implementation details with the group (BE, FE and MO subgroups). 
+
+This week’s planned and non-planned activities for me were:
+
+- Review the design, mainly for Feedback System.
+- Prepare some notes for discussion of design with frontend and backend
+- Review the Test and documentation elements of the recent work of Milestone 1.
+-Review of requirements and diagrams of Action and Event
