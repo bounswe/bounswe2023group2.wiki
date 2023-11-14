@@ -84,5 +84,6 @@ This week’s planned and non-planned activities for me were:
 - Review the authentication and register flow.
 - Learn and study about email verification with fastapi
  -Awaiting implementation if email verification 
-Challenges:
--Since I didn't have any prior experience with email verification libraries it took me more time to understand and clearify the  subtasks.
+
+**Challenges:**
+- Since I didn't have any prior experience with email verification libraries it took me more time to understand and clearify the  subtasks.
