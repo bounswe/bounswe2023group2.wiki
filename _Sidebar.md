@@ -32,7 +32,7 @@
   * [Meeting Notes - BE #1 - 13.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%231)
   * [Meeting Notes - BE #2 - 18.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%232)
   * [Meeting Notes - BE #3 - 27.10.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-%233)
-  * [Meeting Notes - BE #4 (Offline) - 13.11.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-(Ofline)-%234)
+  * [Meeting Notes - BE #4 (Offline) - 13.11.2023](https://github.com/bounswe/bounswe2023group2/wiki/Backend-Team-Meeting-(Offline)-%234)
 
   </details>
   <details>
