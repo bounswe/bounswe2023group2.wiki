@@ -137,7 +137,7 @@ The benefits of the system include:
     * 1.1.2.2.16 If users have not added their phone number or email address to their profile, they shall be able to do so.
     * 1.1.2.2.17 Authenticated users shall be able to choose a role after adding a valid phone number.
     * 1.1.2.2.18 Authenticated users shall be able to select who can see their contact information. 
-    * 1.1.2.2.19 Authenticated users shall be able to upvote an action or event to upgrade its reliability scale.
+    * 1.1.2.2.19 Authenticated users shall be able to upvote/downvote an action or event to upgrade its reliability scale.
 
 
    
@@ -161,7 +161,7 @@ The benefits of the system include:
   * 1.1.3.5 Admin users shall be able to remove activities from the platform.
   * 1.1.3.6 Admin users shall be able to see authenticated and verified users' activities.
   * 1.1.3.7 Admin users shall be able to cancel verified users' verification or authenticated user's authentication. Once admin users cancel verification/authentication, they shall not be able to be verified or authenticated again.
-  * 1.1.3.8 Admin users shall be able to see and recover cancelled verification or authentication.
+  * 1.1.3.8 Admin users shall be able to see and recover canceled verification or authentication.
   * 1.1.3.9 Admin users shall be able to select or approve users as credible users.
   * 1.1.3.10 Admin users shall be able to cancel credible users' credibility.
   * 1.1.3.11 Admin users shall be able to pin some activities at the top to increase their visibility.
@@ -202,7 +202,7 @@ The benefits of the system include:
 - <h4>1.2.2 Feedback System</h4>
 
   - 1.2.2.1: The system shall allow users to report malicious users and activities.
-  - 1.2.2.2: The system shall allow users to check for a number of other users' confirmations or rejections about users, activities.
+  - 1.2.2.2: The system shall allow users to check for a number of other users' upvotes or downvotes about activities.
   - 1.2.2.3: The system shall carry on reports to the administration system.
   - 1.2.2.4: The system shall not accept the restricted accounts to register again.
 
