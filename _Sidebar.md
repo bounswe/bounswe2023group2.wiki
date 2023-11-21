@@ -12,7 +12,7 @@
 * [Meeting Rules](https://github.com/bounswe/bounswe2023group2/wiki/Meeting-Rules)
 * [Branch Name Rules](https://github.com/bounswe/bounswe2023group2/wiki/Branch-Name-Rules)
 * [API Conventions](https://github.com/bounswe/bounswe2023group2/wiki/API-conventions)
-
+* [BE/FO Common Resources](https://github.com/bounswe/bounswe2023group2/wiki/FE-MO-Common-Resources)
 </details>
 
 <details>
