@@ -158,3 +158,45 @@ Adobe Photoshop | Adobe Illustrator
 | Wrote unit tests for Resources on Backend | Testing | 120 min | [#406](https://github.com/bounswe/bounswe2023group2/issues/406), [PR #459](https://github.com/bounswe/bounswe2023group2/pull/459) | 
 | Reviewed some Pull Requests, resolved minor conflicts |Review|30min| [Reviewed PRs](https://github.com/bounswe/bounswe2023group2/pulls?q=is%3Apr+is%3Aclosed+reviewed-by%3Arburaksaritas)|
 </details> 
+
+<details>
+<summary>Week 5 (31.10.2023 - 06.11.2023)</summary>
+
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended [Lab 4](https://github.com/bounswe/bounswe2023group2/wiki/Report-4) | Meeting     | 120 min  | -               |
+| Opened some of the issues related to Weekly Lab Report 4 | Management | 15 min   | #380 to #390 except #384, #386 |
+| Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
+</details> 
+
+<details>
+<summary>Week 6 (07.10.2023 - 13.11.2023)</summary>
+
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended [Lab 4](https://github.com/bounswe/bounswe2023group2/wiki/Report-4) | Meeting     | 120 min  | -               |
+| Opened some of the issues related to Weekly Lab Report 4 | Management | 15 min   | #380 to #390 except #384, #386 |
+| Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
+</details> 
+
+<details>
+<summary>Week 7 (14.10.2023 - 20.11.2023)</summary>
+
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended [Lab 4](https://github.com/bounswe/bounswe2023group2/wiki/Report-4) | Meeting     | 120 min  | -               |
+| Opened some of the issues related to Weekly Lab Report 4 | Management | 15 min   | #380 to #390 except #384, #386 |
+| Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
+</details> 
+
+<details>
+<summary>Week 8 (21.10.2023 - 27.11.2023)</summary>
+
+| Task                                       | Type        | Duration | Issue           |
+| ------------------------------------------ | ----------- | -------- | --------------- |
+| Attended [Lab 4](https://github.com/bounswe/bounswe2023group2/wiki/Report-4) | Meeting     | 120 min  | -               |
+| Opened some of the issues related to Weekly Lab Report 4 | Management | 15 min   | #380 to #390 except #384, #386 |
+| Contributed to the writing of Weekly Lab Report 4 | Management | 30 min   | - |
+</details> 
+
+
