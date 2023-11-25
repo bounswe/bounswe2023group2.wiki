@@ -30,7 +30,7 @@
     <color name="colorActivity">#656565</color>
 ```
 
-## Logo
+## LOGO
 
 ### PNG & SVG Files
 https://drive.google.com/drive/folders/1H_64eQqErkKBb36IJ3sUy8euFn-d1rWD?usp=share_link
