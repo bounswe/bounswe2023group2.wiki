@@ -1,4 +1,5 @@
 I will put my comments under each point. You do that also. And we will make the decisions. (We can split as soon as we clear things)
+(Just started. If it is ok, we can continue.)
 * <h4> 1.1.3 Admin</h4>
 
   * 1.1.3.1 Admin users shall be able to create actions, such as relieving needs, sending rescue teams, etc...
