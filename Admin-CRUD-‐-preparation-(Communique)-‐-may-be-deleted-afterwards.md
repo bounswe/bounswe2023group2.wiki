@@ -4,11 +4,11 @@ I will put my comments under each point. You do that also. And we will make the 
 
   * 1.1.3.1 Admin users shall be able to create actions, such as relieving needs, sending rescue teams, etc...
 
-    **->** Mehmet K: I think, this is done by the Action APIs. But we should clear that.
+    **<-*->** Mehmet K: I think, this is done by the Action APIs. But we should clear that.
 
   * 1.1.3.2 Admin users shall be able to search users and see the contact information of other users.
 
-    **->** Mehmet K: Should be done
+    **<-*->** Mehmet K: Should be done
 
   * 1.1.3.3 Admin users shall be able to view the misinformation reports.
 
