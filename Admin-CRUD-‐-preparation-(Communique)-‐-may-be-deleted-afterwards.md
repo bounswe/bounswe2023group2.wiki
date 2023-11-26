@@ -23,11 +23,10 @@ AMBIGUOS?
 **<-*->** Mehmet K: I think: Users can only see their own user info. So I guess this relates to : we will add a "anyuser" parameter to userprofile and user info apis. And check if the current user is admin. If so, we will return the info for anyuser. 
 I CAN DO THAT
 
-  * 1.1.3.3 Admin users shall be able to view the misinformation reports.
+DONE 1.1.3.3 Admin users shall be able to view the misinformation reports.
 
-    **<-*->** Aziza: this just requires a checker method if the role of the user is admin for the existing endpoint
+SHOULD BE ADDED: be able to delete the reports as well 
 
-     -I CAN DO
 
   * 1.1.3.4 Admin users shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event 
 will be removed.
