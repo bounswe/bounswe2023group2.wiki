@@ -10,6 +10,8 @@ I will put my comments under each point. You do that also. And we will make the 
 
 AMBIGUOS?
 
+**<-*->** Mehmet K: I guess we can resolve this with Begüm. Let's PASS.
+
   * 1.1.3.2 Admin users shall be able to search users and see the contact information of other users.
 
     **<-*->** Mehmet K: Should be done
@@ -17,6 +19,10 @@ AMBIGUOS?
     **<-*->** Aziza: Can only admins search users and see contact info? 
 
     AMBIGUOUS ??
+
+**<-*->** Mehmet K: I think: Users can only see their own user info. So I guess this relates to : we will add a "anyuser" parameter to userprofile and user info apis. And check if the current user is admin. If so, we will return the info for anyuser. 
+I CAN DO THAT
+
   * 1.1.3.3 Admin users shall be able to view the misinformation reports.
 
     **<-*->** Aziza: this just requires a checker method if the role of the user is admin for the existing endpoint
@@ -52,14 +58,24 @@ will be removed.
 
     -AMBIGUOUS?
 
+**<-*->** Mehmet K: That is related to undoing the cancelation of the user verification. This is done via setting the enabled field or something like that.
+I CAN DO THAT
+
   * 1.1.3.9 Admin users shall be able to select or approve users as credible users.
 
     -AMBIGUOUS? Select meaning? 
 Credible is Verified? 
 
+**<-*->** Mehmet K: I WILL CHECK LATER
+
   * 1.1.3.10 Admin users shall be able to cancel credible users' credibility.
 
     - AMBIGUOUS, DEPENDS ON 1.1.3.9
+
+**<-*->** Mehmet K: I WILL CHECK LATER
+
   * 1.1.3.11 Admin users shall be able to pin some activities at the top to increase their visibility.
 
      - AMBIGUOUS, how should this be done? 
+
+**<-*->** Mehmet K: I WILL CHECK LATER
