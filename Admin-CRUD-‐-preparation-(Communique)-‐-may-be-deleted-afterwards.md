@@ -5,17 +5,25 @@ I will put my comments under each point. You do that also. And we will make the 
   * 1.1.3.1 Admin users shall be able to create actions, such as relieving needs, sending rescue teams, etc...
 
     **<-*->** Mehmet K: I think, this is done by the Action APIs. But we should clear that.
+    **<-*->** Aziza: we need to clarify if actions can be created only by admins or not.
 
   * 1.1.3.2 Admin users shall be able to search users and see the contact information of other users.
 
     **<-*->** Mehmet K: Should be done
+    **<-*->** Aziza: Can only admins search users and see contact info? 
 
   * 1.1.3.3 Admin users shall be able to view the misinformation reports.
+
+    **<-*->** Aziza: this just requires a checker method if the role of the user is admin for the existing endpoint
 
   * 1.1.3.4 Admin users shall be able to accept or reject a misinformation report. When the misinformation report is accepted, the event 
 will be removed.
 
+    **<-*->** Aziza: this requires two new endpoints, accept and reject
+
   * 1.1.3.5 Admin users shall be able to remove activities from the platform.
+
+    **<-*->** Aziza: this requires a checker method for activity’s endpoint, if the user is admin
 
   * 1.1.3.6 Admin users shall be able to see authenticated and verified users' activities.
   * 1.1.3.7 Admin users shall be able to cancel verified users' verification or authenticated user's authentication. Once admin users cancel verification/authentication, they shall not be able to be verified or authenticated again.
