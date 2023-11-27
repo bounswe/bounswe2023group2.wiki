@@ -20,8 +20,7 @@ AMBIGUOS?
 
     AMBIGUOUS ??
 
-**<-*->** Mehmet K: I think: Users can only see their own user info. So I guess this relates to : we will add a "anyuser" parameter to userprofile and user info apis. And check if the current user is admin. If so, we will return the info for anyuser. 
-I CAN DO THAT
+    DONE - RESOLUTION: Redesigned user profile endpoints. For ADMIN alternative calls
 
 DONE 1.1.3.3 Admin users shall be able to view the misinformation reports.
 
