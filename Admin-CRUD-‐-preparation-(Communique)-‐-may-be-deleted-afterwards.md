@@ -9,6 +9,7 @@ I will put my comments under each point. You do that also. And we will make the 
     **<-*->** Aziza: we need to clarify if actions can be created only by admins or not.
 
 AMBIGUOS?
+BEGÜM SHOULD COMMENT/DECIDE:
 
 **<-*->** Mehmet K: I guess we can resolve this with Begüm. Let's PASS.
 
@@ -52,12 +53,17 @@ will be removed.
 
     - I CAN DO, but ambiguous ?
 
+BEGÜM SHOULD COMMENT/DECIDE:
+
+
   * 1.1.3.8 Admin users shall be able to see and recover canceled verification or authentication.
 
     -AMBIGUOUS?
 
 **<-*->** Mehmet K: That is related to undoing the cancelation of the user verification. This is done via setting the enabled field or something like that.
 I CAN DO THAT
+
+BEGÜM COMMENT/DECIDE:
 
   * 1.1.3.9 Admin users shall be able to select or approve users as credible users.
 
