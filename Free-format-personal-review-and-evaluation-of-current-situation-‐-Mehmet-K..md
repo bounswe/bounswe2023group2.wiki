@@ -13,7 +13,7 @@
 ## I can help
   - [Backend - Email verify endpoint implementation](https://github.com/bounswe/bounswe2023group2/issues/473)
 - Unit tests should be completed. One of the most important aspects of the final stage is quality control. [Check the course slide](https://moodle.boun.edu.tr/pluginfile.php/1458998/mod_resource/content/1/Quality%20Assurance.ppt.pdf)
-A checklist for this:
+A checklist will be useful. (Check below)
 
 - [ ] Should have done
   - [ ] [Backend- Emergency form implementation](https://github.com/bounswe/bounswe2023group2/issues/515)
