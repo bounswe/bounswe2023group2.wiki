@@ -6,7 +6,7 @@
 A checklist for this:
 
 - [ ] Unit tests
-  - [ ] Profiles
+  - [X] Profiles
   - [ ] Events
 
 
