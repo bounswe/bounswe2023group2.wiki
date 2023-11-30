@@ -21,9 +21,17 @@ A checklist will be useful. (Check below)
 - [ ] Unit tests
   - [X] Profiles
   - [ ] Events
-  - [ ] Admin CRUDs (Check bolow.)
+  - [ ] Admin CRUDs (Check below.)
 - [ ] Rediscuss with fellow members
   - [ ] Use and design of events.
   - [ ] So called ADMIN cruds: Instead we should check all user functionalities considering "who should be authorized to do this".
 
+### Rechecking the requirements - shortages
+
+### Rechecking the requirements - Needs rethinking
+
+## Group
+### Compare/check with the requirements
+
+### Reviewing the requirements
 
