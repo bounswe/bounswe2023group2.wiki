@@ -62,6 +62,7 @@ Starting on October 2nd 2023, contributed to DaRP of Group 2
 | Event class and implementation design review | Design | | 3h |
 
 </details>
+<details>
 <summary>Week 6 (14.11.2023 - 20.11.2023)</summary>
 
 | Task | Type | Related documents/Issues |Duration |
@@ -71,7 +72,7 @@ Starting on October 2nd 2023, contributed to DaRP of Group 2
 
 </details>
 
-</details>
+<details>
 <summary>Week 7 (21.11.2023 - 27.11.2023)</summary>
 
 | Task | Type | Related documents/Issues |Duration |
