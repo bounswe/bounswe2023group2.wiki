@@ -45,3 +45,40 @@ Starting on October 2nd 2023, contributed to DaRP of Group 2
 | User Profile API decorations | Documentation |  | 1 h |
 
 </details>
+
+<details>
+<summary>Week 4 (31.10.2023 - 6.11.2023)</summary>
+
+| Task | Type | Related documents/Issues |Duration |
+| -------- | -------- | -------- | -------- |
+| Reviewing design documents | Review | | 1h |
+</details>
+
+<details>
+<summary>Week 5 (7.11.2023 - 13.11.2023)</summary>
+
+| Task | Type | Related documents/Issues |Duration |
+| -------- | -------- | -------- | -------- |
+| Event class and implementation design review | Design | | 3h |
+
+</details>
+<summary>Week 6 (14.11.2023 - 20.11.2023)</summary>
+
+| Task | Type | Related documents/Issues |Duration |
+| -------- | -------- | -------- | -------- |
+| Event class redesigned | Design/coding | | 2h |
+| Event related CRUD coding | Design/coding | | 4h |
+
+</details>
+
+</details>
+<summary>Week 7 (21.11.2023 - 27.11.2023)</summary>
+
+| Task | Type | Related documents/Issues |Duration |
+| -------- | -------- | -------- | -------- |
+| Backend Team Meeting #5 | Meeting | [Meeting Notes](https://github.com/bounswe/bounswe2023group2/wiki/MeetingNodes-%E2%80%90BE-%235-%E2%80%90-21.11.2023) | 1 h |
+| Event CRUD finalize | Coding |  | 4 h |
+| Admin CRUD related code revisited | Coding |  | 5 h |
+| Code reviews and PR merges | Code Review |  | 6 h |
+
+</details>
