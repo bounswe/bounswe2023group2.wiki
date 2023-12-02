@@ -321,14 +321,16 @@ The benefits of the system include:
       - 1.2.3.6.1.10 Creator username
       - 1.2.3.6.1.11 Dealt by username 
       - 1.2.3.6.1.12 Dealt at time
-      - 1.2.3.6.1.13 Verification notes
-      - 1.2.3.6.1.14 Updated time
+      - 1.2.3.6.1.13 Is debunked
+      - 1.2.3.6.1.14 Verification notes
+      - 1.2.3.6.1.15 Updated time
     - 1.2.3.6.2 Emergencies will be used as draft event information by users. 
     - 1.2.3.6.3 Role-based user interaction will provide verification and response.
     - 1.2.3.6.4 Role-based users shall be able to create Events based on Emergencies with types other than "News". The information in Emergency records will be transferred automatically.
     - 1.2.3.6.5 Role-based users shall be able to verify Emergencies
     - 1.2.3.6.6 Role-based users shall be able to debunk Emergencies (providing a verification note)
     - 1.2.3.6.7 Role-based users shall be able disactivate Emergencies. 
+    - 1.2.3.6.8 Users will have status updates about the emergencies they have created
  
 - <h4>1.2.4 Filter, sort </h4>
   
