@@ -311,19 +311,20 @@ The benefits of the system include:
     - 1.2.3.6.1 Emergencies shall have these attributes:
       - 1.2.3.6.1.1 Type: Can be News, Debris, Infrastructure, Disaster, Help-Arrived (Check that other than News, types are of Event Types) 
       - 1.2.3.6.1.2 Location
-      - 1.2.3.6.1.3 Contact Number
-      - 1.2.3.6.1.4 Notes
-      - 1.2.3.6.1.5 Is Active
-      - 1.2.3.6.1.6 Is verified
-      - 1.2.3.6.1.7 Number of Upvotes        
-      - 1.2.3.6.1.8 Number of Downvotes
-      - 1.2.3.6.1.9 Creation time
-      - 1.2.3.6.1.10 Creator username
-      - 1.2.3.6.1.11 Dealt by username 
-      - 1.2.3.6.1.12 Dealt at time
-      - 1.2.3.6.1.13 Is debunked
-      - 1.2.3.6.1.14 Verification notes
-      - 1.2.3.6.1.15 Updated time
+      - 1.2.3.6.1.3 Contact Name
+      - 1.2.3.6.1.4 Contact Number
+      - 1.2.3.6.1.5 Notes
+      - 1.2.3.6.1.6 Is Active
+      - 1.2.3.6.1.7 Is verified
+      - 1.2.3.6.1.8 Number of Upvotes        
+      - 1.2.3.6.1.9 Number of Downvotes
+      - 1.2.3.6.1.10 Creation time
+      - 1.2.3.6.1.11 Creator username
+      - 1.2.3.6.1.12 Dealt by username 
+      - 1.2.3.6.1.13 Dealt at time
+      - 1.2.3.6.1.14 Is debunked
+      - 1.2.3.6.1.15 Verification notes
+      - 1.2.3.6.1.16 Updated time
     - 1.2.3.6.2 Emergencies will be used as draft event information by users. 
     - 1.2.3.6.3 Role-based user interaction will provide verification and response.
     - 1.2.3.6.4 Role-based users shall be able to create Events based on Emergencies with types other than "News". The information in Emergency records will be transferred automatically.
