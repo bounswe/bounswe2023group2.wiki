@@ -247,7 +247,7 @@ The benefits of the system include:
   - 1.2.3.2 Events
 
     - 1.2.3.2.1 Events shall have these attributes:
-      - 1.2.3.2.1.1  Type (it can be predefined or other typed)
+      - 1.2.3.2.1.1  Type: Predefined in software, may update in versions Current list: Debris, Infrastructure, Disaster, Help-Arrived
       - 1.2.3.2.1.2  Creation time
       - 1.2.3.2.1.3  Creator username
       - 1.2.3.2.1.4  Location
@@ -307,7 +307,29 @@ The benefits of the system include:
 
   - 1.2.3.5 Locations which were previously added should be able to be selected when creating an activity.
 
-
+  - 1.2.3.6 Emergencies 
+    - 1.2.3.6.1 Emergencies shall have these attributes:
+      - 1.2.3.6.1.1 Type: Can be News, Debris, Infrastructure, Disaster, Help-Arrived (Check that other than News, types are of Event Types) 
+      - 1.2.3.6.1.2 Location
+      - 1.2.3.6.1.3 Contact Number
+      - 1.2.3.6.1.4 Notes
+      - 1.2.3.6.1.5 Is Active
+      - 1.2.3.6.1.6 Is verified
+      - 1.2.3.6.1.7 Number of Upvotes        
+      - 1.2.3.6.1.8 Number of Downvotes
+      - 1.2.3.6.1.9 Creation time
+      - 1.2.3.6.1.10 Creator username
+      - 1.2.3.6.1.11 Dealt by username 
+      - 1.2.3.6.1.12 Dealt at time
+      - 1.2.3.6.1.13 Verification notes
+      - 1.2.3.6.1.14 Updated time
+    - 1.2.3.6.2 Emergencies will be used as draft event information by users. 
+    - 1.2.3.6.3 Role-based user interaction will provide verification and response.
+    - 1.2.3.6.4 Role-based users shall be able to create Events based on Emergencies with types other than "News". The information in Emergency records will be transferred automatically.
+    - 1.2.3.6.5 Role-based users shall be able to verify Emergencies
+    - 1.2.3.6.6 Role-based users shall be able to debunk Emergencies (providing a verification note)
+    - 1.2.3.6.7 Role-based users shall be able disactivate Emergencies. 
+ 
 - <h4>1.2.4 Filter, sort </h4>
   
   - 1.2.4.1: The system shall sort activities based on location, reliability scale, date, emergency level etc.
