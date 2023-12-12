@@ -88,6 +88,6 @@ Current Tasklist
 | Description | Issue | Assignee | Due | Est. | Note/Improvements |
 | ----------- | ----- | -------- | --- | ----- | ----------------------------------- |
 | Backend - Unit tests revision |[#674](https://github.com/bounswe/bounswe2023group2/issues/674) | Mehmet K. | 10.12.2023| 3h| Events ok. Testing for admin cruds will be checked|
-| Design and decide the annotation use| [#675](https://github.com/bounswe/bounswe2023group2/issues/675) | Mehmet K. | 9.12.2023 | 3h| Written |
-| Backend - Annotation functions - Part 1  | [#676](https://github.com/bounswe/bounswe2023group2/issues/676) |Mehmet K. | 12.12.2023 | 3h| NA | 
-| Backend - Probable revisions on profile APIs | [#677](https://github.com/bounswe/bounswe2023group2/issues/677) | Mehmet K. | 12.12.2023 | 2h| NA  |
+| Design and decide the annotation use| [#675](https://github.com/bounswe/bounswe2023group2/issues/675) | Mehmet K. | 9.12.2023 | 3h| Done |
+| Backend - Annotation functions - Part 1  | [#676](https://github.com/bounswe/bounswe2023group2/issues/676) |Mehmet K. | 12.12.2023 | 3h| Worked on model and sample data - enough for the week | 
+| Backend - Probable revisions on profile APIs | [#677](https://github.com/bounswe/bounswe2023group2/issues/677) | Mehmet K. | 12.12.2023 | 2h| Done  |
