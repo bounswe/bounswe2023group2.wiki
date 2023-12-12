@@ -24,7 +24,7 @@ In this example the need with id `0x653ff479d6b8de0728e51b15` is annotated.
 It shows that, the user annotated the need with
 - The textual information that "Elbiseler soğuk hava koşulları düşünülerek edinilmelidir. Çocuk giysilerine öncelik verilebilir"
 - An image (maybe a photo) possibly about the need and needy people
-- A URL, to gives a more detailed impression about the clothings in question.
+- A URL, to give a more detailed impression about the clothings in question.
 
 ## System level
 ### How to annotate
@@ -35,6 +35,7 @@ The annotation is manually added via the UI function residing in "needs" entry p
 
 The frontend makes an API call with these parameters:
 - endpoint: annotations/needs/
+- id
 - annotation text
 - image 
 - URL
