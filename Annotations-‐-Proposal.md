@@ -31,9 +31,11 @@ The user interface will provide a pop-up like functionality so that the user wil
 ~~From the user perspective annotating any event will be one step (optionally including URL, image end text note) but the system will store 3 annotation records.~~
 
 ### Data perspective
+
 ~~Annotations will persist on the system database in records of:
 - Data fields referencing the system records
 - Resulting annotation in json format string.~~
+
 Annotations will be stored by their URL to the public service entry 
 
 ~~The backend will serve URLs in given structure with json structured annotation content.
