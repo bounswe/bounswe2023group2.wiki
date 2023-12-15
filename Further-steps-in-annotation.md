@@ -1,3 +1,13 @@
+# Revision History
+|Name| Date | Reason for Change | Version |
+|---------|---|:-------------:|----------:|
+|Practical use |November 12th, 2023| Initial ideas for how to use annotations| 0.0 |
+|Using Annotation Services|November 15th, 2023|Document revised after some feedback by the instructor| 0.1 - draft|
+
+The parent document being updated, this document will also be updated. So 0.1 is being drafted now.
+
+Please be warned that this document is subject to change.
+
 # By example
 A sample annotation will be used as an example to illustrate the data entry steps.
 Check the final annotation about a need entry:
