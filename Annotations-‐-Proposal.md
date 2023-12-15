@@ -33,8 +33,8 @@ The user interface will provide a pop-up like functionality so that the user wil
 ### Data perspective
 
 ~~Annotations will persist on the system database in records of:
-- Data fields referencing the system records
-- Resulting annotation in json format string.~~
+Data fields referencing the system records
+Resulting annotation in json format string.~~
 
 Annotations will be stored by their URL to the public service entry 
 
