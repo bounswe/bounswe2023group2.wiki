@@ -6,7 +6,7 @@
 
 The parent document being updated, this document will also be updated. So 0.1 is being drafted now.
 
-Please be warned that this document is subject to change.
+**Please be warned that this document is subject to change.**
 
 # By example
 A sample annotation will be used as an example to illustrate the data entry steps.
