@@ -4,8 +4,8 @@ Once we decide on the structure, the requirements document will be updated accor
 # Revision History
 |Name| Date | Reason for Change | Version |
 |---------|---|:-------------:|----------:|
-|Annotations Use|November 12th, 2023| Initial ideas for how to use annotations| 0.1 |
-|Using Annotation Services|November 15th, 2023|Document revised after some feedback by the instructor| 2.0 |
+|Annotations Use|November 12th, 2023| Initial ideas for how to use annotations| 0.0 |
+|Using Annotation Services|November 15th, 2023|Document revised after some feedback by the instructor| 0.1 |
 
 ## Comments of essential importance on Version 0.1
 
