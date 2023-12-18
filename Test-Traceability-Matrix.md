@@ -1,3 +1,4 @@
+https://hackmd.io/EETRdpTDRfO_L9ksT907jw
 | Req ID        | Requirement                                                                                                                                                                       | Unit Tests |
 |---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
 | 1.1.1.1.1     | Users shall be able to create an account using a valid and unique email address or phone number, a unique username, their name, their surname and a password.                      |      test_signup1() test_signup2() test_signup3() test_signup4() test_signup5() test_signup6() test_signup7() test_signup8()     |
