@@ -4,6 +4,7 @@
  :pushpin: [Communication Plan](https://github.com/bounswe/bounswe2023group2/wiki/Communication-Plan) \
  :pushpin: [Docker and local deployment tutorial](https://github.com/bounswe/bounswe2023group2/wiki/Docker-and-local-deployment-tutorial) \
  :pushpin: [RAM](https://github.com/bounswe/bounswe2023group2/wiki/RAM)
+ 📌 [Test Traceability Matrix](https://github.com/bounswe/bounswe2023group2/wiki/Test-Traceability-Matrix)
 
 <details>
 <summary>:scroll: Rules</summary>
