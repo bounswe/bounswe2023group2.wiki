@@ -1,4 +1,5 @@
-# Test Reports
+Test results collected:
+
 ```
 ============================= test session starts ==============================
 collecting ... collected 10 items
